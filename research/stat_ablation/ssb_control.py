@@ -47,7 +47,8 @@ def main():
 
 
 def supervise(root):
-    run = load(root/"run.json")
+    run = load(root / os.environ.get("RUN_CONFIG", "run.json"))
+    a_gpu, b_gpu, c_gpu, d_gpu = run.get("slots", ["0", "1", "2", "3"])
     ref = load(root/"reference.json")
     deadline = run["deadline"]
     live, records = {}, {}
@@ -95,7 +96,7 @@ def supervise(root):
                 raise RuntimeError(f"Worker {key} failed validation, exit {code}")
         report("running")
 
-    def start(lane, n, gpu, resume=False):
+    def start(lane, n, gpu, resume=False, log_name=None):
         while True:
             cycle()
             free = int(subprocess.check_output(["nvidia-smi","-i",gpu,"--query-gpu=memory.free",
@@ -108,7 +109,7 @@ def supervise(root):
         env = dict(os.environ, STUDY_ROOT=str(folder), ARM="rrs_shared", STOP_AFTER=str(n),
             CUDA_VISIBLE_DEVICES=run["devices"][gpu], RESUME_WORKER="1" if resume else "0",
             TMPDIR=str(folder/"tmp"), XDG_CACHE_HOME=str(folder/"cache"), TORCH_HOME=str(folder/"cache"))
-        with (folder/f"output{n}.log").open("x") as output:
+        with (folder / (log_name or f"output{n}.log")).open("x") as output:
             process = subprocess.Popen([sys.executable,str(root/"entry.py")], cwd=folder, env=env,
                 stdin=subprocess.DEVNULL, stdout=output, stderr=subprocess.STDOUT, start_new_session=True)
         live[key] = process, folder, n
@@ -121,7 +122,10 @@ def supervise(root):
             cycle()
 
     try:
-        start("a0", 5, "0")
+        if run.get("resume_control"):
+            start("a0", 5, a_gpu, resume=True, log_name="output5b.log")
+        else:
+            start("a0", 5, a_gpu)
         t1 = stage("a0", 1)
         while t1 is None:
             time.sleep(12)
@@ -131,7 +135,7 @@ def supervise(root):
             raise ValueError("The FedAvg T1 reproduction differed from the archived official readouts")
         write(root,root/"gate1.json",dict(status="passed",raw_aia=t1["branch_raw_AIA"]))
         phase = "screen"
-        for lane, gpu in zip(("b0","c0","d0"),("1","2","3"),strict=True):
+        for lane, gpu in zip(("b0","c0","d0"),(b_gpu,c_gpu,d_gpu),strict=True):
             start(lane, 5, gpu)
         drain()
         control = stage("a0",5)["stages"]
@@ -150,11 +154,11 @@ def supervise(root):
             predicted_full_seconds=2*seconds,control_through_t5_equal=True))
         phase="followup"
         if full:
-            start(winner,10,"0",resume=True)
-        start(winner[0]+"1",10 if full else 5,"1")
-        start(winner[0]+"2",10 if full else 5,"2")
+            start(winner,10,a_gpu,resume=True)
+        start(winner[0]+"1",10 if full else 5,b_gpu)
+        start(winner[0]+"2",10 if full else 5,c_gpu)
         if full:
-            start(second,10,"3",resume=True)
+            start(second,10,d_gpu,resume=True)
         drain()
     except Exception as exc:
         for process,_,_ in live.values():
