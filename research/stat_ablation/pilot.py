@@ -49,6 +49,9 @@ class AblationPilot(HeadPilot):
                     for k in range(self.cfg['clients']):s['anchor_features'][k]=self._features(k)
                 finally:
                     for b,v in zip(bs,snapshot):b.copy_(v)
+            if 'server_ssb' in self.cfg:
+                from .ssb import apply
+                apply(self, bs, last_round)
             for b,v in zip(bs,s['agg_B']):b.copy_(v)
             total=sum(s['sizes'])
             self.model.rows[-1].copy_(sum(h*(n/total) for h,n in zip(s['heads'],s['sizes'])))

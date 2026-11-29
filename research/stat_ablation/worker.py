@@ -10,7 +10,11 @@ def main():
         if os.environ.get('RESUME_WORKER')!='1':raise RuntimeError('fresh launch expected; audit recovery')
         p.restore()
     begin=time.monotonic()
-    while p.s['phase']!='complete':
+    total_tasks=p.cfg['tasks']
+    tasks=int(os.environ.get('STOP_AFTER',total_tasks))
+    if tasks not in (5,total_tasks) or p.s['task']>tasks:
+        raise ValueError('Invalid experiment stop stage')
+    while p.s['phase']!='complete' and p.s['task']<tasks:
         old=p.s['phase'];p.step()
         stage=p.s['task']
         if old=='committed' and stage in f.get('retain_stage_checkpoints',[]):
@@ -24,10 +28,12 @@ def main():
                 communication=p.s['communication'],branch_statistics_upload=p.s['branch_statistics_upload'],route_records=p.s.get('route_records',[]),
                 client_rounds=len(p.s['training_records']),training_visits=sum(s['visited'] for s in p.s['training_records']),
                 training_steps=sum(s['steps'] for s in p.s['training_records']),loader_accesses=p.accesses,wall_seconds=time.monotonic()-begin)
+            if 'server_ssb' in p.cfg:
+                record['ssb_diagnostics']=p.s['ssb_diagnostics']
             write(root,reports/f'T{record["task"]}.json',record)
             print(json.dumps(dict(task=record['task'],raw_AIA=record['branch_raw_AIA'])),flush=True)
-    tasks=p.cfg['tasks'];rounds=p.cfg['rounds'];epochs=p.cfg['epochs'];batch=p.cfg['batch']
-    groups=[group for task in p.manifest['partitions']['train'] for group in task if group]
+    rounds=p.cfg['rounds'];epochs=p.cfg['epochs'];batch=p.cfg['batch']
+    groups=[group for task in p.manifest['partitions']['train'][:tasks] for group in task if group]
     client_rounds=rounds*len(groups)
     training_visits=rounds*epochs*sum(map(len,groups))
     training_steps=rounds*epochs*sum(math.ceil(len(group)/batch) for group in groups)
@@ -36,6 +42,12 @@ def main():
         or sum(s['steps'] for s in p.s['training_records'])!=training_steps
         or p.s['merges']!=list(range(tasks)) or p.s['history'].committed!=set(range(tasks))):
         raise ValueError('formal protocol incomplete')
+    if tasks<total_tasks:
+        if p.s['phase']!='task_start' or not (p.out/f'T{tasks}.pt').is_file():
+            raise ValueError('Missing committed prefix checkpoint')
+        write(root,reports/'PREFIX.json',dict(status='completed',tasks=tasks,
+             wall_seconds=time.monotonic()-begin,all_stage_reloads_verified=True))
+        return
     p.restore();p.s['task']=tasks-1;merged=p.evaluate(False);p.s['task']=tasks
     expected=copy.deepcopy(p.s['stages'][-1]);validated=copy.deepcopy(merged)
     # BA merge is FP32: continuous evaluator diagnostics can change by tiny

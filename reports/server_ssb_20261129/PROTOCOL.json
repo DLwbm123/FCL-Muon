@@ -1,0 +1,17 @@
+{
+  "study": "Server-only norm-matched spectral balancing in pure RRS ImageNet-R",
+  "reference_commit": "9cb514c9f3be2ca2d6fcc82f1be926945d1a12ca",
+  "training_configuration": "Exact archived ImageNet-R seed-specific configuration and manifests. Keep ten tasks in the model and stop at a committed T5 for screening. Same local AdamW, rank-32 Shared-RRS, compressed RRS and statistical packets, and four shared readouts.",
+  "arms": {
+    "A": {"p": 1.0, "beta": 0.0},
+    "B": {"p": 0.0, "beta": 0.0},
+    "C": {"p": 0.5, "beta": 0.0},
+    "D": {"p": 0.0, "beta": 0.9}
+  },
+  "screen": "On seed 0 run all four arms through T5. Release B/C/D after A reproduces archived T1 branch readouts exactly. Require all A training readouts through T5 to match the archive.",
+  "gate": "For each candidate compare full migration raw AIA@5 and new-class contribution vs archived FedAvg. Pass if delta AIA >= 0.20 pp or if sample-weighted new-class contribution >= 0.30 pp and delta AIA >= 0. Select by paired AIA, ties B then C then D.",
+  "followup": "If a candidate passes and twice its measured T5 duration is <=14h and fits the remaining time with a 1h reporting reserve, extend winner seed 0 and runner-up seed 0 from their committed T5 and run winner seeds 1 and 2 to T10. Otherwise run winner seeds 1 and 2 through T5. If none passes, use highest AIA@5 candidate for the seed 1 and 2 T5 check.",
+  "analysis": "Use equal task weighting, raw all-seen AIA and endpoint accuracy. Weight old/new contributions by the respective counts within each stage. Report paired mean/SD, full-vs-translation interaction, per-round and cumulative effective ranks. Report T5 endpoints as T5, and disclose the historical seed 1 terminal translation merge exception.",
+  "resources": {"physical_gpus": [0, 1, 2, 3], "wall_seconds": 86400, "write_stop_bytes": 16000000000, "required_free_mib": 4096},
+  "qualification": "Historical results are fixed. The seed 0 pilot is used for selection. Keep strict same-representation reload checks and record cross-merge mismatches without qualifying failed terminal exports."
+}
