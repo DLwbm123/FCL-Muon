@@ -39,6 +39,6 @@ def write(root, path, value):
 
 def save(root, path, value):
     with lock(root):
-        if allocated(os.environ.get('COHORT_ROOT',root))+1_500_000_000 >= 18_000_000_000:
+        if allocated(os.environ.get('COHORT_ROOT',root))+1_500_000_000 >= int(os.environ.get('STORAGE_LIMIT_BYTES', 18_000_000_000)):
             raise RuntimeError('storage reserve reached; existing checkpoint retained')
         atomic_save(value, path)

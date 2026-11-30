@@ -53,7 +53,7 @@ def supervise(root):
     deadline = run["deadline"]
     live, records = {}, {}
     stop = False
-    phase = "screen" if run.get("pilot_only") else "reproduce_t1"
+    phase = "reproduce_t1"
 
     def on_signal(*_):
         nonlocal stop
@@ -92,7 +92,7 @@ def supervise(root):
             valid = code == 0 and receipt.is_file() and load(receipt)["status"] == "completed"
             records[key].update(status="completed" if valid else "failed", exit_code=code, finished=time.time())
             del live[key]
-            if not valid and not run.get("pilot_only"):
+            if not valid:
                 raise RuntimeError(f"Worker {key} failed validation, exit {code}")
         report("running")
 
@@ -122,21 +122,6 @@ def supervise(root):
             cycle()
 
     try:
-        if run.get("pilot_only"):
-            for lane, gpu in run["pilot_only"].items():
-                start(lane, 5, gpu)
-            drain()
-            failures = [key for key, receipt in records.items() if receipt["status"] != "completed"]
-            if failures:
-                raise RuntimeError("Invalid T5 receipts for " + ", ".join(failures))
-            screen = {lane: compare(stage(lane, 5)["stages"], ref["0"][:5], "full")
-                      for lane in run["pilot_only"]}
-            passed = [lane for lane, result in screen.items() if result["aia_pp"] >= .20 or
-                      (result["aia_pp"] >= 0 and result["new_contribution_pp"] >= .30)]
-            write(root, root/"decision.json", dict(status="frozen_decision", screen=screen,
-                  passed=passed, followup_stages=5))
-            report("completed")
-            return
         if run.get("resume_control"):
             start("a0", 5, a_gpu, resume=True, log_name="output5b.log")
         else:

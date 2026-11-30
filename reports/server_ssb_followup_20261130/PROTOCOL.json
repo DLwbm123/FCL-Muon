@@ -1,0 +1,25 @@
+{
+  "study": "ImageNet-R round 2, server-only LoRA-B aggregation in pure RRS",
+  "plan_version": "SSB_round2_plan.md 2026-11-30",
+  "reference_commit": "597f0abd16a77c2600d7616c61390f37f140c67b",
+  "training": "ImageNet-R, Dirichlet alpha=0.05, same pretrained backbone, seeds 0/1/2, tasks, partitions, local AdamW, pure RRS, packets, statistical migration and four readouts as archived FedAvg. No server momentum. Recompute the size-weighted G from received client endpoints in FP64 for the new arms. The FedAvg shadow run deploys the exact old proposal.",
+  "arms": {
+    "A0": {"label": "FedAvg", "mode": "fedavg", "rule": "Archived control. Run seed 0 task 1 in shadow mode only for precheck."},
+    "B": {"label": "Previous Frobenius SSB (p=0)", "mode": "ssb_fro", "rule": "Archived control, match G Frobenius norm with flat active spectrum."},
+    "C": {"label": "Previous Frobenius SSB (p=0.5)", "rule": "Archived control."},
+    "S1": {"label": "FedAvg shrink", "mode": "fedavg_shrink", "rule": "Scale G by ||G||_F/(sqrt(q)*sigma1)."},
+    "S2": {"label": "Top-matched SSB", "mode": "ssb_top", "rule": "Set all active singular values to sigma1."},
+    "S3": {"label": "FedAvg top norm", "mode": "fedavg_top_norm", "rule": "Scale G by sqrt(q)*sigma1/||G||_F."},
+    "S4": {"label": "Frobenius consensus", "mode": "ssb_consensus", "rule": "Use a_i on the singular basis and match ||G||_F."},
+    "S5": {"label": "Top-anchored consensus", "mode": "ssb_consensus_top", "rule": "Use sigma1*a_i on the singular basis."}
+  },
+  "precheck": "Shadow FedAvg seed 0 to T1. Require archived T1 readout equality before measuring the median over active layer-rounds of the lower-half singular-index consensus medians. If >=0.95, run S2/S3/S1. Otherwise run S2/S3/S5/S4. Always pair S2 and S3 in the same wave.",
+  "consensus": "a_i = sigma_i / sum_k w_k abs(u_i^T dB_k v_i), clamped to [0,1]. Active sigma_i > 1e-12*sigma1. Ties in Spearman receive average ranks and undefined values are null.",
+  "gate_A": "Full ΔAIA@5 >=0.20 pp or (new contribution >=0.30 pp and ΔAIA@5>=0). S2/S5 also need >=0.10 pp AIA advantage vs S3. S3 itself is a step-only diagnostic. Rank qualified candidates by ΔAIA@5 then ascending arm number; take at most two.",
+  "gate_B": "Rerun selected candidates on seeds 1/2 at T5. Include S3 seeds 1/2 for every selected S2/S5. If S4 leads, include S1 seed 0 and the second-ranked candidate on seed 1 where not already covered. Require mean ΔAIA@5>=0.15 pp and all three deltas>0. S2/S5 also need mean AIA advantage >=0.10 pp vs S3.",
+  "gate_C": "Extend only candidates that pass G-B from their same-arm committed T5 to T10. Require verified T10 and mean ΔAIA@10>=0 plus mean ΔT10>=0 before supporting adoption.",
+  "stop": "No G-A candidate ends after screen. No G-B candidate ends after T5 confirmation. Record budget or validation issues separately from gate outcomes.",
+  "outputs": "Full and all other readouts per stage, spectral and consensus summaries. Figure uses identity T5 raw forgetting versus full migration sample-weighted new-class contribution, with previous A0/B/C and available new variants. Mark skipped arms and compare paired seeds descriptively.",
+  "direct_contrasts": [["S1","B"],["S2","S3"],["S2","A0"],["S4","B"],["S5","S2"],["S5","S3"]],
+  "resources": {"physical_gpus": [5,6,7], "slots": ["5","6","7","5"], "required_free_mib": 4096, "wall_seconds": 43200, "write_stop_bytes": 26000000000, "checkpoint_limit_bytes": 28000000000}
+}

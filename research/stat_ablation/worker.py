@@ -3,8 +3,10 @@ from .runtime import setup,build,validate
 from research.adamw_t10.storage import write
 
 
-def main():
+def main(server_agg=None):
     setup();root,f=validate();p=build({k:f[k] for k in ('started','deadline')});arm=p.cfg['arm']
+    if server_agg is not None and server_agg != p.cfg.get('server_round2', {}).get('mode', 'fedavg'):
+        raise ValueError('Server aggregation differs from the frozen run')
     reports=root/'src/reports'/arm;reports.mkdir(exist_ok=True)
     if (p.out/'latest.pt').exists():
         if os.environ.get('RESUME_WORKER')!='1':raise RuntimeError('fresh launch expected; audit recovery')
@@ -12,7 +14,8 @@ def main():
     begin=time.monotonic()
     total_tasks=p.cfg['tasks']
     tasks=int(os.environ.get('STOP_AFTER',total_tasks))
-    if tasks not in (5,total_tasks) or p.s['task']>tasks:
+    allowed = (1, 5, total_tasks) if p.cfg.get('server_round2', {}).get('mode') == 'fedavg' else (5, total_tasks)
+    if tasks not in allowed or p.s['task']>tasks:
         raise ValueError('Invalid experiment stop stage')
     while p.s['phase']!='complete' and p.s['task']<tasks:
         old=p.s['phase'];p.step()
@@ -28,7 +31,7 @@ def main():
                 communication=p.s['communication'],branch_statistics_upload=p.s['branch_statistics_upload'],route_records=p.s.get('route_records',[]),
                 client_rounds=len(p.s['training_records']),training_visits=sum(s['visited'] for s in p.s['training_records']),
                 training_steps=sum(s['steps'] for s in p.s['training_records']),loader_accesses=p.accesses,wall_seconds=time.monotonic()-begin)
-            if 'server_ssb' in p.cfg:
+            if 'server_ssb' in p.cfg or 'server_round2' in p.cfg:
                 record['ssb_diagnostics']=p.s['ssb_diagnostics']
             write(root,reports/f'T{record["task"]}.json',record)
             print(json.dumps(dict(task=record['task'],raw_AIA=record['branch_raw_AIA'])),flush=True)
@@ -69,4 +72,10 @@ def main():
         peak_cuda_reserved_bytes=torch.cuda.max_memory_reserved()))
 
 
-if __name__=='__main__':main()
+if __name__ == '__main__':
+    import argparse
+    from .ssb_round2 import MODES
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--server_agg', choices=MODES, help='Validate the frozen server aggregation setting')
+    main(parser.parse_args().server_agg)

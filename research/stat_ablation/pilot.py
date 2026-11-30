@@ -31,6 +31,10 @@ class AblationPilot(HeadPilot):
         else:self.s['evaluator_old_anchor']=None
 
     def local_gram(self,k):
+        if 'server_round2' in self.cfg:
+            # Keep the received endpoints until this round is aggregated.
+            self.s.setdefault('round2_client_B', []).append(
+                [b.detach().cpu().clone() for b in self.model.b_parameters()])
         if self.s['task']+1 in self.cfg['diagnostic_tasks'] and self.s['round']==self.cfg['rounds']-1:
             with observe(self.model):
                 z,y=self._features(k)
@@ -49,7 +53,10 @@ class AblationPilot(HeadPilot):
                     for k in range(self.cfg['clients']):s['anchor_features'][k]=self._features(k)
                 finally:
                     for b,v in zip(bs,snapshot):b.copy_(v)
-            if 'server_ssb' in self.cfg:
+            if 'server_round2' in self.cfg:
+                from .ssb_round2 import apply
+                apply(self, bs, last_round)
+            elif 'server_ssb' in self.cfg:
                 from .ssb import apply
                 apply(self, bs, last_round)
             for b,v in zip(bs,s['agg_B']):b.copy_(v)
