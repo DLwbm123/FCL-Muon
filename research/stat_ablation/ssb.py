@@ -15,10 +15,13 @@ def effective_rank(matrix):
 
 
 @torch.no_grad()
-def balanced_update(current, fedavg, p, beta=0.0, previous=None):
+def balanced_update(current, fedavg, p, beta=0.0, previous=None, *, step_scale=1.0):
     delta = fedavg.double() - current.double()
     if p == 1.0 and beta == 0.0:
-        return fedavg, None, delta
+        if step_scale == 1.0:
+            return fedavg, None, delta
+        step = delta * step_scale
+        return (current.double() + step).to(current.dtype), None, step
     moment = delta if previous is None or beta == 0.0 else beta * previous + delta
     norm = delta.norm()
     if norm == 0:
@@ -28,7 +31,7 @@ def balanced_update(current, fedavg, p, beta=0.0, previous=None):
     if not keep.any():
         return fedavg, moment if beta else None, delta
     direction = (u[:, keep] * singular[keep].pow(p)) @ vh[keep]
-    step = direction * (norm / direction.norm())
+    step = direction * (norm * step_scale / direction.norm())
     if not torch.isfinite(step).all():
         raise ArithmeticError("Nonfinite server SSB step")
     return (current.double() + step).to(current.dtype), moment if beta else None, step
@@ -45,7 +48,8 @@ def apply(pilot, parameters, last_round):
     for layer, (start, fedavg, previous) in enumerate(
         zip(round_starts, proposals, state["ssb_momentum"], strict=True)
     ):
-        updated, moment, step = balanced_update(start, fedavg, config["p"], config["beta"], previous)
+        updated, moment, step = balanced_update(start, fedavg, config["p"], config["beta"], previous,
+                                               step_scale=config.get("step_scale", 1.0))
         proposals[layer] = updated
         state["ssb_momentum"][layer] = moment
         raw = fedavg.double() - start.double()

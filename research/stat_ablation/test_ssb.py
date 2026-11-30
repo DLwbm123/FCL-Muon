@@ -13,6 +13,15 @@ class ServerBalancingTests(unittest.TestCase):
         self.assertIs(got, proposal)
         self.assertIsNone(state)
 
+    def test_fedavg_step_control_preserves_direction(self):
+        start = torch.tensor([[0.3, -1.4], [0.2, 0.7]])
+        proposal = torch.tensor([[1.2, -2.8], [0.7, 0.5]])
+        updated, state, step = balanced_update(start, proposal, 1.0, step_scale=0.6)
+        expected = 0.6 * (proposal.double() - start.double())
+        torch.testing.assert_close(step, expected, atol=0, rtol=0)
+        torch.testing.assert_close(updated, (start.double() + expected).float(), atol=0, rtol=0)
+        self.assertIsNone(state)
+
     def test_full_balance_on_active_support_and_same_norm(self):
         start = torch.zeros(5, 3, dtype=torch.float32)
         proposal = start.clone()
