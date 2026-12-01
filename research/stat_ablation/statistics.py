@@ -98,12 +98,18 @@ def class_wire(full_wire,d,q,c,mode):
     return full_wire
 
 
+def dense_scatter(z, labels, classes):
+    z = z.double()
+    exact_means = torch.stack([z[labels==c].mean(0) if bool((labels==c).any()) else torch.zeros_like(z[0])
+                               for c in range(classes)])
+    residual = z-exact_means[labels]
+    return residual.T@residual
+
+
 def dense_packet(z,labels,classes,R):
     packet,_,_=local_packet(z,z,labels,classes,R,rank=min(64,z.shape[1]))
     means=packet['means']
     # Match the encoded branch's FP32 class means; only scatter encoding differs.
-    exact_means=torch.stack([z[labels==c].double().mean(0) if bool((labels==c).any()) else torch.zeros(z.shape[1],dtype=torch.float64) for c in range(classes)])
-    residual=z.double()-exact_means[labels]
-    packet['scatter']=residual.T@residual
+    packet['scatter']=dense_scatter(z,labels,classes)
     wire=packet['counts'].long().numpy().astype('<i8').tobytes()+means.float().numpy().astype('<f4').tobytes()+packet['scatter'].numpy().astype('<f8').tobytes()
     return packet,wire

@@ -9,7 +9,7 @@ import torch.nn.functional as F
 from research.adamw_t10.storage import write
 from research.stat_ablation.oat import lda
 from research.stat_ablation.runtime import build, setup, validate
-from research.stat_ablation.statistics import local_packet, merge
+from research.stat_ablation.statistics import dense_scatter, local_packet, merge
 from research.transfer_validation.frozen_stage import restore_model
 
 
@@ -58,20 +58,29 @@ def dense_stats(z,y,classes):
     return dict(counts=counts,means=means,scatter=residual.T@residual)
 
 
-def compressed_group(items, pilot, group):
-    cpt = pilot.cfg["cpt"]
-    packets = [local_packet(z,z,y-group*cpt,cpt,pilot.R,pilot.cfg["head_rank"])[0] for z,y in items]
-    return merge(packets,None,pilot.R,mode="identity")[0]
+def dense_packets(packets, items, offset, cpt):
+    return [dict(packet,scatter=dense_scatter(z,y-offset,cpt))
+            for packet,(z,y) in zip(packets,items,strict=True)]
 
 
-def oracle(pilot, groups):
-    packed = [compressed_group(items,pilot,i) for i,items in enumerate(groups)]
+def oracle(pilot, groups, *, matched_dense=False):
+    cpt=pilot.cfg["cpt"]
+    packed,dense_groups=[],[]
+    for i,items in enumerate(groups):
+        batch=[local_packet(z,z,y-i*cpt,cpt,pilot.R,pilot.cfg["head_rank"])[0] for z,y in items]
+        packed.append(merge(batch,None,pilot.R,mode="identity")[0])
+        if matched_dense:
+            dense_groups.append(merge(dense_packets(batch,items,i*cpt,cpt),None,pilot.R,mode="identity")[0])
     compressed = dict(counts=torch.cat([p["counts"] for p in packed]),
                       means=torch.cat([p["means"] for p in packed]),scatter=sum(p["scatter"] for p in packed))
     z,y = (torch.cat(v) for v in zip(*(pair for group in groups for pair in group),strict=True))
-    dense = dense_stats(z,y,len(groups)*pilot.cfg["cpt"])
+    dense = dense_stats(z,y,len(groups)*cpt)
+    if matched_dense and any(not torch.equal(x[key],y[key])
+                             for x,y in zip(packed,dense_groups,strict=True) for key in ("counts","means")):
+        raise ArithmeticError("Codec control changed counts or class means")
+    oracle_dense = dict(compressed,scatter=sum(p["scatter"] for p in dense_groups)) if matched_dense else dense
     heads = {}
-    for name,state in (("oracle",dense),("oracle_rank64",compressed)):
+    for name,state in (("oracle",oracle_dense),("oracle_rank64",compressed)):
         _,w,b = lda(state["means"],state["scatter"],state["counts"].sum())
         heads[name]=(w,b)
     return dense,compressed,heads

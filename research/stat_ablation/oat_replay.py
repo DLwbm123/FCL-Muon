@@ -12,7 +12,7 @@ from fcl.adapter_factors import install_factors
 from research.adamw_t10.storage import allocated,save,write
 from research.stat_ablation.oat import fit_grid,lda,local_sums,select_bandwidth
 from research.stat_ablation.oat_backfill import read
-from research.stat_ablation.oat_oracle import accuracy,collect_full,dense_stats,features,oracle,test_matrix,train_features
+from research.stat_ablation.oat_oracle import accuracy,collect_full,dense_packets,dense_stats,features,oracle,test_matrix,train_features
 from research.stat_ablation.runtime import build,setup
 from research.stat_ablation.statistics import local_packet,merge
 
@@ -60,6 +60,7 @@ def extract():
     cpt=p.cfg["cpt"]
     states={m:None for m in ("identity","translation","full","mean_only")}
     stages=[]
+    dense_state=None
     train_dir=Path(job["train"])/"src/runs/rrs_shared"
     for t in range(1,tasks+1):
         p.budget()
@@ -84,14 +85,21 @@ def extract():
             certificate=collect_full(z,y,(w,b),archive["stages"][t-1]["branch_readouts"][mode],cpt)
             checks[mode]={k:v for k,v in certificate.items() if k!="accuracy"}
             row[mode]=certificate["accuracy"]
-        truth,_,heads=oracle(p,groups)
+        plain=dense_packets(packets,current,(t-1)*cpt,cpt)
+        dense_state,dw,db,_=merge(plain,dense_state,p.R,mode="full")
         full=states["full"]
-        true_old=truth["means"][:-cpt]
-        hybrid=torch.cat((true_old,full["means"][-cpt:]))
-        _,w,b=lda(hybrid,full["scatter"],full["counts"].sum())
-        heads["oracle_mean"]=(w,b)
+        if any(not torch.equal(full[k],dense_state[k]) for k in ("counts","means")):
+            raise ArithmeticError("Dense Full changed the original learned mean transport or class counts")
+        row["full_dense"]=scores(z,y,(dw,db),cpt)
+        truth,rank_oracle,heads=oracle(p,groups,matched_dense=True)
+        for name,estimate in (("oracle_mean",full),("oracle_mean_dense",dense_state)):
+            hybrid=torch.cat((rank_oracle["means"][:-cpt],estimate["means"][-cpt:]))
+            _,w,b=lda(hybrid,estimate["scatter"],estimate["counts"].sum())
+            heads[name]=(w,b)
         for mode,head in heads.items():
             row[mode]=scores(z,y,head,cpt)
+        if t==1 and (row["full"]!=row["oracle_rank64"] or row["full_dense"]!=row["oracle"]):
+            raise ArithmeticError("There are no old classes at T1: matched oracle and Full should coincide")
         old_groups=[xy for group in groups[:-1] for xy in group]
         if old_groups:
             zx,zy=(torch.cat(xs) for xs in zip(*old_groups,strict=True))
@@ -109,7 +117,7 @@ def extract():
     write(out,out/"V0.json",dict(status="completed",seed=p.cfg["seed"],mode=job["mode"],tasks=tasks,
           stages=stages,aia=means,zero_optimizer_updates=True,
           rank64_gap_pp=means["oracle_rank64"]-means["full"],
-          dense_gap_pp=means["oracle"]-means["full"]))
+          dense_gap_pp=means["oracle"]-means["full_dense"]))
 
 
 def display_accuracy(row):

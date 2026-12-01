@@ -4,7 +4,9 @@ import unittest
 import torch
 
 from .oat import finalize, fit_grid, lda, local_sums, mahalanobis_min, select_bandwidth
-from .statistics import merge, projection
+from .statistics import local_packet, merge, projection
+from .oat_oracle import dense_packets, oracle
+from types import SimpleNamespace
 
 
 class OATTests(unittest.TestCase):
@@ -58,6 +60,20 @@ class OATTests(unittest.TestCase):
         result = fit_grid([local_sums(self.z0,self.z,self.r,self.model,(math.inf,))],self.r)[math.inf]
         for a,b in zip(legacy,result[:2],strict=True):
             torch.testing.assert_close(a,b,rtol=1e-11,atol=1e-11)
+
+    def test_scatter_control_changes_only_scatter(self):
+        labels=torch.arange(len(self.z))%4
+        clients=list(zip(self.z.chunk(2),labels.chunk(2),strict=True))
+        packets=[local_packet(x,x,y,4,self.r,rank=2)[0] for x,y in clients]
+        plain=dense_packets(packets,clients,0,4)
+        for low,dense in zip(packets,plain,strict=True):
+            self.assertTrue(all(torch.equal(dense[k],v) for k,v in low.items() if k!="scatter"))
+            self.assertFalse(torch.equal(dense["scatter"],low["scatter"]))
+        pilot=SimpleNamespace(cfg={"cpt":4,"head_rank":2},R=self.r)
+        _,_,heads=oracle(pilot,[clients],matched_dense=True)
+        _,w,b,_=merge(plain,None,self.r)
+        torch.testing.assert_close(w,heads["oracle"][0],rtol=0,atol=0)
+        torch.testing.assert_close(b,heads["oracle"][1],rtol=0,atol=0)
 
     def test_mixture_shift_reduces_old_mean_error_under_ess_gate(self):
         a,b = .1*self.rand(1200,8), .1*self.rand(22800,8)

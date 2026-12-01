@@ -1,0 +1,7 @@
+{
+  "reference": "Original PROTOCOL.json within the same run",
+  "change": "Before V0, add a 2\u00d72 with rank64 and dense versions of Full and oracle. Preserve the exact Full transport and wire-rounded means/counts; dense uses unencoded client within-class scatter on the same features for both Full and oracle.",
+  "controls": "All four archived rank64 readouts still undergo C0. Rank64 oracle minus rank64 Full remains the seed0 G0 metric. The dense oracle preview used fully exact class means; matched V0 dense oracle uses the same wire-rounded means as the rank64 oracle.",
+  "outputs": "Produce same-codec oracle minus Full for every stage and codec contrasts in both Full and oracle. Report S2 minus A0 (both oracle codecs) for each T1\u2013T5 stage even if G0 stops OAT, provided both factor archives pass validation.",
+  "schedule": "Use the original budget and do not restart the training workers. Extract S2 V0 alongside A0 V0 when the already running S2 factor backfill has passed validation. Keep G0 and subsequent weighted replay authorization as specified originally."
+}
