@@ -1,0 +1,2818 @@
+{
+  "initial_status": "completed",
+  "status": "seed0_v0_verified",
+  "failed_phase": null,
+  "initial_exit": {
+    "2a": 0,
+    "2b": 0,
+    "1b": 0,
+    "3b": 0,
+    "1a": 0,
+    "3a": 0
+  },
+  "replay_exit": {
+    "4b": 0,
+    "4a": 0
+  },
+  "gates": {
+    "G0_seed0": {
+      "gap_pp": 0.8087001861764236,
+      "seeds": [
+        1
+      ],
+      "decision": "add_seed1_then_assess"
+    },
+    "V2_oracle_limit": {
+      "stages": [
+        {
+          "task": 1,
+          "oracle_rank64": 0.3683241252302026,
+          "oracle": 0.1841620626151013
+        },
+        {
+          "task": 2,
+          "oracle_rank64": 0.7942811755361397,
+          "oracle": 0.6354249404289118
+        },
+        {
+          "task": 3,
+          "oracle_rank64": 0.5518763796909493,
+          "oracle": 0.16556291390728478
+        },
+        {
+          "task": 4,
+          "oracle_rank64": 0.400320256204964,
+          "oracle": 0.5604483586869495
+        },
+        {
+          "task": 5,
+          "oracle_rank64": 0.03207184092366902,
+          "oracle": 0.12828736369467608
+        }
+      ]
+    }
+  },
+  "elapsed_hours": 3.606127707163493,
+  "artifacts": {
+    "3a_AUDIT.json": {
+      "status": "completed",
+      "mode": "A0",
+      "tasks": 10,
+      "anchors": [
+        {
+          "stage": 1,
+          "tensors": 186,
+          "max_abs": 0.0,
+          "different_tensors": {},
+          "tensor_max_abs": {
+            "cls_token": 0.0,
+            "pos_embed": 0.0,
+            "patch_embed.proj.weight": 0.0,
+            "patch_embed.proj.bias": 0.0,
+            "blocks.0.norm1.weight": 0.0,
+            "blocks.0.norm1.bias": 0.0,
+            "blocks.0.attn.qkv.Bq": 0.0,
+            "blocks.0.attn.qkv.Bv": 0.0,
+            "blocks.0.attn.qkv.A": 0.0,
+            "blocks.0.attn.qkv.base.weight": 0.0,
+            "blocks.0.attn.qkv.base.bias": 0.0,
+            "blocks.0.attn.proj.weight": 0.0,
+            "blocks.0.attn.proj.bias": 0.0,
+            "blocks.0.norm2.weight": 0.0,
+            "blocks.0.norm2.bias": 0.0,
+            "blocks.0.mlp.fc1.weight": 0.0,
+            "blocks.0.mlp.fc1.bias": 0.0,
+            "blocks.0.mlp.fc2.weight": 0.0,
+            "blocks.0.mlp.fc2.bias": 0.0,
+            "blocks.1.norm1.weight": 0.0,
+            "blocks.1.norm1.bias": 0.0,
+            "blocks.1.attn.qkv.Bq": 0.0,
+            "blocks.1.attn.qkv.Bv": 0.0,
+            "blocks.1.attn.qkv.A": 0.0,
+            "blocks.1.attn.qkv.base.weight": 0.0,
+            "blocks.1.attn.qkv.base.bias": 0.0,
+            "blocks.1.attn.proj.weight": 0.0,
+            "blocks.1.attn.proj.bias": 0.0,
+            "blocks.1.norm2.weight": 0.0,
+            "blocks.1.norm2.bias": 0.0,
+            "blocks.1.mlp.fc1.weight": 0.0,
+            "blocks.1.mlp.fc1.bias": 0.0,
+            "blocks.1.mlp.fc2.weight": 0.0,
+            "blocks.1.mlp.fc2.bias": 0.0,
+            "blocks.2.norm1.weight": 0.0,
+            "blocks.2.norm1.bias": 0.0,
+            "blocks.2.attn.qkv.Bq": 0.0,
+            "blocks.2.attn.qkv.Bv": 0.0,
+            "blocks.2.attn.qkv.A": 0.0,
+            "blocks.2.attn.qkv.base.weight": 0.0,
+            "blocks.2.attn.qkv.base.bias": 0.0,
+            "blocks.2.attn.proj.weight": 0.0,
+            "blocks.2.attn.proj.bias": 0.0,
+            "blocks.2.norm2.weight": 0.0,
+            "blocks.2.norm2.bias": 0.0,
+            "blocks.2.mlp.fc1.weight": 0.0,
+            "blocks.2.mlp.fc1.bias": 0.0,
+            "blocks.2.mlp.fc2.weight": 0.0,
+            "blocks.2.mlp.fc2.bias": 0.0,
+            "blocks.3.norm1.weight": 0.0,
+            "blocks.3.norm1.bias": 0.0,
+            "blocks.3.attn.qkv.Bq": 0.0,
+            "blocks.3.attn.qkv.Bv": 0.0,
+            "blocks.3.attn.qkv.A": 0.0,
+            "blocks.3.attn.qkv.base.weight": 0.0,
+            "blocks.3.attn.qkv.base.bias": 0.0,
+            "blocks.3.attn.proj.weight": 0.0,
+            "blocks.3.attn.proj.bias": 0.0,
+            "blocks.3.norm2.weight": 0.0,
+            "blocks.3.norm2.bias": 0.0,
+            "blocks.3.mlp.fc1.weight": 0.0,
+            "blocks.3.mlp.fc1.bias": 0.0,
+            "blocks.3.mlp.fc2.weight": 0.0,
+            "blocks.3.mlp.fc2.bias": 0.0,
+            "blocks.4.norm1.weight": 0.0,
+            "blocks.4.norm1.bias": 0.0,
+            "blocks.4.attn.qkv.Bq": 0.0,
+            "blocks.4.attn.qkv.Bv": 0.0,
+            "blocks.4.attn.qkv.A": 0.0,
+            "blocks.4.attn.qkv.base.weight": 0.0,
+            "blocks.4.attn.qkv.base.bias": 0.0,
+            "blocks.4.attn.proj.weight": 0.0,
+            "blocks.4.attn.proj.bias": 0.0,
+            "blocks.4.norm2.weight": 0.0,
+            "blocks.4.norm2.bias": 0.0,
+            "blocks.4.mlp.fc1.weight": 0.0,
+            "blocks.4.mlp.fc1.bias": 0.0,
+            "blocks.4.mlp.fc2.weight": 0.0,
+            "blocks.4.mlp.fc2.bias": 0.0,
+            "blocks.5.norm1.weight": 0.0,
+            "blocks.5.norm1.bias": 0.0,
+            "blocks.5.attn.qkv.Bq": 0.0,
+            "blocks.5.attn.qkv.Bv": 0.0,
+            "blocks.5.attn.qkv.A": 0.0,
+            "blocks.5.attn.qkv.base.weight": 0.0,
+            "blocks.5.attn.qkv.base.bias": 0.0,
+            "blocks.5.attn.proj.weight": 0.0,
+            "blocks.5.attn.proj.bias": 0.0,
+            "blocks.5.norm2.weight": 0.0,
+            "blocks.5.norm2.bias": 0.0,
+            "blocks.5.mlp.fc1.weight": 0.0,
+            "blocks.5.mlp.fc1.bias": 0.0,
+            "blocks.5.mlp.fc2.weight": 0.0,
+            "blocks.5.mlp.fc2.bias": 0.0,
+            "blocks.6.norm1.weight": 0.0,
+            "blocks.6.norm1.bias": 0.0,
+            "blocks.6.attn.qkv.Bq": 0.0,
+            "blocks.6.attn.qkv.Bv": 0.0,
+            "blocks.6.attn.qkv.A": 0.0,
+            "blocks.6.attn.qkv.base.weight": 0.0,
+            "blocks.6.attn.qkv.base.bias": 0.0,
+            "blocks.6.attn.proj.weight": 0.0,
+            "blocks.6.attn.proj.bias": 0.0,
+            "blocks.6.norm2.weight": 0.0,
+            "blocks.6.norm2.bias": 0.0,
+            "blocks.6.mlp.fc1.weight": 0.0,
+            "blocks.6.mlp.fc1.bias": 0.0,
+            "blocks.6.mlp.fc2.weight": 0.0,
+            "blocks.6.mlp.fc2.bias": 0.0,
+            "blocks.7.norm1.weight": 0.0,
+            "blocks.7.norm1.bias": 0.0,
+            "blocks.7.attn.qkv.Bq": 0.0,
+            "blocks.7.attn.qkv.Bv": 0.0,
+            "blocks.7.attn.qkv.A": 0.0,
+            "blocks.7.attn.qkv.base.weight": 0.0,
+            "blocks.7.attn.qkv.base.bias": 0.0,
+            "blocks.7.attn.proj.weight": 0.0,
+            "blocks.7.attn.proj.bias": 0.0,
+            "blocks.7.norm2.weight": 0.0,
+            "blocks.7.norm2.bias": 0.0,
+            "blocks.7.mlp.fc1.weight": 0.0,
+            "blocks.7.mlp.fc1.bias": 0.0,
+            "blocks.7.mlp.fc2.weight": 0.0,
+            "blocks.7.mlp.fc2.bias": 0.0,
+            "blocks.8.norm1.weight": 0.0,
+            "blocks.8.norm1.bias": 0.0,
+            "blocks.8.attn.qkv.Bq": 0.0,
+            "blocks.8.attn.qkv.Bv": 0.0,
+            "blocks.8.attn.qkv.A": 0.0,
+            "blocks.8.attn.qkv.base.weight": 0.0,
+            "blocks.8.attn.qkv.base.bias": 0.0,
+            "blocks.8.attn.proj.weight": 0.0,
+            "blocks.8.attn.proj.bias": 0.0,
+            "blocks.8.norm2.weight": 0.0,
+            "blocks.8.norm2.bias": 0.0,
+            "blocks.8.mlp.fc1.weight": 0.0,
+            "blocks.8.mlp.fc1.bias": 0.0,
+            "blocks.8.mlp.fc2.weight": 0.0,
+            "blocks.8.mlp.fc2.bias": 0.0,
+            "blocks.9.norm1.weight": 0.0,
+            "blocks.9.norm1.bias": 0.0,
+            "blocks.9.attn.qkv.Bq": 0.0,
+            "blocks.9.attn.qkv.Bv": 0.0,
+            "blocks.9.attn.qkv.A": 0.0,
+            "blocks.9.attn.qkv.base.weight": 0.0,
+            "blocks.9.attn.qkv.base.bias": 0.0,
+            "blocks.9.attn.proj.weight": 0.0,
+            "blocks.9.attn.proj.bias": 0.0,
+            "blocks.9.norm2.weight": 0.0,
+            "blocks.9.norm2.bias": 0.0,
+            "blocks.9.mlp.fc1.weight": 0.0,
+            "blocks.9.mlp.fc1.bias": 0.0,
+            "blocks.9.mlp.fc2.weight": 0.0,
+            "blocks.9.mlp.fc2.bias": 0.0,
+            "blocks.10.norm1.weight": 0.0,
+            "blocks.10.norm1.bias": 0.0,
+            "blocks.10.attn.qkv.Bq": 0.0,
+            "blocks.10.attn.qkv.Bv": 0.0,
+            "blocks.10.attn.qkv.A": 0.0,
+            "blocks.10.attn.qkv.base.weight": 0.0,
+            "blocks.10.attn.qkv.base.bias": 0.0,
+            "blocks.10.attn.proj.weight": 0.0,
+            "blocks.10.attn.proj.bias": 0.0,
+            "blocks.10.norm2.weight": 0.0,
+            "blocks.10.norm2.bias": 0.0,
+            "blocks.10.mlp.fc1.weight": 0.0,
+            "blocks.10.mlp.fc1.bias": 0.0,
+            "blocks.10.mlp.fc2.weight": 0.0,
+            "blocks.10.mlp.fc2.bias": 0.0,
+            "blocks.11.norm1.weight": 0.0,
+            "blocks.11.norm1.bias": 0.0,
+            "blocks.11.attn.qkv.Bq": 0.0,
+            "blocks.11.attn.qkv.Bv": 0.0,
+            "blocks.11.attn.qkv.A": 0.0,
+            "blocks.11.attn.qkv.base.weight": 0.0,
+            "blocks.11.attn.qkv.base.bias": 0.0,
+            "blocks.11.attn.proj.weight": 0.0,
+            "blocks.11.attn.proj.bias": 0.0,
+            "blocks.11.norm2.weight": 0.0,
+            "blocks.11.norm2.bias": 0.0,
+            "blocks.11.mlp.fc1.weight": 0.0,
+            "blocks.11.mlp.fc1.bias": 0.0,
+            "blocks.11.mlp.fc2.weight": 0.0,
+            "blocks.11.mlp.fc2.bias": 0.0,
+            "norm.weight": 0.0,
+            "norm.bias": 0.0
+          }
+        },
+        {
+          "stage": 5,
+          "tensors": 186,
+          "max_abs": 0.0,
+          "different_tensors": {},
+          "tensor_max_abs": {
+            "cls_token": 0.0,
+            "pos_embed": 0.0,
+            "patch_embed.proj.weight": 0.0,
+            "patch_embed.proj.bias": 0.0,
+            "blocks.0.norm1.weight": 0.0,
+            "blocks.0.norm1.bias": 0.0,
+            "blocks.0.attn.qkv.Bq": 0.0,
+            "blocks.0.attn.qkv.Bv": 0.0,
+            "blocks.0.attn.qkv.A": 0.0,
+            "blocks.0.attn.qkv.base.weight": 0.0,
+            "blocks.0.attn.qkv.base.bias": 0.0,
+            "blocks.0.attn.proj.weight": 0.0,
+            "blocks.0.attn.proj.bias": 0.0,
+            "blocks.0.norm2.weight": 0.0,
+            "blocks.0.norm2.bias": 0.0,
+            "blocks.0.mlp.fc1.weight": 0.0,
+            "blocks.0.mlp.fc1.bias": 0.0,
+            "blocks.0.mlp.fc2.weight": 0.0,
+            "blocks.0.mlp.fc2.bias": 0.0,
+            "blocks.1.norm1.weight": 0.0,
+            "blocks.1.norm1.bias": 0.0,
+            "blocks.1.attn.qkv.Bq": 0.0,
+            "blocks.1.attn.qkv.Bv": 0.0,
+            "blocks.1.attn.qkv.A": 0.0,
+            "blocks.1.attn.qkv.base.weight": 0.0,
+            "blocks.1.attn.qkv.base.bias": 0.0,
+            "blocks.1.attn.proj.weight": 0.0,
+            "blocks.1.attn.proj.bias": 0.0,
+            "blocks.1.norm2.weight": 0.0,
+            "blocks.1.norm2.bias": 0.0,
+            "blocks.1.mlp.fc1.weight": 0.0,
+            "blocks.1.mlp.fc1.bias": 0.0,
+            "blocks.1.mlp.fc2.weight": 0.0,
+            "blocks.1.mlp.fc2.bias": 0.0,
+            "blocks.2.norm1.weight": 0.0,
+            "blocks.2.norm1.bias": 0.0,
+            "blocks.2.attn.qkv.Bq": 0.0,
+            "blocks.2.attn.qkv.Bv": 0.0,
+            "blocks.2.attn.qkv.A": 0.0,
+            "blocks.2.attn.qkv.base.weight": 0.0,
+            "blocks.2.attn.qkv.base.bias": 0.0,
+            "blocks.2.attn.proj.weight": 0.0,
+            "blocks.2.attn.proj.bias": 0.0,
+            "blocks.2.norm2.weight": 0.0,
+            "blocks.2.norm2.bias": 0.0,
+            "blocks.2.mlp.fc1.weight": 0.0,
+            "blocks.2.mlp.fc1.bias": 0.0,
+            "blocks.2.mlp.fc2.weight": 0.0,
+            "blocks.2.mlp.fc2.bias": 0.0,
+            "blocks.3.norm1.weight": 0.0,
+            "blocks.3.norm1.bias": 0.0,
+            "blocks.3.attn.qkv.Bq": 0.0,
+            "blocks.3.attn.qkv.Bv": 0.0,
+            "blocks.3.attn.qkv.A": 0.0,
+            "blocks.3.attn.qkv.base.weight": 0.0,
+            "blocks.3.attn.qkv.base.bias": 0.0,
+            "blocks.3.attn.proj.weight": 0.0,
+            "blocks.3.attn.proj.bias": 0.0,
+            "blocks.3.norm2.weight": 0.0,
+            "blocks.3.norm2.bias": 0.0,
+            "blocks.3.mlp.fc1.weight": 0.0,
+            "blocks.3.mlp.fc1.bias": 0.0,
+            "blocks.3.mlp.fc2.weight": 0.0,
+            "blocks.3.mlp.fc2.bias": 0.0,
+            "blocks.4.norm1.weight": 0.0,
+            "blocks.4.norm1.bias": 0.0,
+            "blocks.4.attn.qkv.Bq": 0.0,
+            "blocks.4.attn.qkv.Bv": 0.0,
+            "blocks.4.attn.qkv.A": 0.0,
+            "blocks.4.attn.qkv.base.weight": 0.0,
+            "blocks.4.attn.qkv.base.bias": 0.0,
+            "blocks.4.attn.proj.weight": 0.0,
+            "blocks.4.attn.proj.bias": 0.0,
+            "blocks.4.norm2.weight": 0.0,
+            "blocks.4.norm2.bias": 0.0,
+            "blocks.4.mlp.fc1.weight": 0.0,
+            "blocks.4.mlp.fc1.bias": 0.0,
+            "blocks.4.mlp.fc2.weight": 0.0,
+            "blocks.4.mlp.fc2.bias": 0.0,
+            "blocks.5.norm1.weight": 0.0,
+            "blocks.5.norm1.bias": 0.0,
+            "blocks.5.attn.qkv.Bq": 0.0,
+            "blocks.5.attn.qkv.Bv": 0.0,
+            "blocks.5.attn.qkv.A": 0.0,
+            "blocks.5.attn.qkv.base.weight": 0.0,
+            "blocks.5.attn.qkv.base.bias": 0.0,
+            "blocks.5.attn.proj.weight": 0.0,
+            "blocks.5.attn.proj.bias": 0.0,
+            "blocks.5.norm2.weight": 0.0,
+            "blocks.5.norm2.bias": 0.0,
+            "blocks.5.mlp.fc1.weight": 0.0,
+            "blocks.5.mlp.fc1.bias": 0.0,
+            "blocks.5.mlp.fc2.weight": 0.0,
+            "blocks.5.mlp.fc2.bias": 0.0,
+            "blocks.6.norm1.weight": 0.0,
+            "blocks.6.norm1.bias": 0.0,
+            "blocks.6.attn.qkv.Bq": 0.0,
+            "blocks.6.attn.qkv.Bv": 0.0,
+            "blocks.6.attn.qkv.A": 0.0,
+            "blocks.6.attn.qkv.base.weight": 0.0,
+            "blocks.6.attn.qkv.base.bias": 0.0,
+            "blocks.6.attn.proj.weight": 0.0,
+            "blocks.6.attn.proj.bias": 0.0,
+            "blocks.6.norm2.weight": 0.0,
+            "blocks.6.norm2.bias": 0.0,
+            "blocks.6.mlp.fc1.weight": 0.0,
+            "blocks.6.mlp.fc1.bias": 0.0,
+            "blocks.6.mlp.fc2.weight": 0.0,
+            "blocks.6.mlp.fc2.bias": 0.0,
+            "blocks.7.norm1.weight": 0.0,
+            "blocks.7.norm1.bias": 0.0,
+            "blocks.7.attn.qkv.Bq": 0.0,
+            "blocks.7.attn.qkv.Bv": 0.0,
+            "blocks.7.attn.qkv.A": 0.0,
+            "blocks.7.attn.qkv.base.weight": 0.0,
+            "blocks.7.attn.qkv.base.bias": 0.0,
+            "blocks.7.attn.proj.weight": 0.0,
+            "blocks.7.attn.proj.bias": 0.0,
+            "blocks.7.norm2.weight": 0.0,
+            "blocks.7.norm2.bias": 0.0,
+            "blocks.7.mlp.fc1.weight": 0.0,
+            "blocks.7.mlp.fc1.bias": 0.0,
+            "blocks.7.mlp.fc2.weight": 0.0,
+            "blocks.7.mlp.fc2.bias": 0.0,
+            "blocks.8.norm1.weight": 0.0,
+            "blocks.8.norm1.bias": 0.0,
+            "blocks.8.attn.qkv.Bq": 0.0,
+            "blocks.8.attn.qkv.Bv": 0.0,
+            "blocks.8.attn.qkv.A": 0.0,
+            "blocks.8.attn.qkv.base.weight": 0.0,
+            "blocks.8.attn.qkv.base.bias": 0.0,
+            "blocks.8.attn.proj.weight": 0.0,
+            "blocks.8.attn.proj.bias": 0.0,
+            "blocks.8.norm2.weight": 0.0,
+            "blocks.8.norm2.bias": 0.0,
+            "blocks.8.mlp.fc1.weight": 0.0,
+            "blocks.8.mlp.fc1.bias": 0.0,
+            "blocks.8.mlp.fc2.weight": 0.0,
+            "blocks.8.mlp.fc2.bias": 0.0,
+            "blocks.9.norm1.weight": 0.0,
+            "blocks.9.norm1.bias": 0.0,
+            "blocks.9.attn.qkv.Bq": 0.0,
+            "blocks.9.attn.qkv.Bv": 0.0,
+            "blocks.9.attn.qkv.A": 0.0,
+            "blocks.9.attn.qkv.base.weight": 0.0,
+            "blocks.9.attn.qkv.base.bias": 0.0,
+            "blocks.9.attn.proj.weight": 0.0,
+            "blocks.9.attn.proj.bias": 0.0,
+            "blocks.9.norm2.weight": 0.0,
+            "blocks.9.norm2.bias": 0.0,
+            "blocks.9.mlp.fc1.weight": 0.0,
+            "blocks.9.mlp.fc1.bias": 0.0,
+            "blocks.9.mlp.fc2.weight": 0.0,
+            "blocks.9.mlp.fc2.bias": 0.0,
+            "blocks.10.norm1.weight": 0.0,
+            "blocks.10.norm1.bias": 0.0,
+            "blocks.10.attn.qkv.Bq": 0.0,
+            "blocks.10.attn.qkv.Bv": 0.0,
+            "blocks.10.attn.qkv.A": 0.0,
+            "blocks.10.attn.qkv.base.weight": 0.0,
+            "blocks.10.attn.qkv.base.bias": 0.0,
+            "blocks.10.attn.proj.weight": 0.0,
+            "blocks.10.attn.proj.bias": 0.0,
+            "blocks.10.norm2.weight": 0.0,
+            "blocks.10.norm2.bias": 0.0,
+            "blocks.10.mlp.fc1.weight": 0.0,
+            "blocks.10.mlp.fc1.bias": 0.0,
+            "blocks.10.mlp.fc2.weight": 0.0,
+            "blocks.10.mlp.fc2.bias": 0.0,
+            "blocks.11.norm1.weight": 0.0,
+            "blocks.11.norm1.bias": 0.0,
+            "blocks.11.attn.qkv.Bq": 0.0,
+            "blocks.11.attn.qkv.Bv": 0.0,
+            "blocks.11.attn.qkv.A": 0.0,
+            "blocks.11.attn.qkv.base.weight": 0.0,
+            "blocks.11.attn.qkv.base.bias": 0.0,
+            "blocks.11.attn.proj.weight": 0.0,
+            "blocks.11.attn.proj.bias": 0.0,
+            "blocks.11.norm2.weight": 0.0,
+            "blocks.11.norm2.bias": 0.0,
+            "blocks.11.mlp.fc1.weight": 0.0,
+            "blocks.11.mlp.fc1.bias": 0.0,
+            "blocks.11.mlp.fc2.weight": 0.0,
+            "blocks.11.mlp.fc2.bias": 0.0,
+            "norm.weight": 0.0,
+            "norm.bias": 0.0
+          }
+        }
+      ],
+      "stages": [
+        {
+          "task": 1,
+          "mode": "identity",
+          "samples": 543,
+          "accuracy": 0.9465930018416207,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "translation",
+          "samples": 543,
+          "accuracy": 0.9465930018416207,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "mean_only",
+          "samples": 543,
+          "accuracy": 0.9465930018416207,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "full",
+          "samples": 543,
+          "accuracy": 0.9465930018416207,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "identity",
+          "samples": 1259,
+          "accuracy": 0.8745035742652899,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "translation",
+          "samples": 1259,
+          "accuracy": 0.8935663224781573,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "mean_only",
+          "samples": 1259,
+          "accuracy": 0.891977760127085,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "full",
+          "samples": 1259,
+          "accuracy": 0.8951548848292296,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "identity",
+          "samples": 1812,
+          "accuracy": 0.8609271523178808,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "translation",
+          "samples": 1812,
+          "accuracy": 0.8769315673289183,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "mean_only",
+          "samples": 1812,
+          "accuracy": 0.8752759381898455,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "full",
+          "samples": 1812,
+          "accuracy": 0.8758278145695364,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "identity",
+          "samples": 2498,
+          "accuracy": 0.822257806244996,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "translation",
+          "samples": 2498,
+          "accuracy": 0.8522818254603683,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "mean_only",
+          "samples": 2498,
+          "accuracy": 0.8510808646917534,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "full",
+          "samples": 2498,
+          "accuracy": 0.855084067253803,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "identity",
+          "samples": 3118,
+          "accuracy": 0.7655548428479795,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "translation",
+          "samples": 3118,
+          "accuracy": 0.8264913406029506,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "mean_only",
+          "samples": 3118,
+          "accuracy": 0.8277742142398974,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "full",
+          "samples": 3118,
+          "accuracy": 0.8341885824246311,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 6,
+          "mode": "identity",
+          "samples": 3749,
+          "accuracy": 0.7623366230994932,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 6,
+          "mode": "translation",
+          "samples": 3749,
+          "accuracy": 0.8180848226193652,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 6,
+          "mode": "mean_only",
+          "samples": 3749,
+          "accuracy": 0.8186182982128568,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 6,
+          "mode": "full",
+          "samples": 3749,
+          "accuracy": 0.8252867431315017,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 7,
+          "mode": "identity",
+          "samples": 4306,
+          "accuracy": 0.7440780306549002,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 7,
+          "mode": "translation",
+          "samples": 4306,
+          "accuracy": 0.795401764979099,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 7,
+          "mode": "mean_only",
+          "samples": 4306,
+          "accuracy": 0.7991175104505341,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 7,
+          "mode": "full",
+          "samples": 4306,
+          "accuracy": 0.804691128657687,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 8,
+          "mode": "identity",
+          "samples": 4942,
+          "accuracy": 0.7256171590449211,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 8,
+          "mode": "translation",
+          "samples": 4942,
+          "accuracy": 0.7776203966005666,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 8,
+          "mode": "mean_only",
+          "samples": 4942,
+          "accuracy": 0.7786321327397815,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 8,
+          "mode": "full",
+          "samples": 4942,
+          "accuracy": 0.7875354107648725,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 9,
+          "mode": "identity",
+          "samples": 5529,
+          "accuracy": 0.7077229155362633,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 9,
+          "mode": "translation",
+          "samples": 5529,
+          "accuracy": 0.7674082112497739,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 9,
+          "mode": "mean_only",
+          "samples": 5529,
+          "accuracy": 0.7672273467173087,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 9,
+          "mode": "full",
+          "samples": 5529,
+          "accuracy": 0.7719298245614035,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 10,
+          "mode": "identity",
+          "samples": 6000,
+          "accuracy": 0.6873333333333334,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 10,
+          "mode": "translation",
+          "samples": 6000,
+          "accuracy": 0.7571666666666667,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 10,
+          "mode": "mean_only",
+          "samples": 6000,
+          "accuracy": 0.7571666666666667,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 10,
+          "mode": "full",
+          "samples": 6000,
+          "accuracy": 0.7611666666666667,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        }
+      ],
+      "saved_factor_bytes": 35487910
+    },
+    "3b_AUDIT.json": {
+      "status": "completed",
+      "mode": "S2",
+      "tasks": 5,
+      "anchors": [
+        {
+          "stage": 1,
+          "tensors": 186,
+          "max_abs": 0.0,
+          "different_tensors": {},
+          "tensor_max_abs": {
+            "cls_token": 0.0,
+            "pos_embed": 0.0,
+            "patch_embed.proj.weight": 0.0,
+            "patch_embed.proj.bias": 0.0,
+            "blocks.0.norm1.weight": 0.0,
+            "blocks.0.norm1.bias": 0.0,
+            "blocks.0.attn.qkv.Bq": 0.0,
+            "blocks.0.attn.qkv.Bv": 0.0,
+            "blocks.0.attn.qkv.A": 0.0,
+            "blocks.0.attn.qkv.base.weight": 0.0,
+            "blocks.0.attn.qkv.base.bias": 0.0,
+            "blocks.0.attn.proj.weight": 0.0,
+            "blocks.0.attn.proj.bias": 0.0,
+            "blocks.0.norm2.weight": 0.0,
+            "blocks.0.norm2.bias": 0.0,
+            "blocks.0.mlp.fc1.weight": 0.0,
+            "blocks.0.mlp.fc1.bias": 0.0,
+            "blocks.0.mlp.fc2.weight": 0.0,
+            "blocks.0.mlp.fc2.bias": 0.0,
+            "blocks.1.norm1.weight": 0.0,
+            "blocks.1.norm1.bias": 0.0,
+            "blocks.1.attn.qkv.Bq": 0.0,
+            "blocks.1.attn.qkv.Bv": 0.0,
+            "blocks.1.attn.qkv.A": 0.0,
+            "blocks.1.attn.qkv.base.weight": 0.0,
+            "blocks.1.attn.qkv.base.bias": 0.0,
+            "blocks.1.attn.proj.weight": 0.0,
+            "blocks.1.attn.proj.bias": 0.0,
+            "blocks.1.norm2.weight": 0.0,
+            "blocks.1.norm2.bias": 0.0,
+            "blocks.1.mlp.fc1.weight": 0.0,
+            "blocks.1.mlp.fc1.bias": 0.0,
+            "blocks.1.mlp.fc2.weight": 0.0,
+            "blocks.1.mlp.fc2.bias": 0.0,
+            "blocks.2.norm1.weight": 0.0,
+            "blocks.2.norm1.bias": 0.0,
+            "blocks.2.attn.qkv.Bq": 0.0,
+            "blocks.2.attn.qkv.Bv": 0.0,
+            "blocks.2.attn.qkv.A": 0.0,
+            "blocks.2.attn.qkv.base.weight": 0.0,
+            "blocks.2.attn.qkv.base.bias": 0.0,
+            "blocks.2.attn.proj.weight": 0.0,
+            "blocks.2.attn.proj.bias": 0.0,
+            "blocks.2.norm2.weight": 0.0,
+            "blocks.2.norm2.bias": 0.0,
+            "blocks.2.mlp.fc1.weight": 0.0,
+            "blocks.2.mlp.fc1.bias": 0.0,
+            "blocks.2.mlp.fc2.weight": 0.0,
+            "blocks.2.mlp.fc2.bias": 0.0,
+            "blocks.3.norm1.weight": 0.0,
+            "blocks.3.norm1.bias": 0.0,
+            "blocks.3.attn.qkv.Bq": 0.0,
+            "blocks.3.attn.qkv.Bv": 0.0,
+            "blocks.3.attn.qkv.A": 0.0,
+            "blocks.3.attn.qkv.base.weight": 0.0,
+            "blocks.3.attn.qkv.base.bias": 0.0,
+            "blocks.3.attn.proj.weight": 0.0,
+            "blocks.3.attn.proj.bias": 0.0,
+            "blocks.3.norm2.weight": 0.0,
+            "blocks.3.norm2.bias": 0.0,
+            "blocks.3.mlp.fc1.weight": 0.0,
+            "blocks.3.mlp.fc1.bias": 0.0,
+            "blocks.3.mlp.fc2.weight": 0.0,
+            "blocks.3.mlp.fc2.bias": 0.0,
+            "blocks.4.norm1.weight": 0.0,
+            "blocks.4.norm1.bias": 0.0,
+            "blocks.4.attn.qkv.Bq": 0.0,
+            "blocks.4.attn.qkv.Bv": 0.0,
+            "blocks.4.attn.qkv.A": 0.0,
+            "blocks.4.attn.qkv.base.weight": 0.0,
+            "blocks.4.attn.qkv.base.bias": 0.0,
+            "blocks.4.attn.proj.weight": 0.0,
+            "blocks.4.attn.proj.bias": 0.0,
+            "blocks.4.norm2.weight": 0.0,
+            "blocks.4.norm2.bias": 0.0,
+            "blocks.4.mlp.fc1.weight": 0.0,
+            "blocks.4.mlp.fc1.bias": 0.0,
+            "blocks.4.mlp.fc2.weight": 0.0,
+            "blocks.4.mlp.fc2.bias": 0.0,
+            "blocks.5.norm1.weight": 0.0,
+            "blocks.5.norm1.bias": 0.0,
+            "blocks.5.attn.qkv.Bq": 0.0,
+            "blocks.5.attn.qkv.Bv": 0.0,
+            "blocks.5.attn.qkv.A": 0.0,
+            "blocks.5.attn.qkv.base.weight": 0.0,
+            "blocks.5.attn.qkv.base.bias": 0.0,
+            "blocks.5.attn.proj.weight": 0.0,
+            "blocks.5.attn.proj.bias": 0.0,
+            "blocks.5.norm2.weight": 0.0,
+            "blocks.5.norm2.bias": 0.0,
+            "blocks.5.mlp.fc1.weight": 0.0,
+            "blocks.5.mlp.fc1.bias": 0.0,
+            "blocks.5.mlp.fc2.weight": 0.0,
+            "blocks.5.mlp.fc2.bias": 0.0,
+            "blocks.6.norm1.weight": 0.0,
+            "blocks.6.norm1.bias": 0.0,
+            "blocks.6.attn.qkv.Bq": 0.0,
+            "blocks.6.attn.qkv.Bv": 0.0,
+            "blocks.6.attn.qkv.A": 0.0,
+            "blocks.6.attn.qkv.base.weight": 0.0,
+            "blocks.6.attn.qkv.base.bias": 0.0,
+            "blocks.6.attn.proj.weight": 0.0,
+            "blocks.6.attn.proj.bias": 0.0,
+            "blocks.6.norm2.weight": 0.0,
+            "blocks.6.norm2.bias": 0.0,
+            "blocks.6.mlp.fc1.weight": 0.0,
+            "blocks.6.mlp.fc1.bias": 0.0,
+            "blocks.6.mlp.fc2.weight": 0.0,
+            "blocks.6.mlp.fc2.bias": 0.0,
+            "blocks.7.norm1.weight": 0.0,
+            "blocks.7.norm1.bias": 0.0,
+            "blocks.7.attn.qkv.Bq": 0.0,
+            "blocks.7.attn.qkv.Bv": 0.0,
+            "blocks.7.attn.qkv.A": 0.0,
+            "blocks.7.attn.qkv.base.weight": 0.0,
+            "blocks.7.attn.qkv.base.bias": 0.0,
+            "blocks.7.attn.proj.weight": 0.0,
+            "blocks.7.attn.proj.bias": 0.0,
+            "blocks.7.norm2.weight": 0.0,
+            "blocks.7.norm2.bias": 0.0,
+            "blocks.7.mlp.fc1.weight": 0.0,
+            "blocks.7.mlp.fc1.bias": 0.0,
+            "blocks.7.mlp.fc2.weight": 0.0,
+            "blocks.7.mlp.fc2.bias": 0.0,
+            "blocks.8.norm1.weight": 0.0,
+            "blocks.8.norm1.bias": 0.0,
+            "blocks.8.attn.qkv.Bq": 0.0,
+            "blocks.8.attn.qkv.Bv": 0.0,
+            "blocks.8.attn.qkv.A": 0.0,
+            "blocks.8.attn.qkv.base.weight": 0.0,
+            "blocks.8.attn.qkv.base.bias": 0.0,
+            "blocks.8.attn.proj.weight": 0.0,
+            "blocks.8.attn.proj.bias": 0.0,
+            "blocks.8.norm2.weight": 0.0,
+            "blocks.8.norm2.bias": 0.0,
+            "blocks.8.mlp.fc1.weight": 0.0,
+            "blocks.8.mlp.fc1.bias": 0.0,
+            "blocks.8.mlp.fc2.weight": 0.0,
+            "blocks.8.mlp.fc2.bias": 0.0,
+            "blocks.9.norm1.weight": 0.0,
+            "blocks.9.norm1.bias": 0.0,
+            "blocks.9.attn.qkv.Bq": 0.0,
+            "blocks.9.attn.qkv.Bv": 0.0,
+            "blocks.9.attn.qkv.A": 0.0,
+            "blocks.9.attn.qkv.base.weight": 0.0,
+            "blocks.9.attn.qkv.base.bias": 0.0,
+            "blocks.9.attn.proj.weight": 0.0,
+            "blocks.9.attn.proj.bias": 0.0,
+            "blocks.9.norm2.weight": 0.0,
+            "blocks.9.norm2.bias": 0.0,
+            "blocks.9.mlp.fc1.weight": 0.0,
+            "blocks.9.mlp.fc1.bias": 0.0,
+            "blocks.9.mlp.fc2.weight": 0.0,
+            "blocks.9.mlp.fc2.bias": 0.0,
+            "blocks.10.norm1.weight": 0.0,
+            "blocks.10.norm1.bias": 0.0,
+            "blocks.10.attn.qkv.Bq": 0.0,
+            "blocks.10.attn.qkv.Bv": 0.0,
+            "blocks.10.attn.qkv.A": 0.0,
+            "blocks.10.attn.qkv.base.weight": 0.0,
+            "blocks.10.attn.qkv.base.bias": 0.0,
+            "blocks.10.attn.proj.weight": 0.0,
+            "blocks.10.attn.proj.bias": 0.0,
+            "blocks.10.norm2.weight": 0.0,
+            "blocks.10.norm2.bias": 0.0,
+            "blocks.10.mlp.fc1.weight": 0.0,
+            "blocks.10.mlp.fc1.bias": 0.0,
+            "blocks.10.mlp.fc2.weight": 0.0,
+            "blocks.10.mlp.fc2.bias": 0.0,
+            "blocks.11.norm1.weight": 0.0,
+            "blocks.11.norm1.bias": 0.0,
+            "blocks.11.attn.qkv.Bq": 0.0,
+            "blocks.11.attn.qkv.Bv": 0.0,
+            "blocks.11.attn.qkv.A": 0.0,
+            "blocks.11.attn.qkv.base.weight": 0.0,
+            "blocks.11.attn.qkv.base.bias": 0.0,
+            "blocks.11.attn.proj.weight": 0.0,
+            "blocks.11.attn.proj.bias": 0.0,
+            "blocks.11.norm2.weight": 0.0,
+            "blocks.11.norm2.bias": 0.0,
+            "blocks.11.mlp.fc1.weight": 0.0,
+            "blocks.11.mlp.fc1.bias": 0.0,
+            "blocks.11.mlp.fc2.weight": 0.0,
+            "blocks.11.mlp.fc2.bias": 0.0,
+            "norm.weight": 0.0,
+            "norm.bias": 0.0
+          }
+        },
+        {
+          "stage": 5,
+          "tensors": 186,
+          "max_abs": 0.0,
+          "different_tensors": {},
+          "tensor_max_abs": {
+            "cls_token": 0.0,
+            "pos_embed": 0.0,
+            "patch_embed.proj.weight": 0.0,
+            "patch_embed.proj.bias": 0.0,
+            "blocks.0.norm1.weight": 0.0,
+            "blocks.0.norm1.bias": 0.0,
+            "blocks.0.attn.qkv.Bq": 0.0,
+            "blocks.0.attn.qkv.Bv": 0.0,
+            "blocks.0.attn.qkv.A": 0.0,
+            "blocks.0.attn.qkv.base.weight": 0.0,
+            "blocks.0.attn.qkv.base.bias": 0.0,
+            "blocks.0.attn.proj.weight": 0.0,
+            "blocks.0.attn.proj.bias": 0.0,
+            "blocks.0.norm2.weight": 0.0,
+            "blocks.0.norm2.bias": 0.0,
+            "blocks.0.mlp.fc1.weight": 0.0,
+            "blocks.0.mlp.fc1.bias": 0.0,
+            "blocks.0.mlp.fc2.weight": 0.0,
+            "blocks.0.mlp.fc2.bias": 0.0,
+            "blocks.1.norm1.weight": 0.0,
+            "blocks.1.norm1.bias": 0.0,
+            "blocks.1.attn.qkv.Bq": 0.0,
+            "blocks.1.attn.qkv.Bv": 0.0,
+            "blocks.1.attn.qkv.A": 0.0,
+            "blocks.1.attn.qkv.base.weight": 0.0,
+            "blocks.1.attn.qkv.base.bias": 0.0,
+            "blocks.1.attn.proj.weight": 0.0,
+            "blocks.1.attn.proj.bias": 0.0,
+            "blocks.1.norm2.weight": 0.0,
+            "blocks.1.norm2.bias": 0.0,
+            "blocks.1.mlp.fc1.weight": 0.0,
+            "blocks.1.mlp.fc1.bias": 0.0,
+            "blocks.1.mlp.fc2.weight": 0.0,
+            "blocks.1.mlp.fc2.bias": 0.0,
+            "blocks.2.norm1.weight": 0.0,
+            "blocks.2.norm1.bias": 0.0,
+            "blocks.2.attn.qkv.Bq": 0.0,
+            "blocks.2.attn.qkv.Bv": 0.0,
+            "blocks.2.attn.qkv.A": 0.0,
+            "blocks.2.attn.qkv.base.weight": 0.0,
+            "blocks.2.attn.qkv.base.bias": 0.0,
+            "blocks.2.attn.proj.weight": 0.0,
+            "blocks.2.attn.proj.bias": 0.0,
+            "blocks.2.norm2.weight": 0.0,
+            "blocks.2.norm2.bias": 0.0,
+            "blocks.2.mlp.fc1.weight": 0.0,
+            "blocks.2.mlp.fc1.bias": 0.0,
+            "blocks.2.mlp.fc2.weight": 0.0,
+            "blocks.2.mlp.fc2.bias": 0.0,
+            "blocks.3.norm1.weight": 0.0,
+            "blocks.3.norm1.bias": 0.0,
+            "blocks.3.attn.qkv.Bq": 0.0,
+            "blocks.3.attn.qkv.Bv": 0.0,
+            "blocks.3.attn.qkv.A": 0.0,
+            "blocks.3.attn.qkv.base.weight": 0.0,
+            "blocks.3.attn.qkv.base.bias": 0.0,
+            "blocks.3.attn.proj.weight": 0.0,
+            "blocks.3.attn.proj.bias": 0.0,
+            "blocks.3.norm2.weight": 0.0,
+            "blocks.3.norm2.bias": 0.0,
+            "blocks.3.mlp.fc1.weight": 0.0,
+            "blocks.3.mlp.fc1.bias": 0.0,
+            "blocks.3.mlp.fc2.weight": 0.0,
+            "blocks.3.mlp.fc2.bias": 0.0,
+            "blocks.4.norm1.weight": 0.0,
+            "blocks.4.norm1.bias": 0.0,
+            "blocks.4.attn.qkv.Bq": 0.0,
+            "blocks.4.attn.qkv.Bv": 0.0,
+            "blocks.4.attn.qkv.A": 0.0,
+            "blocks.4.attn.qkv.base.weight": 0.0,
+            "blocks.4.attn.qkv.base.bias": 0.0,
+            "blocks.4.attn.proj.weight": 0.0,
+            "blocks.4.attn.proj.bias": 0.0,
+            "blocks.4.norm2.weight": 0.0,
+            "blocks.4.norm2.bias": 0.0,
+            "blocks.4.mlp.fc1.weight": 0.0,
+            "blocks.4.mlp.fc1.bias": 0.0,
+            "blocks.4.mlp.fc2.weight": 0.0,
+            "blocks.4.mlp.fc2.bias": 0.0,
+            "blocks.5.norm1.weight": 0.0,
+            "blocks.5.norm1.bias": 0.0,
+            "blocks.5.attn.qkv.Bq": 0.0,
+            "blocks.5.attn.qkv.Bv": 0.0,
+            "blocks.5.attn.qkv.A": 0.0,
+            "blocks.5.attn.qkv.base.weight": 0.0,
+            "blocks.5.attn.qkv.base.bias": 0.0,
+            "blocks.5.attn.proj.weight": 0.0,
+            "blocks.5.attn.proj.bias": 0.0,
+            "blocks.5.norm2.weight": 0.0,
+            "blocks.5.norm2.bias": 0.0,
+            "blocks.5.mlp.fc1.weight": 0.0,
+            "blocks.5.mlp.fc1.bias": 0.0,
+            "blocks.5.mlp.fc2.weight": 0.0,
+            "blocks.5.mlp.fc2.bias": 0.0,
+            "blocks.6.norm1.weight": 0.0,
+            "blocks.6.norm1.bias": 0.0,
+            "blocks.6.attn.qkv.Bq": 0.0,
+            "blocks.6.attn.qkv.Bv": 0.0,
+            "blocks.6.attn.qkv.A": 0.0,
+            "blocks.6.attn.qkv.base.weight": 0.0,
+            "blocks.6.attn.qkv.base.bias": 0.0,
+            "blocks.6.attn.proj.weight": 0.0,
+            "blocks.6.attn.proj.bias": 0.0,
+            "blocks.6.norm2.weight": 0.0,
+            "blocks.6.norm2.bias": 0.0,
+            "blocks.6.mlp.fc1.weight": 0.0,
+            "blocks.6.mlp.fc1.bias": 0.0,
+            "blocks.6.mlp.fc2.weight": 0.0,
+            "blocks.6.mlp.fc2.bias": 0.0,
+            "blocks.7.norm1.weight": 0.0,
+            "blocks.7.norm1.bias": 0.0,
+            "blocks.7.attn.qkv.Bq": 0.0,
+            "blocks.7.attn.qkv.Bv": 0.0,
+            "blocks.7.attn.qkv.A": 0.0,
+            "blocks.7.attn.qkv.base.weight": 0.0,
+            "blocks.7.attn.qkv.base.bias": 0.0,
+            "blocks.7.attn.proj.weight": 0.0,
+            "blocks.7.attn.proj.bias": 0.0,
+            "blocks.7.norm2.weight": 0.0,
+            "blocks.7.norm2.bias": 0.0,
+            "blocks.7.mlp.fc1.weight": 0.0,
+            "blocks.7.mlp.fc1.bias": 0.0,
+            "blocks.7.mlp.fc2.weight": 0.0,
+            "blocks.7.mlp.fc2.bias": 0.0,
+            "blocks.8.norm1.weight": 0.0,
+            "blocks.8.norm1.bias": 0.0,
+            "blocks.8.attn.qkv.Bq": 0.0,
+            "blocks.8.attn.qkv.Bv": 0.0,
+            "blocks.8.attn.qkv.A": 0.0,
+            "blocks.8.attn.qkv.base.weight": 0.0,
+            "blocks.8.attn.qkv.base.bias": 0.0,
+            "blocks.8.attn.proj.weight": 0.0,
+            "blocks.8.attn.proj.bias": 0.0,
+            "blocks.8.norm2.weight": 0.0,
+            "blocks.8.norm2.bias": 0.0,
+            "blocks.8.mlp.fc1.weight": 0.0,
+            "blocks.8.mlp.fc1.bias": 0.0,
+            "blocks.8.mlp.fc2.weight": 0.0,
+            "blocks.8.mlp.fc2.bias": 0.0,
+            "blocks.9.norm1.weight": 0.0,
+            "blocks.9.norm1.bias": 0.0,
+            "blocks.9.attn.qkv.Bq": 0.0,
+            "blocks.9.attn.qkv.Bv": 0.0,
+            "blocks.9.attn.qkv.A": 0.0,
+            "blocks.9.attn.qkv.base.weight": 0.0,
+            "blocks.9.attn.qkv.base.bias": 0.0,
+            "blocks.9.attn.proj.weight": 0.0,
+            "blocks.9.attn.proj.bias": 0.0,
+            "blocks.9.norm2.weight": 0.0,
+            "blocks.9.norm2.bias": 0.0,
+            "blocks.9.mlp.fc1.weight": 0.0,
+            "blocks.9.mlp.fc1.bias": 0.0,
+            "blocks.9.mlp.fc2.weight": 0.0,
+            "blocks.9.mlp.fc2.bias": 0.0,
+            "blocks.10.norm1.weight": 0.0,
+            "blocks.10.norm1.bias": 0.0,
+            "blocks.10.attn.qkv.Bq": 0.0,
+            "blocks.10.attn.qkv.Bv": 0.0,
+            "blocks.10.attn.qkv.A": 0.0,
+            "blocks.10.attn.qkv.base.weight": 0.0,
+            "blocks.10.attn.qkv.base.bias": 0.0,
+            "blocks.10.attn.proj.weight": 0.0,
+            "blocks.10.attn.proj.bias": 0.0,
+            "blocks.10.norm2.weight": 0.0,
+            "blocks.10.norm2.bias": 0.0,
+            "blocks.10.mlp.fc1.weight": 0.0,
+            "blocks.10.mlp.fc1.bias": 0.0,
+            "blocks.10.mlp.fc2.weight": 0.0,
+            "blocks.10.mlp.fc2.bias": 0.0,
+            "blocks.11.norm1.weight": 0.0,
+            "blocks.11.norm1.bias": 0.0,
+            "blocks.11.attn.qkv.Bq": 0.0,
+            "blocks.11.attn.qkv.Bv": 0.0,
+            "blocks.11.attn.qkv.A": 0.0,
+            "blocks.11.attn.qkv.base.weight": 0.0,
+            "blocks.11.attn.qkv.base.bias": 0.0,
+            "blocks.11.attn.proj.weight": 0.0,
+            "blocks.11.attn.proj.bias": 0.0,
+            "blocks.11.norm2.weight": 0.0,
+            "blocks.11.norm2.bias": 0.0,
+            "blocks.11.mlp.fc1.weight": 0.0,
+            "blocks.11.mlp.fc1.bias": 0.0,
+            "blocks.11.mlp.fc2.weight": 0.0,
+            "blocks.11.mlp.fc2.bias": 0.0,
+            "norm.weight": 0.0,
+            "norm.bias": 0.0
+          }
+        }
+      ],
+      "stages": [
+        {
+          "task": 1,
+          "mode": "identity",
+          "samples": 543,
+          "accuracy": 0.9502762430939227,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "translation",
+          "samples": 543,
+          "accuracy": 0.9502762430939227,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "mean_only",
+          "samples": 543,
+          "accuracy": 0.9502762430939227,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 1,
+          "mode": "full",
+          "samples": 543,
+          "accuracy": 0.9502762430939227,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "identity",
+          "samples": 1259,
+          "accuracy": 0.8514694201747418,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "translation",
+          "samples": 1259,
+          "accuracy": 0.8888006354249405,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "mean_only",
+          "samples": 1259,
+          "accuracy": 0.8935663224781573,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 2,
+          "mode": "full",
+          "samples": 1259,
+          "accuracy": 0.8959491660047657,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "identity",
+          "samples": 1812,
+          "accuracy": 0.8487858719646799,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "translation",
+          "samples": 1812,
+          "accuracy": 0.8796909492273731,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "mean_only",
+          "samples": 1812,
+          "accuracy": 0.8769315673289183,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 3,
+          "mode": "full",
+          "samples": 1812,
+          "accuracy": 0.8857615894039735,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "identity",
+          "samples": 2498,
+          "accuracy": 0.8082465972778222,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "translation",
+          "samples": 2498,
+          "accuracy": 0.8470776621297038,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "mean_only",
+          "samples": 2498,
+          "accuracy": 0.8462770216172938,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 4,
+          "mode": "full",
+          "samples": 2498,
+          "accuracy": 0.8542834267413931,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "identity",
+          "samples": 3118,
+          "accuracy": 0.7479153303399615,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "translation",
+          "samples": 3118,
+          "accuracy": 0.8050032071840924,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "mean_only",
+          "samples": 3118,
+          "accuracy": 0.8072482360487492,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        },
+        {
+          "task": 5,
+          "mode": "full",
+          "samples": 3118,
+          "accuracy": 0.8203976908274535,
+          "raw_confusion_equal": true,
+          "centered_confusion_equal": true
+        }
+      ],
+      "saved_factor_bytes": 17743955
+    },
+    "followup_4a_V0.json": {
+      "status": "completed",
+      "seed": 0,
+      "mode": "A0",
+      "tasks": 10,
+      "stages": [
+        {
+          "task": 1,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "translation": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "full": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "mean_only": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "full_dense": {
+              "samples": 543,
+              "hits": 515,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 515
+            },
+            "oracle": {
+              "samples": 543,
+              "hits": 515,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 515
+            },
+            "oracle_rank64": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "oracle_mean": {
+              "samples": 543,
+              "hits": 514,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 514
+            },
+            "oracle_mean_dense": {
+              "samples": 543,
+              "hits": 515,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 515
+            }
+          }
+        },
+        {
+          "task": 2,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 1259,
+              "hits": 1101,
+              "old_n": 543,
+              "old_hits": 461,
+              "new_n": 716,
+              "new_hits": 640
+            },
+            "translation": {
+              "samples": 1259,
+              "hits": 1125,
+              "old_n": 543,
+              "old_hits": 495,
+              "new_n": 716,
+              "new_hits": 630
+            },
+            "full": {
+              "samples": 1259,
+              "hits": 1127,
+              "old_n": 543,
+              "old_hits": 496,
+              "new_n": 716,
+              "new_hits": 631
+            },
+            "mean_only": {
+              "samples": 1259,
+              "hits": 1123,
+              "old_n": 543,
+              "old_hits": 494,
+              "new_n": 716,
+              "new_hits": 629
+            },
+            "full_dense": {
+              "samples": 1259,
+              "hits": 1123,
+              "old_n": 543,
+              "old_hits": 495,
+              "new_n": 716,
+              "new_hits": 628
+            },
+            "oracle": {
+              "samples": 1259,
+              "hits": 1120,
+              "old_n": 543,
+              "old_hits": 494,
+              "new_n": 716,
+              "new_hits": 626
+            },
+            "oracle_rank64": {
+              "samples": 1259,
+              "hits": 1123,
+              "old_n": 543,
+              "old_hits": 494,
+              "new_n": 716,
+              "new_hits": 629
+            },
+            "oracle_mean": {
+              "samples": 1259,
+              "hits": 1128,
+              "old_n": 543,
+              "old_hits": 495,
+              "new_n": 716,
+              "new_hits": 633
+            },
+            "oracle_mean_dense": {
+              "samples": 1259,
+              "hits": 1121,
+              "old_n": 543,
+              "old_hits": 493,
+              "new_n": 716,
+              "new_hits": 628
+            }
+          }
+        },
+        {
+          "task": 3,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 1812,
+              "hits": 1560,
+              "old_n": 1259,
+              "old_hits": 1054,
+              "new_n": 553,
+              "new_hits": 506
+            },
+            "translation": {
+              "samples": 1812,
+              "hits": 1589,
+              "old_n": 1259,
+              "old_hits": 1098,
+              "new_n": 553,
+              "new_hits": 491
+            },
+            "full": {
+              "samples": 1812,
+              "hits": 1587,
+              "old_n": 1259,
+              "old_hits": 1098,
+              "new_n": 553,
+              "new_hits": 489
+            },
+            "mean_only": {
+              "samples": 1812,
+              "hits": 1586,
+              "old_n": 1259,
+              "old_hits": 1097,
+              "new_n": 553,
+              "new_hits": 489
+            },
+            "full_dense": {
+              "samples": 1812,
+              "hits": 1593,
+              "old_n": 1259,
+              "old_hits": 1103,
+              "new_n": 553,
+              "new_hits": 490
+            },
+            "oracle": {
+              "samples": 1812,
+              "hits": 1589,
+              "old_n": 1259,
+              "old_hits": 1104,
+              "new_n": 553,
+              "new_hits": 485
+            },
+            "oracle_rank64": {
+              "samples": 1812,
+              "hits": 1587,
+              "old_n": 1259,
+              "old_hits": 1102,
+              "new_n": 553,
+              "new_hits": 485
+            },
+            "oracle_mean": {
+              "samples": 1812,
+              "hits": 1584,
+              "old_n": 1259,
+              "old_hits": 1095,
+              "new_n": 553,
+              "new_hits": 489
+            },
+            "oracle_mean_dense": {
+              "samples": 1812,
+              "hits": 1588,
+              "old_n": 1259,
+              "old_hits": 1100,
+              "new_n": 553,
+              "new_hits": 488
+            }
+          }
+        },
+        {
+          "task": 4,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 2498,
+              "hits": 2054,
+              "old_n": 1812,
+              "old_hits": 1455,
+              "new_n": 686,
+              "new_hits": 599
+            },
+            "translation": {
+              "samples": 2498,
+              "hits": 2129,
+              "old_n": 1812,
+              "old_hits": 1550,
+              "new_n": 686,
+              "new_hits": 579
+            },
+            "full": {
+              "samples": 2498,
+              "hits": 2136,
+              "old_n": 1812,
+              "old_hits": 1561,
+              "new_n": 686,
+              "new_hits": 575
+            },
+            "mean_only": {
+              "samples": 2498,
+              "hits": 2126,
+              "old_n": 1812,
+              "old_hits": 1550,
+              "new_n": 686,
+              "new_hits": 576
+            },
+            "full_dense": {
+              "samples": 2498,
+              "hits": 2126,
+              "old_n": 1812,
+              "old_hits": 1557,
+              "new_n": 686,
+              "new_hits": 569
+            },
+            "oracle": {
+              "samples": 2498,
+              "hits": 2126,
+              "old_n": 1812,
+              "old_hits": 1562,
+              "new_n": 686,
+              "new_hits": 564
+            },
+            "oracle_rank64": {
+              "samples": 2498,
+              "hits": 2131,
+              "old_n": 1812,
+              "old_hits": 1563,
+              "new_n": 686,
+              "new_hits": 568
+            },
+            "oracle_mean": {
+              "samples": 2498,
+              "hits": 2130,
+              "old_n": 1812,
+              "old_hits": 1553,
+              "new_n": 686,
+              "new_hits": 577
+            },
+            "oracle_mean_dense": {
+              "samples": 2498,
+              "hits": 2116,
+              "old_n": 1812,
+              "old_hits": 1549,
+              "new_n": 686,
+              "new_hits": 567
+            }
+          }
+        },
+        {
+          "task": 5,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 3118,
+              "hits": 2387,
+              "old_n": 2498,
+              "old_hits": 1826,
+              "new_n": 620,
+              "new_hits": 561
+            },
+            "translation": {
+              "samples": 3118,
+              "hits": 2577,
+              "old_n": 2498,
+              "old_hits": 2025,
+              "new_n": 620,
+              "new_hits": 552
+            },
+            "full": {
+              "samples": 3118,
+              "hits": 2601,
+              "old_n": 2498,
+              "old_hits": 2054,
+              "new_n": 620,
+              "new_hits": 547
+            },
+            "mean_only": {
+              "samples": 3118,
+              "hits": 2581,
+              "old_n": 2498,
+              "old_hits": 2032,
+              "new_n": 620,
+              "new_hits": 549
+            },
+            "full_dense": {
+              "samples": 3118,
+              "hits": 2591,
+              "old_n": 2498,
+              "old_hits": 2043,
+              "new_n": 620,
+              "new_hits": 548
+            },
+            "oracle": {
+              "samples": 3118,
+              "hits": 2605,
+              "old_n": 2498,
+              "old_hits": 2070,
+              "new_n": 620,
+              "new_hits": 535
+            },
+            "oracle_rank64": {
+              "samples": 3118,
+              "hits": 2615,
+              "old_n": 2498,
+              "old_hits": 2078,
+              "new_n": 620,
+              "new_hits": 537
+            },
+            "oracle_mean": {
+              "samples": 3118,
+              "hits": 2594,
+              "old_n": 2498,
+              "old_hits": 2056,
+              "new_n": 620,
+              "new_hits": 538
+            },
+            "oracle_mean_dense": {
+              "samples": 3118,
+              "hits": 2593,
+              "old_n": 2498,
+              "old_hits": 2055,
+              "new_n": 620,
+              "new_hits": 538
+            }
+          }
+        },
+        {
+          "task": 6,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 3749,
+              "hits": 2858,
+              "old_n": 3118,
+              "old_hits": 2302,
+              "new_n": 631,
+              "new_hits": 556
+            },
+            "translation": {
+              "samples": 3749,
+              "hits": 3067,
+              "old_n": 3118,
+              "old_hits": 2533,
+              "new_n": 631,
+              "new_hits": 534
+            },
+            "full": {
+              "samples": 3749,
+              "hits": 3094,
+              "old_n": 3118,
+              "old_hits": 2562,
+              "new_n": 631,
+              "new_hits": 532
+            },
+            "mean_only": {
+              "samples": 3749,
+              "hits": 3069,
+              "old_n": 3118,
+              "old_hits": 2536,
+              "new_n": 631,
+              "new_hits": 533
+            },
+            "full_dense": {
+              "samples": 3749,
+              "hits": 3077,
+              "old_n": 3118,
+              "old_hits": 2544,
+              "new_n": 631,
+              "new_hits": 533
+            },
+            "oracle": {
+              "samples": 3749,
+              "hits": 3109,
+              "old_n": 3118,
+              "old_hits": 2583,
+              "new_n": 631,
+              "new_hits": 526
+            },
+            "oracle_rank64": {
+              "samples": 3749,
+              "hits": 3113,
+              "old_n": 3118,
+              "old_hits": 2592,
+              "new_n": 631,
+              "new_hits": 521
+            },
+            "oracle_mean": {
+              "samples": 3749,
+              "hits": 3101,
+              "old_n": 3118,
+              "old_hits": 2571,
+              "new_n": 631,
+              "new_hits": 530
+            },
+            "oracle_mean_dense": {
+              "samples": 3749,
+              "hits": 3092,
+              "old_n": 3118,
+              "old_hits": 2563,
+              "new_n": 631,
+              "new_hits": 529
+            }
+          }
+        },
+        {
+          "task": 7,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 4306,
+              "hits": 3204,
+              "old_n": 3749,
+              "old_hits": 2718,
+              "new_n": 557,
+              "new_hits": 486
+            },
+            "translation": {
+              "samples": 4306,
+              "hits": 3425,
+              "old_n": 3749,
+              "old_hits": 2956,
+              "new_n": 557,
+              "new_hits": 469
+            },
+            "full": {
+              "samples": 4306,
+              "hits": 3465,
+              "old_n": 3749,
+              "old_hits": 2999,
+              "new_n": 557,
+              "new_hits": 466
+            },
+            "mean_only": {
+              "samples": 4306,
+              "hits": 3441,
+              "old_n": 3749,
+              "old_hits": 2979,
+              "new_n": 557,
+              "new_hits": 462
+            },
+            "full_dense": {
+              "samples": 4306,
+              "hits": 3445,
+              "old_n": 3749,
+              "old_hits": 2983,
+              "new_n": 557,
+              "new_hits": 462
+            },
+            "oracle": {
+              "samples": 4306,
+              "hits": 3518,
+              "old_n": 3749,
+              "old_hits": 3063,
+              "new_n": 557,
+              "new_hits": 455
+            },
+            "oracle_rank64": {
+              "samples": 4306,
+              "hits": 3518,
+              "old_n": 3749,
+              "old_hits": 3064,
+              "new_n": 557,
+              "new_hits": 454
+            },
+            "oracle_mean": {
+              "samples": 4306,
+              "hits": 3500,
+              "old_n": 3749,
+              "old_hits": 3045,
+              "new_n": 557,
+              "new_hits": 455
+            },
+            "oracle_mean_dense": {
+              "samples": 4306,
+              "hits": 3494,
+              "old_n": 3749,
+              "old_hits": 3041,
+              "new_n": 557,
+              "new_hits": 453
+            }
+          }
+        },
+        {
+          "task": 8,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 4942,
+              "hits": 3586,
+              "old_n": 4306,
+              "old_hits": 3034,
+              "new_n": 636,
+              "new_hits": 552
+            },
+            "translation": {
+              "samples": 4942,
+              "hits": 3843,
+              "old_n": 4306,
+              "old_hits": 3304,
+              "new_n": 636,
+              "new_hits": 539
+            },
+            "full": {
+              "samples": 4942,
+              "hits": 3892,
+              "old_n": 4306,
+              "old_hits": 3357,
+              "new_n": 636,
+              "new_hits": 535
+            },
+            "mean_only": {
+              "samples": 4942,
+              "hits": 3848,
+              "old_n": 4306,
+              "old_hits": 3313,
+              "new_n": 636,
+              "new_hits": 535
+            },
+            "full_dense": {
+              "samples": 4942,
+              "hits": 3856,
+              "old_n": 4306,
+              "old_hits": 3327,
+              "new_n": 636,
+              "new_hits": 529
+            },
+            "oracle": {
+              "samples": 4942,
+              "hits": 3969,
+              "old_n": 4306,
+              "old_hits": 3467,
+              "new_n": 636,
+              "new_hits": 502
+            },
+            "oracle_rank64": {
+              "samples": 4942,
+              "hits": 3972,
+              "old_n": 4306,
+              "old_hits": 3465,
+              "new_n": 636,
+              "new_hits": 507
+            },
+            "oracle_mean": {
+              "samples": 4942,
+              "hits": 3959,
+              "old_n": 4306,
+              "old_hits": 3449,
+              "new_n": 636,
+              "new_hits": 510
+            },
+            "oracle_mean_dense": {
+              "samples": 4942,
+              "hits": 3957,
+              "old_n": 4306,
+              "old_hits": 3448,
+              "new_n": 636,
+              "new_hits": 509
+            }
+          }
+        },
+        {
+          "task": 9,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 5529,
+              "hits": 3913,
+              "old_n": 4942,
+              "old_hits": 3395,
+              "new_n": 587,
+              "new_hits": 518
+            },
+            "translation": {
+              "samples": 5529,
+              "hits": 4243,
+              "old_n": 4942,
+              "old_hits": 3743,
+              "new_n": 587,
+              "new_hits": 500
+            },
+            "full": {
+              "samples": 5529,
+              "hits": 4268,
+              "old_n": 4942,
+              "old_hits": 3777,
+              "new_n": 587,
+              "new_hits": 491
+            },
+            "mean_only": {
+              "samples": 5529,
+              "hits": 4242,
+              "old_n": 4942,
+              "old_hits": 3745,
+              "new_n": 587,
+              "new_hits": 497
+            },
+            "full_dense": {
+              "samples": 5529,
+              "hits": 4246,
+              "old_n": 4942,
+              "old_hits": 3752,
+              "new_n": 587,
+              "new_hits": 494
+            },
+            "oracle": {
+              "samples": 5529,
+              "hits": 4378,
+              "old_n": 4942,
+              "old_hits": 3917,
+              "new_n": 587,
+              "new_hits": 461
+            },
+            "oracle_rank64": {
+              "samples": 5529,
+              "hits": 4385,
+              "old_n": 4942,
+              "old_hits": 3924,
+              "new_n": 587,
+              "new_hits": 461
+            },
+            "oracle_mean": {
+              "samples": 5529,
+              "hits": 4372,
+              "old_n": 4942,
+              "old_hits": 3906,
+              "new_n": 587,
+              "new_hits": 466
+            },
+            "oracle_mean_dense": {
+              "samples": 5529,
+              "hits": 4363,
+              "old_n": 4942,
+              "old_hits": 3898,
+              "new_n": 587,
+              "new_hits": 465
+            }
+          }
+        },
+        {
+          "task": 10,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 6000,
+              "hits": 4124,
+              "old_n": 5529,
+              "old_hits": 3721,
+              "new_n": 471,
+              "new_hits": 403
+            },
+            "translation": {
+              "samples": 6000,
+              "hits": 4543,
+              "old_n": 5529,
+              "old_hits": 4160,
+              "new_n": 471,
+              "new_hits": 383
+            },
+            "full": {
+              "samples": 6000,
+              "hits": 4567,
+              "old_n": 5529,
+              "old_hits": 4192,
+              "new_n": 471,
+              "new_hits": 375
+            },
+            "mean_only": {
+              "samples": 6000,
+              "hits": 4543,
+              "old_n": 5529,
+              "old_hits": 4165,
+              "new_n": 471,
+              "new_hits": 378
+            },
+            "full_dense": {
+              "samples": 6000,
+              "hits": 4547,
+              "old_n": 5529,
+              "old_hits": 4172,
+              "new_n": 471,
+              "new_hits": 375
+            },
+            "oracle": {
+              "samples": 6000,
+              "hits": 4718,
+              "old_n": 5529,
+              "old_hits": 4355,
+              "new_n": 471,
+              "new_hits": 363
+            },
+            "oracle_rank64": {
+              "samples": 6000,
+              "hits": 4728,
+              "old_n": 5529,
+              "old_hits": 4362,
+              "new_n": 471,
+              "new_hits": 366
+            },
+            "oracle_mean": {
+              "samples": 6000,
+              "hits": 4707,
+              "old_n": 5529,
+              "old_hits": 4342,
+              "new_n": 471,
+              "new_hits": 365
+            },
+            "oracle_mean_dense": {
+              "samples": 6000,
+              "hits": 4697,
+              "old_n": 5529,
+              "old_hits": 4331,
+              "new_n": 471,
+              "new_hits": 366
+            }
+          }
+        }
+      ],
+      "aia": {
+        "identity": 78.96924439186678,
+        "translation": 83.11545919827486,
+        "full": 83.57458124700952,
+        "mean_only": 83.1346373387735,
+        "full_dense": 83.284474146148,
+        "oracle": 84.2907517653969,
+        "oracle_rank64": 84.38328143318594,
+        "oracle_mean": 84.17645693106705,
+        "oracle_mean_dense": 84.02716462389722
+      },
+      "zero_optimizer_updates": true,
+      "rank64_gap_pp": 0.8087001861764236,
+      "dense_gap_pp": 1.0062776192489054
+    },
+    "followup_4b_V0.json": {
+      "status": "completed",
+      "seed": 0,
+      "mode": "S2",
+      "tasks": 5,
+      "stages": [
+        {
+          "task": 1,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "translation": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "full": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "mean_only": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "full_dense": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "oracle": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "oracle_rank64": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "oracle_mean": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            },
+            "oracle_mean_dense": {
+              "samples": 543,
+              "hits": 516,
+              "old_n": 0,
+              "old_hits": 0,
+              "new_n": 543,
+              "new_hits": 516
+            }
+          }
+        },
+        {
+          "task": 2,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 1259,
+              "hits": 1072,
+              "old_n": 543,
+              "old_hits": 433,
+              "new_n": 716,
+              "new_hits": 639
+            },
+            "translation": {
+              "samples": 1259,
+              "hits": 1119,
+              "old_n": 543,
+              "old_hits": 482,
+              "new_n": 716,
+              "new_hits": 637
+            },
+            "full": {
+              "samples": 1259,
+              "hits": 1128,
+              "old_n": 543,
+              "old_hits": 494,
+              "new_n": 716,
+              "new_hits": 634
+            },
+            "mean_only": {
+              "samples": 1259,
+              "hits": 1125,
+              "old_n": 543,
+              "old_hits": 490,
+              "new_n": 716,
+              "new_hits": 635
+            },
+            "full_dense": {
+              "samples": 1259,
+              "hits": 1130,
+              "old_n": 543,
+              "old_hits": 493,
+              "new_n": 716,
+              "new_hits": 637
+            },
+            "oracle": {
+              "samples": 1259,
+              "hits": 1128,
+              "old_n": 543,
+              "old_hits": 500,
+              "new_n": 716,
+              "new_hits": 628
+            },
+            "oracle_rank64": {
+              "samples": 1259,
+              "hits": 1133,
+              "old_n": 543,
+              "old_hits": 502,
+              "new_n": 716,
+              "new_hits": 631
+            },
+            "oracle_mean": {
+              "samples": 1259,
+              "hits": 1127,
+              "old_n": 543,
+              "old_hits": 500,
+              "new_n": 716,
+              "new_hits": 627
+            },
+            "oracle_mean_dense": {
+              "samples": 1259,
+              "hits": 1131,
+              "old_n": 543,
+              "old_hits": 500,
+              "new_n": 716,
+              "new_hits": 631
+            }
+          }
+        },
+        {
+          "task": 3,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 1812,
+              "hits": 1538,
+              "old_n": 1259,
+              "old_hits": 1026,
+              "new_n": 553,
+              "new_hits": 512
+            },
+            "translation": {
+              "samples": 1812,
+              "hits": 1594,
+              "old_n": 1259,
+              "old_hits": 1089,
+              "new_n": 553,
+              "new_hits": 505
+            },
+            "full": {
+              "samples": 1812,
+              "hits": 1605,
+              "old_n": 1259,
+              "old_hits": 1105,
+              "new_n": 553,
+              "new_hits": 500
+            },
+            "mean_only": {
+              "samples": 1812,
+              "hits": 1589,
+              "old_n": 1259,
+              "old_hits": 1088,
+              "new_n": 553,
+              "new_hits": 501
+            },
+            "full_dense": {
+              "samples": 1812,
+              "hits": 1600,
+              "old_n": 1259,
+              "old_hits": 1101,
+              "new_n": 553,
+              "new_hits": 499
+            },
+            "oracle": {
+              "samples": 1812,
+              "hits": 1592,
+              "old_n": 1259,
+              "old_hits": 1102,
+              "new_n": 553,
+              "new_hits": 490
+            },
+            "oracle_rank64": {
+              "samples": 1812,
+              "hits": 1597,
+              "old_n": 1259,
+              "old_hits": 1106,
+              "new_n": 553,
+              "new_hits": 491
+            },
+            "oracle_mean": {
+              "samples": 1812,
+              "hits": 1599,
+              "old_n": 1259,
+              "old_hits": 1102,
+              "new_n": 553,
+              "new_hits": 497
+            },
+            "oracle_mean_dense": {
+              "samples": 1812,
+              "hits": 1596,
+              "old_n": 1259,
+              "old_hits": 1101,
+              "new_n": 553,
+              "new_hits": 495
+            }
+          }
+        },
+        {
+          "task": 4,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 2498,
+              "hits": 2019,
+              "old_n": 1812,
+              "old_hits": 1419,
+              "new_n": 686,
+              "new_hits": 600
+            },
+            "translation": {
+              "samples": 2498,
+              "hits": 2116,
+              "old_n": 1812,
+              "old_hits": 1526,
+              "new_n": 686,
+              "new_hits": 590
+            },
+            "full": {
+              "samples": 2498,
+              "hits": 2134,
+              "old_n": 1812,
+              "old_hits": 1550,
+              "new_n": 686,
+              "new_hits": 584
+            },
+            "mean_only": {
+              "samples": 2498,
+              "hits": 2114,
+              "old_n": 1812,
+              "old_hits": 1528,
+              "new_n": 686,
+              "new_hits": 586
+            },
+            "full_dense": {
+              "samples": 2498,
+              "hits": 2129,
+              "old_n": 1812,
+              "old_hits": 1546,
+              "new_n": 686,
+              "new_hits": 583
+            },
+            "oracle": {
+              "samples": 2498,
+              "hits": 2140,
+              "old_n": 1812,
+              "old_hits": 1571,
+              "new_n": 686,
+              "new_hits": 569
+            },
+            "oracle_rank64": {
+              "samples": 2498,
+              "hits": 2141,
+              "old_n": 1812,
+              "old_hits": 1572,
+              "new_n": 686,
+              "new_hits": 569
+            },
+            "oracle_mean": {
+              "samples": 2498,
+              "hits": 2128,
+              "old_n": 1812,
+              "old_hits": 1551,
+              "new_n": 686,
+              "new_hits": 577
+            },
+            "oracle_mean_dense": {
+              "samples": 2498,
+              "hits": 2130,
+              "old_n": 1812,
+              "old_hits": 1552,
+              "new_n": 686,
+              "new_hits": 578
+            }
+          }
+        },
+        {
+          "task": 5,
+          "c0": {
+            "identity": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "translation": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "full": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            },
+            "mean_only": {
+              "hit_delta": 0,
+              "confusion_l1": 0
+            }
+          },
+          "c1": true,
+          "readouts": {
+            "identity": {
+              "samples": 3118,
+              "hits": 2332,
+              "old_n": 2498,
+              "old_hits": 1767,
+              "new_n": 620,
+              "new_hits": 565
+            },
+            "translation": {
+              "samples": 3118,
+              "hits": 2510,
+              "old_n": 2498,
+              "old_hits": 1954,
+              "new_n": 620,
+              "new_hits": 556
+            },
+            "full": {
+              "samples": 3118,
+              "hits": 2558,
+              "old_n": 2498,
+              "old_hits": 2002,
+              "new_n": 620,
+              "new_hits": 556
+            },
+            "mean_only": {
+              "samples": 3118,
+              "hits": 2517,
+              "old_n": 2498,
+              "old_hits": 1960,
+              "new_n": 620,
+              "new_hits": 557
+            },
+            "full_dense": {
+              "samples": 3118,
+              "hits": 2542,
+              "old_n": 2498,
+              "old_hits": 1987,
+              "new_n": 620,
+              "new_hits": 555
+            },
+            "oracle": {
+              "samples": 3118,
+              "hits": 2609,
+              "old_n": 2498,
+              "old_hits": 2072,
+              "new_n": 620,
+              "new_hits": 537
+            },
+            "oracle_rank64": {
+              "samples": 3118,
+              "hits": 2616,
+              "old_n": 2498,
+              "old_hits": 2079,
+              "new_n": 620,
+              "new_hits": 537
+            },
+            "oracle_mean": {
+              "samples": 3118,
+              "hits": 2603,
+              "old_n": 2498,
+              "old_hits": 2061,
+              "new_n": 620,
+              "new_hits": 542
+            },
+            "oracle_mean_dense": {
+              "samples": 3118,
+              "hits": 2600,
+              "old_n": 2498,
+              "old_hits": 2060,
+              "new_n": 620,
+              "new_hits": 540
+            }
+          }
+        }
+      ],
+      "aia": {
+        "identity": 84.13386925702257,
+        "translation": 87.41697394120065,
+        "full": 88.13336232143017,
+        "mean_only": 87.48598781134082,
+        "full_dense": 87.9672840139063,
+        "oracle": 88.36504567087654,
+        "oracle_rank64": 88.55256840881648,
+        "oracle_mean": 88.29185966992496,
+        "oracle_mean_dense": 88.31905928688039
+      },
+      "zero_optimizer_updates": true,
+      "rank64_gap_pp": 0.41920608738631415,
+      "dense_gap_pp": 0.39776165697024624
+    }
+  }
+}
