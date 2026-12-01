@@ -1,0 +1,89 @@
+{
+  "A0": {
+    "status": "completed",
+    "task": 5,
+    "source_mode": "A0",
+    "archived_full": 0.8341885824246311,
+    "full_checkpoint_check": {
+      "hit_delta": 0,
+      "confusion_l1": 0,
+      "accuracy": {
+        "samples": 3118,
+        "hits": 2601,
+        "old_n": 2498,
+        "old_hits": 2054,
+        "new_n": 620,
+        "new_hits": 547
+      }
+    },
+    "optimizer_updates": 0,
+    "readouts": {
+      "oracle": {
+        "samples": 3118,
+        "hits": 2605,
+        "old_n": 2498,
+        "old_hits": 2070,
+        "new_n": 620,
+        "new_hits": 535
+      },
+      "oracle_rank64": {
+        "samples": 3118,
+        "hits": 2615,
+        "old_n": 2498,
+        "old_hits": 2078,
+        "new_n": 620,
+        "new_hits": 537
+      }
+    }
+  },
+  "S2": {
+    "status": "completed",
+    "task": 5,
+    "source_mode": "S2",
+    "archived_full": 0.8203976908274535,
+    "full_checkpoint_check": {
+      "hit_delta": 0,
+      "confusion_l1": 0,
+      "accuracy": {
+        "samples": 3118,
+        "hits": 2558,
+        "old_n": 2498,
+        "old_hits": 2002,
+        "new_n": 620,
+        "new_hits": 556
+      }
+    },
+    "optimizer_updates": 0,
+    "readouts": {
+      "oracle": {
+        "samples": 3118,
+        "hits": 2609,
+        "old_n": 2498,
+        "old_hits": 2072,
+        "new_n": 620,
+        "new_hits": 537
+      },
+      "oracle_rank64": {
+        "samples": 3118,
+        "hits": 2616,
+        "old_n": 2498,
+        "old_hits": 2079,
+        "new_n": 620,
+        "new_hits": 537
+      }
+    }
+  },
+  "contrasts": {
+    "oracle_rank64": {
+      "a_oracle_minus_full_pp": 0.4490057729313719,
+      "s2_minus_a_oracle_pp": 0.03207184092366333,
+      "s2_oracle_minus_full_pp": 1.8601667735728
+    },
+    "oracle": {
+      "a_oracle_minus_full_pp": 0.12828736369468174,
+      "s2_minus_a_oracle_pp": 0.12828736369466753,
+      "s2_oracle_minus_full_pp": 1.635663887107114
+    },
+    "archived_full_s2_minus_a_pp": -1.3790891597177612
+  }
+}
