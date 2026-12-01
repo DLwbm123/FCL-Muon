@@ -1,0 +1,28 @@
+{
+  "study": "Restore all ImageNet-R stage encoders for OAT",
+  "archive_commit": "b25c092f732aa51153d6e24fcbeaaf3ee7da5a62",
+  "dataset": "ImageNet-R",
+  "initial_seed": 0,
+  "A0_tasks": 10,
+  "S2_tasks": 5,
+  "train": "Use each prior run's exact frozen partition, environment, weights, optimizer, random seed, client path and ranked scatter protocol. Export the active shared LoRA A and Bq/Bv before each original FP32 merge.",
+  "audit": "Reconstruct and merge every archived factor block in original order and dtype. Require zero max absolute error for every backbone tensor against retained T1 and T5. Compare all four raw stage accuracies identically against the prior trajectory. Record raw and centered confusion equality.",
+  "readout": "Use the identical current-task client rank-64 scatter codec for full and OAT. For oracle rank64, re-extract every seen client/task group under the endpoint encoder and use the same rank-64 codec. Separately report dense exact scatter.",
+  "preview": "T5 seed 0 on archived A0 and S2. Rerun archived Full head with at most one hit of numerical drift; compare oracle to published Full. Report at both oracle precisions. Preview does not determine G0.",
+  "seed0_gate": "ImageNet-R A0 seed0 rank64 oracle minus full ten-stage AIA: >=1.0 pp authorizes seed1 and seed2; <0.5 pp stops OAT; otherwise add seed1 and assess. For positive send later candidates to the original three-seed G0 decision. V1 and V2 are limited to available factor-validated trajectories.",
+  "schedule": "Run A0 on GPU5. Run S2 on GPU6 only if it is idle at launch. Preview on GPU7. Only GPUs5/6/7 are permitted.",
+  "published_t5_full": {
+    "A0": 0.8341885824246311,
+    "S2": 0.8203976908274535
+  },
+  "resources": {
+    "physical_gpus": [
+      5,
+      6,
+      7
+    ],
+    "required_free_mib": 4096,
+    "wall_seconds": 57600,
+    "write_stop_bytes": 18000000000
+  }
+}

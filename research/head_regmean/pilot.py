@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 import torch
 from torch.nn import functional as F
+from fcl.adapter_factors import save_factors
 from fcl.checkpoint import atomic_save, rng_state, restore_rng
 from fcl.math import History, ClientMuon, rrs
 from .solver import aggregate_heads
@@ -238,6 +239,7 @@ class Pilot:
             if t in s['merges']:raise ValueError('Repeated merge')
             self.charge('task_end_B_download',self.cfg['clients']*sum(b.numel()*4 for b in self.model.b_parameters()))
             self.charge('task_end_head_download',self.cfg['clients']*self.model.rows[-1].numel()*4)
+            save_factors(self.out,t,self.model)
             for a in self.model.adapters.values():a.merge()
             s['merges'].append(t);s['phase']='merged'
         elif p=='merged':s['history'].commit(t,s['pending']);s['pending']={};s['phase']='committed'
