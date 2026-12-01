@@ -13,6 +13,7 @@ import torch
 import torch.nn.functional as F
 import timm
 from safetensors.torch import load_file
+from .adapter_factors import save_factors
 from .data import load_raw,manifest,loader,transforms,current_training_indices
 from .model import MODELS
 from .math import rrs,History,ClientMuon,spectrum
@@ -246,6 +247,7 @@ def main(extension=None):
         (out/'metrics.json').write_text(json.dumps(metrics,indent=2))
         event('evaluation',task=t,seconds=time.time()-began,**metrics)
         if extension:extension.before_merge(t)
+        save_factors(out,t,model)
         for a in model.adapters.values():a.merge()
         if extension:extension.after_merge(t)
         hist.commit(t,pending);pending={};client_states={};server_c=[]
