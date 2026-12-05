@@ -69,9 +69,13 @@ def select_logdet(s, h, reference, features, labels, global_scatter, classes):
     means = (indicators.T@features)/indicators.sum(0)[:, None]
     residual = features-means[labels]
     within = residual.T@residual/len(features)
+    return select_from_scatter(s, h, reference, within, global_scatter/len(features))
+
+
+def select_from_scatter(s, h, reference, within, between):
     ridge = .1*within.trace()/len(within)+1e-6
     within = within + ridge*torch.eye(len(within), dtype=within.dtype)
-    total = within + global_scatter/len(features)
+    total = within + between
     basis, diagnostic = optimize(s, h, reference, within, total)
     return basis, dict(**diagnostic, within_ridge=float(ridge))
 

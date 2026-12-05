@@ -3,14 +3,16 @@ from .runtime import setup,build,validate
 from research.adamw_t10.storage import write
 
 
-def main(server_agg=None):
-    setup();root,f=validate();p=build({k:f[k] for k in ('started','deadline')});arm=p.cfg['arm']
+def main(server_agg=None, *, pilot_builder=build, initialize=None):
+    setup();root,f=validate();p=pilot_builder({k:f[k] for k in ('started','deadline')});arm=p.cfg['arm']
     if server_agg is not None and server_agg != p.cfg.get('server_round2', {}).get('mode', 'fedavg'):
         raise ValueError('Server aggregation differs from the frozen run')
     reports=root/'src/reports'/arm;reports.mkdir(exist_ok=True)
     if (p.out/'latest.pt').exists():
         if os.environ.get('RESUME_WORKER')!='1':raise RuntimeError('fresh launch expected; audit recovery')
         p.restore()
+    elif initialize is not None:
+        initialize(p, reports)
     begin=time.monotonic()
     total_tasks=p.cfg['tasks']
     tasks=int(os.environ.get('STOP_AFTER',total_tasks))

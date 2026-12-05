@@ -33,7 +33,7 @@ def validate():
     return root,f
 
 
-def build(clock, synthetic=None):
+def build(clock, synthetic=None, *, pilot_class=HeadPilot):
     import timm
     from safetensors.torch import load_file
     from fcl.model import MuLoRAFL
@@ -68,7 +68,6 @@ def build(clock, synthetic=None):
                         yield x,y
             return Counted()
     else:raw,manifest,used_loader=synthetic
-    pilot_class=HeadPilot
     p=pilot_class(model,raw,manifest,used_loader,train_tf.cuda(),test_tf.cuda(),cfg,
                    root/('src/runs/'+cfg['arm']),{'source_sha256':f['code_identity'],'manifest_sha256':f['manifest_sha256'],
                    'weights_sha256':f['weights']['sha256'],'seed':cfg['seed'],
