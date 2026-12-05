@@ -1,0 +1,702 @@
+{
+  "probes": 192,
+  "optimizer_updates": 0,
+  "stage_average": {
+    "logit": {
+      "raw_rho": 0.9744565217391304,
+      "residual_rho": 0.9828260869565217,
+      "difference": 0.008369565217391337,
+      "improved": 6,
+      "n_groups": 8
+    },
+    "class_mean_logit": {
+      "raw_rho": 0.9854347826086957,
+      "residual_rho": 0.983804347826087,
+      "difference": -0.0016304347826086862,
+      "improved": 2,
+      "n_groups": 8
+    },
+    "feature": {
+      "raw_rho": 0.9584782608695652,
+      "residual_rho": 0.976195652173913,
+      "difference": 0.017717391304347824,
+      "improved": 8,
+      "n_groups": 8
+    }
+  },
+  "within_block_average": {
+    "logit": {
+      "raw_rho": 0.9087301587301587,
+      "residual_rho": 0.9255952380952381,
+      "difference": 0.01686507936507937,
+      "improved": 9,
+      "n_groups": 24
+    },
+    "class_mean_logit": {
+      "raw_rho": 0.9255952380952381,
+      "residual_rho": 0.9295634920634921,
+      "difference": 0.003968253968253968,
+      "improved": 7,
+      "n_groups": 24
+    },
+    "feature": {
+      "raw_rho": 0.9265873015873015,
+      "residual_rho": 0.9503968253968254,
+      "difference": 0.023809523809523808,
+      "improved": 10,
+      "n_groups": 24
+    }
+  },
+  "stages": [
+    {
+      "seed": 0,
+      "stage": 2,
+      "current_n": 767,
+      "old_n": 120,
+      "logit": {
+        "raw_rho": 0.9504347826086956,
+        "residual_rho": 0.9608695652173913,
+        "difference": 0.01043478260869568
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9878260869565217,
+        "residual_rho": 0.9730434782608696,
+        "difference": -0.014782608695652177
+      },
+      "feature": {
+        "raw_rho": 0.9243478260869565,
+        "residual_rho": 0.957391304347826,
+        "difference": 0.03304347826086951
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 3,
+      "current_n": 768,
+      "old_n": 240,
+      "logit": {
+        "raw_rho": 0.9817391304347826,
+        "residual_rho": 0.9860869565217392,
+        "difference": 0.004347826086956608
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9930434782608696,
+        "residual_rho": 0.9904347826086957,
+        "difference": -0.00260869565217392
+      },
+      "feature": {
+        "raw_rho": 0.9730434782608696,
+        "residual_rho": 0.9860869565217392,
+        "difference": 0.013043478260869601
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 4,
+      "current_n": 768,
+      "old_n": 360,
+      "logit": {
+        "raw_rho": 0.9956521739130435,
+        "residual_rho": 0.9904347826086957,
+        "difference": -0.00521739130434784
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9878260869565217,
+        "residual_rho": 0.9843478260869565,
+        "difference": -0.003478260869565264
+      },
+      "feature": {
+        "raw_rho": 0.9756521739130435,
+        "residual_rho": 0.9826086956521739,
+        "difference": 0.006956521739130417
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 5,
+      "current_n": 769,
+      "old_n": 480,
+      "logit": {
+        "raw_rho": 0.9652173913043478,
+        "residual_rho": 0.9730434782608696,
+        "difference": 0.00782608695652176
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9834782608695652,
+        "residual_rho": 0.9808695652173913,
+        "difference": -0.00260869565217392
+      },
+      "feature": {
+        "raw_rho": 0.9617391304347827,
+        "residual_rho": 0.9756521739130435,
+        "difference": 0.013913043478260834
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 2,
+      "current_n": 769,
+      "old_n": 120,
+      "logit": {
+        "raw_rho": 0.9817391304347826,
+        "residual_rho": 0.9791304347826087,
+        "difference": -0.002608695652173809
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9817391304347826,
+        "residual_rho": 0.9730434782608696,
+        "difference": -0.008695652173912993
+      },
+      "feature": {
+        "raw_rho": 0.9669565217391304,
+        "residual_rho": 0.9739130434782609,
+        "difference": 0.006956521739130528
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 3,
+      "current_n": 768,
+      "old_n": 240,
+      "logit": {
+        "raw_rho": 0.98,
+        "residual_rho": 0.9886956521739131,
+        "difference": 0.008695652173913104
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9921739130434782,
+        "residual_rho": 0.9843478260869565,
+        "difference": -0.00782608695652176
+      },
+      "feature": {
+        "raw_rho": 0.9660869565217391,
+        "residual_rho": 0.9808695652173913,
+        "difference": 0.014782608695652177
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 4,
+      "current_n": 769,
+      "old_n": 360,
+      "logit": {
+        "raw_rho": 0.991304347826087,
+        "residual_rho": 0.9956521739130435,
+        "difference": 0.004347826086956497
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9947826086956522,
+        "residual_rho": 0.9956521739130435,
+        "difference": 0.0008695652173913437
+      },
+      "feature": {
+        "raw_rho": 0.9739130434782609,
+        "residual_rho": 0.9817391304347826,
+        "difference": 0.00782608695652165
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 5,
+      "current_n": 769,
+      "old_n": 480,
+      "logit": {
+        "raw_rho": 0.9495652173913044,
+        "residual_rho": 0.9886956521739131,
+        "difference": 0.03913043478260869
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9626086956521739,
+        "residual_rho": 0.9886956521739131,
+        "difference": 0.026086956521739202
+      },
+      "feature": {
+        "raw_rho": 0.9260869565217391,
+        "residual_rho": 0.971304347826087,
+        "difference": 0.045217391304347876
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "seed": 0,
+      "stage": 2,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.8571428571428571,
+        "residual_rho": 0.9047619047619048,
+        "difference": 0.04761904761904767
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.8809523809523809,
+        "residual_rho": 0.8809523809523809,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 2,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.6428571428571429,
+        "residual_rho": 0.6428571428571429,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.8809523809523809,
+        "residual_rho": 0.8809523809523809,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.8333333333333334,
+        "residual_rho": 0.8571428571428571,
+        "difference": 0.023809523809523725
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 2,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.0714285714285714
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.8571428571428571,
+        "residual_rho": 0.9285714285714286,
+        "difference": 0.07142857142857151
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 3,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 3,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9285714285714286,
+        "difference": -0.04761904761904756
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.8809523809523809,
+        "difference": -0.09523809523809523
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 3,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.8333333333333334,
+        "residual_rho": 1.0,
+        "difference": 0.16666666666666663
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.8809523809523809,
+        "residual_rho": 0.9523809523809523,
+        "difference": 0.0714285714285714
+      },
+      "feature": {
+        "raw_rho": 0.8333333333333334,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.1428571428571428
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 4,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.8333333333333334,
+        "difference": -0.1428571428571428
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9047619047619048,
+        "residual_rho": 0.8095238095238095,
+        "difference": -0.09523809523809523
+      },
+      "feature": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 4,
+      "block": 6,
+      "logit": {
+        "raw_rho": 1.0,
+        "residual_rho": 0.9761904761904762,
+        "difference": -0.023809523809523836
+      },
+      "class_mean_logit": {
+        "raw_rho": 1.0,
+        "residual_rho": 0.9761904761904762,
+        "difference": -0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 4,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9523809523809523,
+        "difference": 0.023809523809523725
+      },
+      "feature": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 5,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.5714285714285714,
+        "residual_rho": 0.6666666666666666,
+        "difference": 0.09523809523809523
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.7619047619047619,
+        "residual_rho": 0.7857142857142857,
+        "difference": 0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.7619047619047619,
+        "residual_rho": 0.6904761904761905,
+        "difference": -0.0714285714285714
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 5,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.9047619047619048,
+        "residual_rho": 0.9523809523809523,
+        "difference": 0.04761904761904756
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9047619047619048,
+        "residual_rho": 0.9523809523809523,
+        "difference": 0.04761904761904756
+      },
+      "feature": {
+        "raw_rho": 0.8809523809523809,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.09523809523809523
+      }
+    },
+    {
+      "seed": 0,
+      "stage": 5,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9285714285714286,
+        "difference": -0.04761904761904756
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.8809523809523809,
+        "difference": -0.0714285714285714
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9285714285714286,
+        "difference": -0.04761904761904756
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 2,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.9047619047619048,
+        "residual_rho": 0.9285714285714286,
+        "difference": 0.023809523809523836
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 2,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9285714285714286,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 1.0,
+        "residual_rho": 0.9761904761904762,
+        "difference": -0.023809523809523836
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 2,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.023809523809523836
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9523809523809523,
+        "difference": -0.023809523809523836
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 3,
+      "block": 2,
+      "logit": {
+        "raw_rho": 1.0,
+        "residual_rho": 1.0,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 1.0,
+        "residual_rho": 1.0,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 3,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 3,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.0714285714285714
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9047619047619048,
+        "difference": -0.0714285714285714
+      },
+      "feature": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9285714285714286,
+        "difference": -0.023809523809523725
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 4,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.04761904761904756
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9285714285714286,
+        "difference": -0.04761904761904756
+      },
+      "feature": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.04761904761904756
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 4,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 4,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9285714285714286,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.04761904761904756
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 5,
+      "block": 2,
+      "logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9761904761904762,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.0
+      },
+      "feature": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 5,
+      "block": 6,
+      "logit": {
+        "raw_rho": 0.5952380952380952,
+        "residual_rho": 0.9523809523809523,
+        "difference": 0.3571428571428571
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.6666666666666666,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.30952380952380953
+      },
+      "feature": {
+        "raw_rho": 0.6666666666666666,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.30952380952380953
+      }
+    },
+    {
+      "seed": 1,
+      "stage": 5,
+      "block": 11,
+      "logit": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      },
+      "class_mean_logit": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      },
+      "feature": {
+        "raw_rho": 0.9523809523809523,
+        "residual_rho": 0.9761904761904762,
+        "difference": 0.023809523809523836
+      }
+    }
+  ]
+}
