@@ -192,7 +192,7 @@ def readout(support, labels, test, test_labels, basis, classes):
                 macro_margin=float((margins/totals).mean()), n=len(test_labels))
 
 
-def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=False):
+def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=False, extra_basis=None):
     rank = len(archived)
     xa, _ = rrs(s, h, rank)
     qa = torch.linalg.qr(xa.double().T).Q
@@ -211,8 +211,11 @@ def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=Fa
     arms = [('rrs', None, ()), ('pooled', global_d, strengths), ('adjusted', adjusted_d, strengths)]
     if solver_control:
         arms.append(('solver_only', None, (0.,)))
+    if extra_basis is not None:
+        arms.append(('logdet', None, ()))
     for name, d, weights in arms:
         basis, used = reference, 0.
+        diagnostics = {}
         accepted = False
         if d is not None and float(d.trace()) <= 1e-12:
             weights = ()
@@ -226,6 +229,8 @@ def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=Fa
                 break
         if name == 'solver_only' and not accepted:
             raise ArithmeticError('Unlabeled solver arm did not satisfy the shared coverage guard')
+        if name == 'logdet':
+            basis, diagnostics = extra_basis(s0, h0, reference, x, y, global_d, classes)
         torch.testing.assert_close(basis.T@basis, torch.eye(rank, dtype=basis.dtype), atol=1e-10, rtol=1e-10)
         historical_error = exposure(basis, h0)/historical_base - 1
         assert abs(historical_error) < 1e-7
@@ -233,7 +238,7 @@ def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=Fa
         match = float(((basis-reference @ (reference.T@basis)).square().sum()/rank).sqrt())
         outputs[name] = dict(**readout(x, y, test, yt, basis, classes), rank=rank,
                              history_rel_error=historical_error, current_ratio=current_ratio,
-                             strength=used, projector_shift=match,
+                             strength=used, projector_shift=match, **diagnostics,
                              **{key:exposure(basis, metric)/float(metric.trace())
                                 for key, metric in (('pooled_capture', global_d), ('adjusted_capture', adjusted_d))})
     return dict(archive_error=error, history_trace=historical_base, current_trace=current_base, arms=outputs)
@@ -255,7 +260,7 @@ def self_check():
 
 
 @torch.inference_mode()
-def main():
+def main(extra_basis=None):
     setup()
     self_check()
     root = Path(os.environ['INPUT_ROOT'])
@@ -287,7 +292,8 @@ def main():
                         print(f'checking seed={seed} stage={task+1} layer={key}', flush=True)
                     record['layers'] = {key:compare(s[key], history[key], factors['layers'][key][0],
                                                     x[key], y, sizes, test[key], yt, classes,
-                                                    solver_control=solver_control) for key in LAYERS}
+                                                    solver_control=solver_control,
+                                                    extra_basis=extra_basis) for key in LAYERS}
                     for key in LAYERS:
                         history[key] = history[key]+s[key]
                     install_factors(p.model, factors, task+1)

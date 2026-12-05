@@ -1,0 +1,268 @@
+{
+  "units": 24,
+  "optimizer_updates": 0,
+  "archive_max_abs_difference": {
+    "macro_margin_rrs": 0.0,
+    "macro_margin_solver_only": 0.0,
+    "macro_margin_pooled": 0.0,
+    "balanced_acc_rrs": 0.0,
+    "balanced_acc_solver_only": 0.0,
+    "balanced_acc_pooled": 0.0
+  },
+  "macro_margin": {
+    "rrs": -0.03322648432293694,
+    "solver_only": -0.0393690821033168,
+    "pooled": -0.007423661504027651,
+    "logdet": 0.0028361818542475908,
+    "logdet_minus_pooled": {
+      "mean": 0.010259843358275242,
+      "wins": 23,
+      "ties": 0,
+      "losses": 1
+    },
+    "logdet_minus_rrs": {
+      "mean": 0.03606266617718453,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "balanced_acc": {
+    "rrs": 42.7254775668054,
+    "solver_only": 42.4801088543625,
+    "pooled": 45.90678458330607,
+    "logdet": 45.99221835113387,
+    "logdet_minus_pooled": {
+      "mean": 0.08543376782780217,
+      "wins": 12,
+      "ties": 0,
+      "losses": 12
+    },
+    "logdet_minus_rrs": {
+      "mean": 3.2667407843284693,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "max_abs_history_rel_error": 9.66625890441719e-10,
+  "coverage_ranges": {
+    "rrs": [
+      1.0,
+      1.0
+    ],
+    "solver_only": [
+      1.0091497226906536,
+      1.0869612332884468
+    ],
+    "pooled": [
+      0.9908069566515617,
+      1.0571630886520371
+    ],
+    "logdet": [
+      0.9900000011467024,
+      0.9900000559337353
+    ]
+  },
+  "mean_logdet_gain": 0.8735512296494998,
+  "improved_fit": 24,
+  "steps_range": [
+    9,
+    18
+  ],
+  "hit_iteration_cap": 0,
+  "by_seed": {
+    "0": {
+      "macro_margin": {
+        "rrs": -0.03023147773259603,
+        "solver_only": -0.035720408231972735,
+        "pooled": -0.0036457222131182645,
+        "logdet": 0.0070795537631030804,
+        "logdet_minus_pooled": {
+          "mean": 0.010725275976221344,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        },
+        "logdet_minus_rrs": {
+          "mean": 0.03731103149569911,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "balanced_acc": {
+        "rrs": 42.71271775328139,
+        "solver_only": 42.89002152160593,
+        "pooled": 46.0459302409738,
+        "logdet": 46.39791231804414,
+        "logdet_minus_pooled": {
+          "mean": 0.3519820770703393,
+          "wins": 5,
+          "ties": 0,
+          "losses": 7
+        },
+        "logdet_minus_rrs": {
+          "mean": 3.685194564762752,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "1": {
+      "macro_margin": {
+        "rrs": -0.03622149091327786,
+        "solver_only": -0.04301775597466087,
+        "pooled": -0.011201600794937037,
+        "logdet": -0.0014071900546078996,
+        "logdet_minus_pooled": {
+          "mean": 0.009794410740329138,
+          "wins": 11,
+          "ties": 0,
+          "losses": 1
+        },
+        "logdet_minus_rrs": {
+          "mean": 0.03481430085866996,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "balanced_acc": {
+        "rrs": 42.738237380329416,
+        "solver_only": 42.070196187119066,
+        "pooled": 45.76763892563834,
+        "logdet": 45.5865243842236,
+        "logdet_minus_pooled": {
+          "mean": -0.18111454141473496,
+          "wins": 7,
+          "ties": 0,
+          "losses": 5
+        },
+        "logdet_minus_rrs": {
+          "mean": 2.848287003894186,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "by_layer": {
+    "2": {
+      "macro_margin": {
+        "rrs": -0.2999654454392894,
+        "solver_only": -0.3069466385725411,
+        "pooled": -0.27755443902431326,
+        "logdet": -0.26000159544747276,
+        "logdet_minus_pooled": {
+          "mean": 0.01755284357684051,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "logdet_minus_rrs": {
+          "mean": 0.039963849991816625,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "balanced_acc": {
+        "rrs": 17.53872506745398,
+        "solver_only": 17.873838716235753,
+        "pooled": 20.913292909544577,
+        "logdet": 20.578155513010415,
+        "logdet_minus_pooled": {
+          "mean": -0.33513739653415975,
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "logdet_minus_rrs": {
+          "mean": 3.039430445556434,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "6": {
+      "macro_margin": {
+        "rrs": -0.2116498307891199,
+        "solver_only": -0.22640615145282297,
+        "pooled": -0.166849441330227,
+        "logdet": -0.157835564203848,
+        "logdet_minus_pooled": {
+          "mean": 0.00901387712637899,
+          "wins": 7,
+          "ties": 0,
+          "losses": 1
+        },
+        "logdet_minus_rrs": {
+          "mean": 0.0538142665852719,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "balanced_acc": {
+        "rrs": 26.360683590228298,
+        "solver_only": 25.26346030081653,
+        "pooled": 31.626983345010938,
+        "logdet": 31.332408913667088,
+        "logdet_minus_pooled": {
+          "mean": -0.2945744313438534,
+          "wins": 2,
+          "ties": 0,
+          "losses": 6
+        },
+        "logdet_minus_rrs": {
+          "mean": 4.97172532343879,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "11": {
+      "macro_margin": {
+        "rrs": 0.41193582325959843,
+        "solver_only": 0.41524554371541367,
+        "pooled": 0.4221328958424573,
+        "logdet": 0.4263457052140635,
+        "logdet_minus_pooled": {
+          "mean": 0.004212809371606223,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "logdet_minus_rrs": {
+          "mean": 0.014409881954465076,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "balanced_acc": {
+        "rrs": 84.27702404273393,
+        "solver_only": 84.30302754603522,
+        "pooled": 85.1800774953627,
+        "logdet": 86.06609062672412,
+        "logdet_minus_pooled": {
+          "mean": 0.8860131313614197,
+          "wins": 7,
+          "ties": 0,
+          "losses": 1
+        },
+        "logdet_minus_rrs": {
+          "mean": 1.7890665839901843,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    }
+  }
+}
