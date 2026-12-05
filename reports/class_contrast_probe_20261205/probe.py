@@ -192,7 +192,7 @@ def readout(support, labels, test, test_labels, basis, classes):
                 macro_margin=float((margins/totals).mean()), n=len(test_labels))
 
 
-def compare(s, h, archived, x, y, sizes, test, yt, classes):
+def compare(s, h, archived, x, y, sizes, test, yt, classes, *, solver_control=False):
     rank = len(archived)
     xa, _ = rrs(s, h, rank)
     qa = torch.linalg.qr(xa.double().T).Q
@@ -207,15 +207,25 @@ def compare(s, h, archived, x, y, sizes, test, yt, classes):
     x, test = x @ frame, test @ frame
     global_d, adjusted_d = discrimination(x, y, sizes, classes)
     outputs = {}
-    for name, d in (('rrs', None), ('pooled', global_d), ('adjusted', adjusted_d)):
+    strengths = (.25, .125, .0625, .03125)
+    arms = [('rrs', None, ()), ('pooled', global_d, strengths), ('adjusted', adjusted_d, strengths)]
+    if solver_control:
+        arms.append(('solver_only', None, (0.,)))
+    for name, d, weights in arms:
         basis, used = reference, 0.
-        if d is not None and float(d.trace()) > 1e-12:
-            for strength in (.25, .125, .0625, .03125):
-                utility = s0/s0.trace() + strength*d/d.trace()
-                estimate = match_exposure(utility, h0/h0.trace(), reference)
-                if exposure(estimate, s0) >= .99*current_base:
-                    basis, used = estimate, strength
-                    break
+        accepted = False
+        if d is not None and float(d.trace()) <= 1e-12:
+            weights = ()
+        for strength in weights:
+            utility = s0/s0.trace()
+            if strength:
+                utility = utility + strength*d/d.trace()
+            estimate = match_exposure(utility, h0/h0.trace(), reference)
+            if exposure(estimate, s0) >= .99*current_base:
+                basis, used, accepted = estimate, strength, True
+                break
+        if name == 'solver_only' and not accepted:
+            raise ArithmeticError('Unlabeled solver arm did not satisfy the shared coverage guard')
         torch.testing.assert_close(basis.T@basis, torch.eye(rank, dtype=basis.dtype), atol=1e-10, rtol=1e-10)
         historical_error = exposure(basis, h0)/historical_base - 1
         assert abs(historical_error) < 1e-7
@@ -249,6 +259,7 @@ def main():
     setup()
     self_check()
     root = Path(os.environ['INPUT_ROOT'])
+    solver_control = os.environ.get('ADD_SOLVER_CONTROL') == '1'
     clock = {'deadline': time.time()+22*60}
     with Path('receipts.jsonl').open('x') as stream:
         for lane in ('1a', 'next/1c'):
@@ -275,7 +286,8 @@ def main():
                     for key in LAYERS:
                         print(f'checking seed={seed} stage={task+1} layer={key}', flush=True)
                     record['layers'] = {key:compare(s[key], history[key], factors['layers'][key][0],
-                                                    x[key], y, sizes, test[key], yt, classes) for key in LAYERS}
+                                                    x[key], y, sizes, test[key], yt, classes,
+                                                    solver_control=solver_control) for key in LAYERS}
                     for key in LAYERS:
                         history[key] = history[key]+s[key]
                     install_factors(p.model, factors, task+1)
