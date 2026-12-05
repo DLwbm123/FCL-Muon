@@ -1,0 +1,65 @@
+{
+  "units": 24,
+  "optimizer_updates": 0,
+  "macro_margin": {
+    "rrs": -0.03322648432293694,
+    "pooled": -0.007423661504027651,
+    "adjusted": -0.00973289291110046,
+    "pooled_minus_rrs": {
+      "mean": 0.02580282281890929,
+      "wins": 24,
+      "losses": 0,
+      "ties": 0
+    },
+    "adjusted_minus_rrs": {
+      "mean": 0.023493591411836483,
+      "wins": 23,
+      "losses": 1,
+      "ties": 0
+    },
+    "adjusted_minus_pooled": {
+      "mean": -0.002309231407072809,
+      "wins": 3,
+      "losses": 21,
+      "ties": 0
+    }
+  },
+  "balanced_acc": {
+    "rrs": 0.42725477566805403,
+    "pooled": 0.4590678458330607,
+    "adjusted": 0.4555547832135307,
+    "pooled_minus_rrs": {
+      "mean": 0.031813070165006674,
+      "wins": 23,
+      "losses": 1,
+      "ties": 0
+    },
+    "adjusted_minus_rrs": {
+      "mean": 0.028300007545476638,
+      "wins": 24,
+      "losses": 0,
+      "ties": 0
+    },
+    "adjusted_minus_pooled": {
+      "mean": -0.0035130626195300336,
+      "wins": 6,
+      "losses": 17,
+      "ties": 1
+    }
+  },
+  "strengths": {
+    "pooled": {
+      "0.25": 18,
+      "0.125": 5,
+      "0.0625": 1
+    },
+    "adjusted": {
+      "0.25": 18,
+      "0.125": 5,
+      "0.0625": 1
+    }
+  },
+  "max_archive_subspace_error": 6.876524271428454e-09,
+  "max_abs_history_rel_error": 9.01225982730125e-10,
+  "min_current_ratio": 0.9908069566515617
+}
