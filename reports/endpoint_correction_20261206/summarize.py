@@ -53,6 +53,16 @@ for arm in arms:
     group = [r for r in rows if r['arm']==arm]
     values = [mean(r[k] for r in group) for k in ('old_within_pct','old_pct','new_pct','all_pct')]
     report.append('| '+arm+' | '+' | '.join(f'{v:.3f}' for v in values)+' |')
+if nwin == 4:
+    verdict = '本次四个端点均支持谱方向相对普通梯度提升旧类内部判别。'
+elif nwin == 0:
+    verdict = '四个端点均未观察到谱方向相对同幅普通梯度增加旧类内部命中，不支持将其加入当前主方法。'
+else:
+    verdict = '两个种子的端点没有显示一致的旧类内部增益，本轮不足以支持将谱校正加入主方法。'
+paired = {(r['seed'],r['stage'],r['arm']):r for r in rows}
+vs_base = mean(r['old_within_pct']-paired[r['seed'],r['stage'],'fedavg']['old_within_pct']
+               for r in rows if r['arm']=='spectral')
+report += ['',verdict + f' 相对未校正 FedAvg，谱校正的旧类内部准确率四端点平均变化 {vs_base:+.3f} pp。']
 report += ['','## 范围与复核','',
     '每个端点均从未校正的既有轨迹恢复，分别按原顺序合并 FP32 因子。仅对当前 Q/V B 做一次端点干预。构造与独立验证分别使用任务内偶数类与奇数类。四组均重新前向并按相同数据拟合 OAT64 读出和 Full 的 rank64 散布。',
     '',f"非零三组的实际参数改变量均通过匹配检查，四个 FedAvg 端点复现存档的旧类内部、全类别旧类及新类命中数。"
