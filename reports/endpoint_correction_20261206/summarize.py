@@ -27,7 +27,7 @@ for seed in (0,1):
 
 def save(name,items):
     with (out/name).open('w') as f:
-        writer = csv.DictWriter(f,fieldnames=list(items[0]))
+        writer = csv.DictWriter(f,fieldnames=list(items[0]),lineterminator="\n")
         writer.writeheader()
         writer.writerows(items)
 
@@ -62,7 +62,7 @@ else:
 paired = {(r['seed'],r['stage'],r['arm']):r for r in rows}
 vs_base = mean(r['old_within_pct']-paired[r['seed'],r['stage'],'fedavg']['old_within_pct']
                for r in rows if r['arm']=='spectral')
-report += ['',verdict + f' 相对未校正 FedAvg，谱校正的旧类内部准确率四端点平均变化 {vs_base:+.3f} pp。']
+report += ['',verdict + f'相对未校正 FedAvg，谱校正的旧类内部准确率四端点平均变化 {vs_base:+.3f} pp。']
 report += ['','## 范围与复核','',
     '每个端点均从未校正的既有轨迹恢复，分别按原顺序合并 FP32 因子。仅对当前 Q/V B 做一次端点干预。构造与独立验证分别使用任务内偶数类与奇数类。四组均重新前向并按相同数据拟合 OAT64 读出和 Full 的 rank64 散布。',
     '',f"非零三组的实际参数改变量均通过匹配检查，四个 FedAvg 端点复现存档的旧类内部、全类别旧类及新类命中数。"
