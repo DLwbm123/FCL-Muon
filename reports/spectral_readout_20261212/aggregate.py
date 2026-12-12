@@ -18,6 +18,28 @@ def save(path, rows):
         w.writerows(rows)
 
 
+def split_errors(rows):
+    """Each hit in the full classifier must be a hit within its label group."""
+    result=[]
+    for a,b in zip(rows[::2],rows[1::2],strict=True):
+        if a['stage']=='1':
+            continue
+        for group in ('old','new'):
+            n=int(a[group+'_n'])
+            assert a[group+'_n']==b[group+'_n'] and n>0
+            hit,within = group+'_hits',group+'_within_hits'
+            diff=int(b[hit])-int(a[hit])
+            internal=int(b[within])-int(a[within])
+            blocked=[int(r[within])-int(r[hit]) for r in (a,b)]
+            assert min(blocked)>=0 and diff==internal-(blocked[1]-blocked[0])
+            result.append(dict(dataset=a['dataset'],seed=a['seed'],arm=a['arm'],stage=a['stage'],
+                group=group,n=n,net_hits=diff,within_net_hits=internal,
+                lda_blocked_hits=blocked[0],angle_blocked_hits=blocked[1],
+                additional_blocked_hits=blocked[1]-blocked[0],net_pp=100*diff/n,
+                within_net_pp=100*internal/n,additional_blocked_pp=100*(blocked[1]-blocked[0])/n))
+    return result
+
+
 def summarize(src, out):
     out.mkdir(exist_ok=True)
     raw, totals, comparisons = [], {}, []
@@ -49,6 +71,7 @@ def summarize(src, out):
             totals[(*key,head)] = metrics
     assert raw
     save(out/'PER_STAGE.csv',raw)
+    save(out/'DECOMPOSITION.csv',split_errors(raw))
     def row(key,values):
         return dict(dataset=key[0],seed=key[1],arm=key[2],head=key[3],**values)
     save(out/'SUMMARY.csv',[row(k,v) for k,v in totals.items()])
