@@ -86,7 +86,8 @@ def endpoint(arm,folder,expected):
         groups.append(train_features(p,t))
         guard()
         print('evaluator task',arm,t,round(time.time(),1),flush=True)
-    _,fresh,_=oracle(p,groups,matched_dense=True)
+    # Only the compressed state is consumed. Both V0 versions return it second.
+    _,fresh,_=oracle(p,groups)
     assert torch.equal(fresh['counts'],actual['counts']) and torch.equal(fresh['means'][-20:],stored_means[-20:])
     assert p.accesses==dict(train_loaded=24000,test_loaded=6000)
     for a in p.model.adapters.values():
