@@ -19,6 +19,18 @@ with open("clock.json","x") as handle:
 PY
 fi
 remaining=$("$PYTHON_BIN" -c 'import json,time,safety;safety.guard();print(int(json.load(open("clock.json"))["deadline"]-time.time())-50)')
+if [ "$ENTRY" = endpoint ]; then
+    remaining=$("$PYTHON_BIN" - "$remaining" <<'PYCODE'
+from pathlib import Path
+import sys, time
+stop=Path('endpoint_stop')
+if not stop.exists():
+    with stop.open('x') as f:
+        f.write(str(time.time()+3600))
+print(min(int(sys.argv[1]),int(float(stop.read_text())-time.time())-50))
+PYCODE
+)
+fi
 test "$remaining" -gt 180
 test ! -f "$SLOT.pid" || ! kill -0 "$(cat "$SLOT.pid")" 2>/dev/null || exit 2
 nohup timeout -k 25 "$remaining" "$PYTHON_BIN" "$ENTRY.py" </dev/null >>"$SLOT.log" 2>&1 &
