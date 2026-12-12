@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="846" viewBox="0 0 1200 846" role="img" aria-labelledby="t d">
+<title id="t">ImageNet-R 等谱减 AdamW 的逐阶段差值</title>
+<desc id="d">条形表示新旧类各自对总体准确率差的贡献，折线为其和，四个面板共用刻度。</desc>
+<rect width="1200" height="846" fill="white"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="40" y="47" fill="#162a41" text-anchor="start" font-size="26" font-weight="650">ImageNet-R  ·  等谱相对 AdamW 的逐阶段变化</text>
+<text x="40" y="79" fill="#4b6174" text-anchor="start" font-size="16" font-weight="400">seed 2    /    全部已见类别共同竞争    /    单位为百分点</text>
+<path d="M700.00 68.00 L700.00 85.00" stroke="#138176" stroke-width="12"/>
+<text x="716" y="82" fill="#162a41" text-anchor="start" font-size="16" font-weight="400">旧类贡献</text>
+<path d="M848.00 68.00 L848.00 85.00" stroke="#d47430" stroke-width="12"/>
+<text x="864" y="82" fill="#162a41" text-anchor="start" font-size="16" font-weight="400">新类贡献</text>
+<path d="M997.00 76.00 L1031.00 76.00" stroke="#203f6c" stroke-width="3"/>
+<circle cx="1014.00" cy="76.00" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<text x="1044" y="82" fill="#162a41" text-anchor="start" font-size="16" font-weight="400">总体差值</text>
+<text x="45" y="139" fill="#162a41" text-anchor="start" font-size="18" font-weight="600">原协议存档 · α=0.05</text>
+<text x="576" y="139" fill="#203f6c" text-anchor="end" font-size="16" font-weight="600">T5–T10 均值  +0.621</text>
+<text x="83" y="386.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">-0.5</text>
+<path d="M96.00 381.00 L576.00 381.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="343.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">0</text>
+<path d="M96.00 338.00 L576.00 338.00" stroke="#8594a1" stroke-width="1.5"/>
+<text x="83" y="300.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+0.5</text>
+<path d="M96.00 295.00 L576.00 295.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="257.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.0</text>
+<path d="M96.00 252.00 L576.00 252.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="214.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.5</text>
+<path d="M96.00 209.00 L576.00 209.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="171.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+2.0</text>
+<path d="M96.00 166.00 L576.00 166.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="122.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T2</text>
+<path d="M114.00 338.00 L114.00 344.83" stroke="#138176" stroke-width="13"/>
+<path d="M130.00 338.00 L130.00 372.15" stroke="#d47430" stroke-width="13"/>
+<text x="175.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T3</text>
+<path d="M167.50 338.00 L167.50 338.00" stroke="#138176" stroke-width="13"/>
+<path d="M183.50 338.00 L183.50 361.73" stroke="#d47430" stroke-width="13"/>
+<text x="229.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T4</text>
+<path d="M221.00 338.00 L221.00 372.43" stroke="#138176" stroke-width="13"/>
+<path d="M237.00 338.00 L237.00 344.89" stroke="#d47430" stroke-width="13"/>
+<text x="282.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T5</text>
+<path d="M274.50 338.00 L274.50 313.18" stroke="#138176" stroke-width="13"/>
+<path d="M290.50 338.00 L290.50 373.86" stroke="#d47430" stroke-width="13"/>
+<text x="336.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T6</text>
+<path d="M328.00 338.00 L328.00 285.24" stroke="#138176" stroke-width="13"/>
+<path d="M344.00 338.00 L344.00 335.71" stroke="#d47430" stroke-width="13"/>
+<text x="389.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T7</text>
+<path d="M381.50 338.00 L381.50 244.13" stroke="#138176" stroke-width="13"/>
+<path d="M397.50 338.00 L397.50 351.98" stroke="#d47430" stroke-width="13"/>
+<text x="443.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T8</text>
+<path d="M435.00 338.00 L435.00 249.25" stroke="#138176" stroke-width="13"/>
+<path d="M451.00 338.00 L451.00 360.62" stroke="#d47430" stroke-width="13"/>
+<text x="496.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T9</text>
+<path d="M488.50 338.00 L488.50 243.12" stroke="#138176" stroke-width="13"/>
+<path d="M504.50 338.00 L504.50 361.33" stroke="#d47430" stroke-width="13"/>
+<text x="550.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T10</text>
+<path d="M542.00 338.00 L542.00 264.90" stroke="#138176" stroke-width="13"/>
+<path d="M558.00 338.00 L558.00 352.33" stroke="#d47430" stroke-width="13"/>
+<polyline points="122.00,378.98 175.50,361.73 229.00,379.31 282.50,349.03 336.00,282.95 389.50,258.11 443.00,271.87 496.50,266.45 550.00,279.23" stroke="white" stroke-width="5" fill="none"/>
+<polyline points="122.00,378.98 175.50,361.73 229.00,379.31 282.50,349.03 336.00,282.95 389.50,258.11 443.00,271.87 496.50,266.45 550.00,279.23" stroke="#203f6c" stroke-width="2.8" fill="none"/>
+<circle cx="122.00" cy="378.98" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="175.50" cy="361.73" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="229.00" cy="379.31" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="282.50" cy="349.03" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="336.00" cy="282.95" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="389.50" cy="258.11" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="443.00" cy="271.87" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="496.50" cy="266.45" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="550.00" cy="279.23" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<text x="631" y="139" fill="#162a41" text-anchor="start" font-size="18" font-weight="600">较均匀的划分 · α=0.5</text>
+<text x="1162" y="139" fill="#203f6c" text-anchor="end" font-size="16" font-weight="600">T5–T10 均值  +0.161</text>
+<text x="669" y="386.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">-0.5</text>
+<path d="M682.00 381.00 L1162.00 381.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="343.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">0</text>
+<path d="M682.00 338.00 L1162.00 338.00" stroke="#8594a1" stroke-width="1.5"/>
+<text x="669" y="300.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+0.5</text>
+<path d="M682.00 295.00 L1162.00 295.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="257.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.0</text>
+<path d="M682.00 252.00 L1162.00 252.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="214.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.5</text>
+<path d="M682.00 209.00 L1162.00 209.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="171.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+2.0</text>
+<path d="M682.00 166.00 L1162.00 166.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="708.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T2</text>
+<path d="M700.00 338.00 L700.00 338.00" stroke="#138176" stroke-width="13"/>
+<path d="M716.00 338.00 L716.00 358.49" stroke="#d47430" stroke-width="13"/>
+<text x="761.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T3</text>
+<path d="M753.50 338.00 L753.50 347.49" stroke="#138176" stroke-width="13"/>
+<path d="M769.50 338.00 L769.50 333.25" stroke="#d47430" stroke-width="13"/>
+<text x="815.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T4</text>
+<path d="M807.00 338.00 L807.00 355.21" stroke="#138176" stroke-width="13"/>
+<path d="M823.00 338.00 L823.00 351.77" stroke="#d47430" stroke-width="13"/>
+<text x="868.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T5</text>
+<path d="M860.50 338.00 L860.50 343.52" stroke="#138176" stroke-width="13"/>
+<path d="M876.50 338.00 L876.50 365.58" stroke="#d47430" stroke-width="13"/>
+<text x="922.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T6</text>
+<path d="M914.00 338.00 L914.00 342.59" stroke="#138176" stroke-width="13"/>
+<path d="M930.00 338.00 L930.00 356.35" stroke="#d47430" stroke-width="13"/>
+<text x="975.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T7</text>
+<path d="M967.50 338.00 L967.50 330.01" stroke="#138176" stroke-width="13"/>
+<path d="M983.50 338.00 L983.50 345.99" stroke="#d47430" stroke-width="13"/>
+<text x="1029.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T8</text>
+<path d="M1021.00 338.00 L1021.00 303.20" stroke="#138176" stroke-width="13"/>
+<path d="M1037.00 338.00 L1037.00 343.22" stroke="#d47430" stroke-width="13"/>
+<text x="1082.5" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T9</text>
+<path d="M1074.50 338.00 L1074.50 283.56" stroke="#138176" stroke-width="13"/>
+<path d="M1090.50 338.00 L1090.50 348.89" stroke="#d47430" stroke-width="13"/>
+<text x="1136.0" y="407" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T10</text>
+<path d="M1128.00 338.00 L1128.00 267.77" stroke="#138176" stroke-width="13"/>
+<path d="M1144.00 338.00 L1144.00 342.30" stroke="#d47430" stroke-width="13"/>
+<polyline points="708.00,358.49 761.50,342.75 815.00,368.98 868.50,371.10 922.00,360.94 975.50,338.00 1029.00,308.42 1082.50,294.45 1136.00,272.07" stroke="white" stroke-width="5" fill="none"/>
+<polyline points="708.00,358.49 761.50,342.75 815.00,368.98 868.50,371.10 922.00,360.94 975.50,338.00 1029.00,308.42 1082.50,294.45 1136.00,272.07" stroke="#203f6c" stroke-width="2.8" fill="none"/>
+<circle cx="708.00" cy="358.49" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="761.50" cy="342.75" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="815.00" cy="368.98" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="868.50" cy="371.10" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="922.00" cy="360.94" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="975.50" cy="338.00" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1029.00" cy="308.42" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1082.50" cy="294.45" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1136.00" cy="272.07" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<text x="45" y="461" fill="#162a41" text-anchor="start" font-size="18" font-weight="600">每任务固定 8/10 客户端</text>
+<text x="576" y="461" fill="#203f6c" text-anchor="end" font-size="16" font-weight="600">T5–T10 均值  +1.012</text>
+<text x="83" y="708.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">-0.5</text>
+<path d="M96.00 703.00 L576.00 703.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="665.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">0</text>
+<path d="M96.00 660.00 L576.00 660.00" stroke="#8594a1" stroke-width="1.5"/>
+<text x="83" y="622.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+0.5</text>
+<path d="M96.00 617.00 L576.00 617.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="579.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.0</text>
+<path d="M96.00 574.00 L576.00 574.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="536.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.5</text>
+<path d="M96.00 531.00 L576.00 531.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="83" y="493.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+2.0</text>
+<path d="M96.00 488.00 L576.00 488.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="122.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T2</text>
+<path d="M114.00 660.00 L114.00 673.66" stroke="#138176" stroke-width="13"/>
+<path d="M130.00 660.00 L130.00 646.34" stroke="#d47430" stroke-width="13"/>
+<text x="175.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T3</text>
+<path d="M167.50 660.00 L167.50 655.25" stroke="#138176" stroke-width="13"/>
+<path d="M183.50 660.00 L183.50 674.24" stroke="#d47430" stroke-width="13"/>
+<text x="229.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T4</text>
+<path d="M221.00 660.00 L221.00 690.98" stroke="#138176" stroke-width="13"/>
+<path d="M237.00 660.00 L237.00 666.89" stroke="#d47430" stroke-width="13"/>
+<text x="282.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T5</text>
+<path d="M274.50 660.00 L274.50 610.35" stroke="#138176" stroke-width="13"/>
+<path d="M290.50 660.00 L290.50 660.00" stroke="#d47430" stroke-width="13"/>
+<text x="336.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T6</text>
+<path d="M328.00 660.00 L328.00 584.30" stroke="#138176" stroke-width="13"/>
+<path d="M344.00 660.00 L344.00 650.82" stroke="#d47430" stroke-width="13"/>
+<text x="389.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T7</text>
+<path d="M381.50 660.00 L381.50 570.13" stroke="#138176" stroke-width="13"/>
+<path d="M397.50 660.00 L397.50 683.97" stroke="#d47430" stroke-width="13"/>
+<text x="443.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T8</text>
+<path d="M435.00 660.00 L435.00 545.15" stroke="#138176" stroke-width="13"/>
+<path d="M451.00 660.00 L451.00 680.88" stroke="#d47430" stroke-width="13"/>
+<text x="496.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T9</text>
+<path d="M488.50 660.00 L488.50 526.23" stroke="#138176" stroke-width="13"/>
+<path d="M504.50 660.00 L504.50 684.89" stroke="#d47430" stroke-width="13"/>
+<text x="550.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T10</text>
+<path d="M542.00 660.00 L542.00 542.47" stroke="#138176" stroke-width="13"/>
+<path d="M558.00 660.00 L558.00 658.57" stroke="#d47430" stroke-width="13"/>
+<polyline points="122.00,660.00 175.50,669.49 229.00,697.87 282.50,610.35 336.00,575.12 389.50,594.09 443.00,566.03 496.50,551.12 550.00,541.03" stroke="white" stroke-width="5" fill="none"/>
+<polyline points="122.00,660.00 175.50,669.49 229.00,697.87 282.50,610.35 336.00,575.12 389.50,594.09 443.00,566.03 496.50,551.12 550.00,541.03" stroke="#203f6c" stroke-width="2.8" fill="none"/>
+<circle cx="122.00" cy="660.00" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="175.50" cy="669.49" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="229.00" cy="697.87" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="282.50" cy="610.35" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="336.00" cy="575.12" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="389.50" cy="594.09" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="443.00" cy="566.03" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="496.50" cy="551.12" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="550.00" cy="541.03" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<text x="631" y="461" fill="#162a41" text-anchor="start" font-size="18" font-weight="600">更换任务顺序</text>
+<text x="1162" y="461" fill="#203f6c" text-anchor="end" font-size="16" font-weight="600">T5–T10 均值  +0.560</text>
+<text x="669" y="708.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">-0.5</text>
+<path d="M682.00 703.00 L1162.00 703.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="665.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">0</text>
+<path d="M682.00 660.00 L1162.00 660.00" stroke="#8594a1" stroke-width="1.5"/>
+<text x="669" y="622.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+0.5</text>
+<path d="M682.00 617.00 L1162.00 617.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="579.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.0</text>
+<path d="M682.00 574.00 L1162.00 574.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="536.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+1.5</text>
+<path d="M682.00 531.00 L1162.00 531.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="669" y="493.0" fill="#4b6174" text-anchor="end" font-size="13" font-weight="400">+2.0</text>
+<path d="M682.00 488.00 L1162.00 488.00" stroke="#dfe6eb" stroke-width="1"/>
+<text x="708.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T2</text>
+<path d="M700.00 660.00 L700.00 660.00" stroke="#138176" stroke-width="13"/>
+<path d="M716.00 660.00 L716.00 699.23" stroke="#d47430" stroke-width="13"/>
+<text x="761.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T3</text>
+<path d="M753.50 660.00 L753.50 685.06" stroke="#138176" stroke-width="13"/>
+<path d="M769.50 660.00 L769.50 675.03" stroke="#d47430" stroke-width="13"/>
+<text x="815.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T4</text>
+<path d="M807.00 660.00 L807.00 638.78" stroke="#138176" stroke-width="13"/>
+<path d="M823.00 660.00 L823.00 663.54" stroke="#d47430" stroke-width="13"/>
+<text x="868.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T5</text>
+<path d="M860.50 660.00 L860.50 646.21" stroke="#138176" stroke-width="13"/>
+<path d="M876.50 660.00 L876.50 682.07" stroke="#d47430" stroke-width="13"/>
+<text x="922.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T6</text>
+<path d="M914.00 660.00 L914.00 634.77" stroke="#138176" stroke-width="13"/>
+<path d="M930.00 660.00 L930.00 653.12" stroke="#d47430" stroke-width="13"/>
+<text x="975.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T7</text>
+<path d="M967.50 660.00 L967.50 572.12" stroke="#138176" stroke-width="13"/>
+<path d="M983.50 660.00 L983.50 675.98" stroke="#d47430" stroke-width="13"/>
+<text x="1029.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T8</text>
+<path d="M1021.00 660.00 L1021.00 574.73" stroke="#138176" stroke-width="13"/>
+<path d="M1037.00 660.00 L1037.00 686.10" stroke="#d47430" stroke-width="13"/>
+<text x="1082.5" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T9</text>
+<path d="M1074.50 660.00 L1074.50 583.78" stroke="#138176" stroke-width="13"/>
+<path d="M1090.50 660.00 L1090.50 669.33" stroke="#d47430" stroke-width="13"/>
+<text x="1136.0" y="729" fill="#4b6174" text-anchor="middle" font-size="14" font-weight="400">T10</text>
+<path d="M1128.00 660.00 L1128.00 585.47" stroke="#138176" stroke-width="13"/>
+<path d="M1144.00 660.00 L1144.00 667.17" stroke="#d47430" stroke-width="13"/>
+<polyline points="708.00,699.23 761.50,700.09 815.00,642.32 868.50,668.27 922.00,627.88 975.50,588.10 1029.00,600.83 1082.50,593.12 1136.00,592.63" stroke="white" stroke-width="5" fill="none"/>
+<polyline points="708.00,699.23 761.50,700.09 815.00,642.32 868.50,668.27 922.00,627.88 975.50,588.10 1029.00,600.83 1082.50,593.12 1136.00,592.63" stroke="#203f6c" stroke-width="2.8" fill="none"/>
+<circle cx="708.00" cy="699.23" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="761.50" cy="700.09" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="815.00" cy="642.32" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="868.50" cy="668.27" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="922.00" cy="627.88" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="975.50" cy="588.10" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1029.00" cy="600.83" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1082.50" cy="593.12" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<circle cx="1136.00" cy="592.63" r="4.5" fill="#203f6c" stroke="white" stroke-width="1.5"/>
+<path d="M40.00 767.00 L1160.00 767.00" stroke="#cfd9e1" stroke-width="1"/>
+<text x="40" y="797" fill="#162a41" text-anchor="start" font-size="16" font-weight="400">旧类贡献 = 旧类净增命中数 ÷ 当阶段全部样本数 × 100， 新类同理。两项相加即总体差值。</text>
+<text x="40" y="824" fill="#4b6174" text-anchor="start" font-size="15" font-weight="400">T1 共用同一模型，未画出。每个面板仅比较同一条件下的配对结果，右上角为后期各阶段等权均值。</text>
+</g></svg>
