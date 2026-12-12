@@ -98,12 +98,20 @@ def run(index, stage):
     print("exit", time.time(), index, stage, child.returncode)
     if child.returncode or not (lane / f"stage{stage:02}.json").is_file():
         raise RuntimeError(f"lane {index} failed before verified T{stage}")
+
+
+def check_pair(index, stage):
     if index in (1, 4, 6, 8):
-        pair = root / str(index - 1) / f"stage{stage:02}.json"
+        lane = root / str(index)
+        # CIFAR T9 for the first arm predates this queue and may not yet be imported.
+        source = archive if stage <= prefix[index - 1] else root
+        pair = source / str(index - 1) / f"stage{stage:02}.json"
         a = json.loads(pair.read_text())
         b = json.loads((lane / pair.name).read_text())
+        assert (a["arm"], b["arm"]) == ("equal", "adamw")
         assert all(a[k] == b[k] for k in ("seed","condition","stage","roster","visits","local_steps"))
         assert all(a["counts"][k] == b["counts"][k] for k in ("samples","old_n","new_n"))
+        print("verified", index, stage)
 
 
 if __name__ == "__main__":
@@ -112,6 +120,7 @@ if __name__ == "__main__":
     assert os.environ["CUDA_VISIBLE_DEVICES"] == "7"
     for index, stage in jobs:
         if (root / str(index) / f"stage{stage:02}.json").exists():
+            check_pair(index, stage)
             continue
         while True:
             reason = guard()
@@ -124,4 +133,5 @@ if __name__ == "__main__":
             time.sleep(45)
         initialize(index)
         run(index, stage)
+        check_pair(index, stage)
     print("complete", time.time())
