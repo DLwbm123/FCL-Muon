@@ -1,0 +1,8 @@
+dataset,seed,arm,condition,checked_stages,qkv_max_abs,train_loaded,test_loaded,prior_endpoint_cells
+ir,0,equal,default,10,0.0,153951,33213,4
+ir,1,equal,default,10,0.0,153951,33213,0
+ir,2,equal,default,10,0.0,153951,33213,0
+ir,2,equal,alpha,10,0.0,153951,33213,0
+ir,2,equal,partial,10,0.0,127584,33213,0
+ir,2,adamw,default,10,0.0,153951,33213,0
+cifar,1,equal,default,10,0.0,315000,54000,0

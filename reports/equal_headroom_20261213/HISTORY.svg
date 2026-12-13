@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="510" viewBox="0 0 1160 510">
+<title>ImageNet-R 原等谱历史统计重算与新旧类贡献</title>
+<rect width="1160" height="510" fill="#fff"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif">
+<text x="36" y="41" font-size="25" fill="#162e43" font-weight="700" text-anchor="start">旧类统计重算后，全类别准确率变化多少？</text>
+<text x="37" y="73" font-size="16" fill="#516879" font-weight="400" text-anchor="start">ImageNet-R   /   原等谱 + LDA   /   α = 0.05   /   10 客户端全参与   /   三个种子等权平均</text>
+<text x="1122" y="43" font-size="26" fill="#067568" font-weight="700" text-anchor="end">+0.063 pp</text>
+<text x="1122" y="72" font-size="15" fill="#516879" font-weight="400" text-anchor="end">联合重算的十阶段 AIA 变化</text>
+<line x1="36" x2="1124" y1="94" y2="94" stroke="#d7e1e8" stroke-width="1"/>
+<text x="36" y="126" font-size="18" fill="#162e43" font-weight="700" text-anchor="start">A   各项重算相对原统计的变化</text>
+<rect x="81" y="146" width="16" height="10" fill="#067568" rx="1.5"/>
+<text x="104" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">中心与散布</text>
+<rect x="222" y="146" width="16" height="10" fill="#285bad" rx="1.5"/>
+<text x="245" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">只换中心</text>
+<rect x="363" y="146" width="16" height="10" fill="#b9471b" rx="1.5"/>
+<text x="386" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">只换散布</text>
+<line x1="67" x2="543" y1="407.0" y2="407.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="58" y="412.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">-1.0</text>
+<line x1="67" x2="543" y1="351.0" y2="351.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="58" y="356.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">-0.5</text>
+<line x1="67" x2="543" y1="295.0" y2="295.0" stroke="#9cabb5" stroke-width="1.3"/>
+<text x="58" y="300.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">0</text>
+<line x1="67" x2="543" y1="239.0" y2="239.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="58" y="244.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">+0.5</text>
+<line x1="67" x2="543" y1="183.0" y2="183.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="58" y="188.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">+1.0</text>
+<text x="81" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T1</text>
+<text x="130" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T2</text>
+<text x="179" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T3</text>
+<text x="228" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T4</text>
+<text x="277" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T5</text>
+<text x="326" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T6</text>
+<text x="375" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T7</text>
+<text x="424" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T8</text>
+<text x="473" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T9</text>
+<text x="522" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T10</text>
+<polyline points="81,295.0 130,289.0693672226637 179,309.4223693892576 228,324.8905791299712 277,338.10455420141096 326,338.8161287454432 375,339.21737111007945 424,338.0594900849855 473,326.73569662989144 522,362.1999999999999" stroke="#b9471b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="81" cy="295.0" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="130" cy="289.0693672226637" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="179" cy="309.4223693892576" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="228" cy="324.8905791299712" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="277" cy="338.10455420141096" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="326" cy="338.8161287454432" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="375" cy="339.21737111007945" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="424" cy="338.0594900849855" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="473" cy="326.73569662989144" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<circle cx="522" cy="362.1999999999999" r="3.3" fill="#b9471b" stroke="white" stroke-width="1"/>
+<polyline points="81,295.0 130,312.79189833200996 179,330.02575423105264 228,336.8468107819593 277,347.68334402394663 326,316.9080643727219 375,304.53708004335056 424,298.7771482530684 473,267.99089648519936 522,244.6000000000002" stroke="#285bad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="81" cy="295.0" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="130" cy="312.79189833200996" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="179" cy="330.02575423105264" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="228" cy="336.8468107819593" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="277" cy="347.68334402394663" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="326" cy="316.9080643727219" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="375" cy="304.53708004335056" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="424" cy="298.7771482530684" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="473" cy="267.99089648519936" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<circle cx="522" cy="244.6000000000002" r="3.3" fill="#285bad" stroke="white" stroke-width="1"/>
+<polyline points="81,295.0 130,297.9653163886684 179,303.2413539367186 228,327.87963704296834 277,326.1310669232412 326,302.96656886280834 375,297.6010218300047 424,272.33711048158597 473,235.57997226743927 522,220.95555555555552" stroke="#067568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="81" cy="295.0" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="130" cy="297.9653163886684" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="179" cy="303.2413539367186" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="228" cy="327.87963704296834" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="277" cy="326.1310669232412" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="326" cy="302.96656886280834" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="375" cy="297.6010218300047" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="424" cy="272.33711048158597" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="473" cy="235.57997226743927" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="522" cy="220.95555555555552" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<text x="605" y="126" font-size="18" fill="#162e43" font-weight="700" text-anchor="start">B   联合重算的净变化来自哪些样本</text>
+<rect x="650" y="146" width="16" height="10" fill="#285bad" rx="1.5"/>
+<text x="673" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">旧类贡献</text>
+<rect x="791" y="146" width="16" height="10" fill="#b9471b" rx="1.5"/>
+<text x="814" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">新类贡献</text>
+<rect x="932" y="146" width="16" height="10" fill="#067568" rx="1.5"/>
+<text x="955" y="157" font-size="15" fill="#516879" font-weight="400" text-anchor="start">合计</text>
+<line x1="636" x2="1112" y1="407.0" y2="407.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="627" y="412.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">-1.0</text>
+<line x1="636" x2="1112" y1="351.0" y2="351.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="627" y="356.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">-0.5</text>
+<line x1="636" x2="1112" y1="295.0" y2="295.0" stroke="#9cabb5" stroke-width="1.3"/>
+<text x="627" y="300.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">0</text>
+<line x1="636" x2="1112" y1="239.0" y2="239.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="627" y="244.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">+0.5</text>
+<line x1="636" x2="1112" y1="183.0" y2="183.0" stroke="#e6ebef" stroke-width="1"/>
+<text x="627" y="188.0" font-size="14" fill="#516879" font-weight="400" text-anchor="end">+1.0</text>
+<text x="650" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T1</text>
+<rect x="636" y="295.0" width="13" height="0.0" fill="#285bad" rx="1.5"/>
+<rect x="651" y="295.0" width="13" height="0.0" fill="#b9471b" rx="1.5"/>
+<text x="699" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T2</text>
+<rect x="685" y="295.0" width="13" height="0.0" fill="#285bad" rx="1.5"/>
+<rect x="700" y="295.0" width="13" height="2.9653163886682705" fill="#b9471b" rx="1.5"/>
+<text x="748" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T3</text>
+<rect x="734" y="295.0" width="13" height="4.120676968359078" fill="#285bad" rx="1.5"/>
+<rect x="749" y="295.0" width="13" height="4.120676968359078" fill="#b9471b" rx="1.5"/>
+<text x="797" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T4</text>
+<rect x="783" y="295.0" width="13" height="11.956231651988219" fill="#285bad" rx="1.5"/>
+<rect x="798" y="295.0" width="13" height="20.92340539097944" fill="#b9471b" rx="1.5"/>
+<text x="846" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T5</text>
+<rect x="832" y="295.0" width="13" height="10.776138550352812" fill="#285bad" rx="1.5"/>
+<rect x="847" y="295.0" width="13" height="20.354928372888594" fill="#b9471b" rx="1.5"/>
+<text x="895" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T6</text>
+<rect x="881" y="288.02925224504315" width="13" height="6.970747754956847" fill="#285bad" rx="1.5"/>
+<rect x="896" y="295.0" width="13" height="14.937316617764736" fill="#b9471b" rx="1.5"/>
+<text x="944" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T7</text>
+<rect x="930" y="282.861898126645" width="13" height="12.138101873355026" fill="#285bad" rx="1.5"/>
+<rect x="945" y="295.0" width="13" height="14.739123703359667" fill="#b9471b" rx="1.5"/>
+<text x="993" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T8</text>
+<rect x="979" y="230.03305004721435" width="13" height="64.96694995278565" fill="#285bad" rx="1.5"/>
+<rect x="994" y="295.0" width="13" height="42.30406043437205" fill="#b9471b" rx="1.5"/>
+<text x="1042" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T9</text>
+<rect x="1028" y="209.24609634050762" width="13" height="85.75390365949238" fill="#285bad" rx="1.5"/>
+<rect x="1043" y="295.0" width="13" height="26.333875926930716" fill="#b9471b" rx="1.5"/>
+<text x="1091" y="434" font-size="14" fill="#516879" font-weight="400" text-anchor="middle">T10</text>
+<rect x="1077" y="214.1111111111111" width="13" height="80.88888888888891" fill="#285bad" rx="1.5"/>
+<rect x="1092" y="295.0" width="13" height="6.844444444444434" fill="#b9471b" rx="1.5"/>
+<polyline points="650,295.0 699,297.9653163886684 748,303.2413539367186 797,327.87963704296834 846,326.1310669232412 895,302.96656886280834 944,297.6010218300047 993,272.33711048158597 1042,235.57997226743927 1091,220.95555555555552" stroke="#067568" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="650" cy="295.0" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="699" cy="297.9653163886684" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="748" cy="303.2413539367186" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="797" cy="327.87963704296834" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="846" cy="326.1310669232412" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="895" cy="302.96656886280834" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="944" cy="297.6010218300047" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="993" cy="272.33711048158597" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="1042" cy="235.57997226743927" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<circle cx="1091" cy="220.95555555555552" r="4.3" fill="#067568" stroke="white" stroke-width="1"/>
+<text x="37" y="467" font-size="15" fill="#516879" font-weight="400" text-anchor="start">纵轴为百分点。右图将各组净增命中数除以当期全部测试样本数，旧类与新类贡献相加得到联合重算的变化。</text>
+<text x="37" y="491" font-size="15" fill="#516879" font-weight="400" text-anchor="start">重算使用历史训练图像和当前编码器，保留原 rank64 散布编码。结果仅用于离线诊断。</text>
+</g></svg>
