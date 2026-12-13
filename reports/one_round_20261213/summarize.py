@@ -184,6 +184,27 @@ def screen(raw, minimum, keys=KEYS):
     return by, points, changes, overview
 
 
+def weakest(raw, minimum, keys=KEYS):
+    """Short shareable table with the identity and actual gain of each tail client."""
+    rows = []
+    for seed, t in keys:
+        pool = [r for r in raw if (r['seed'], r['stage']) == (seed, t) and r['val'] >= minimum]
+        ref = least([r for r in pool if r['arm']=='rrs'], 'u')['slot']
+        for arm in ARMS:
+            members = [r for r in pool if r['arm'] == arm]
+            forecast, actual, relative = [least(members, k) for k in ('u','R','r')]
+            match = next(r for r in members if r['slot']==ref)
+            rows.append(dict(seed=seed, stage=t, min_val=minimum, arm=arm,
+                predicted_slot=forecast['slot'], predicted_n=forecast['val'],
+                predicted_min_u=forecast['u'], observed_R_here=forecast['R'],
+                observed_r_rank=sorted(members, key=lambda r: (r['r'], r['slot'])).index(forecast)+1,
+                actual_slot=actual['slot'], actual_n=actual['val'], actual_min_R=actual['R'],
+                relative_slot=relative['slot'], relative_B=relative['B'], actual_min_r=relative['r'],
+                rrs_predicted_slot=ref, fixed_U=match['U'], fixed_J=match['J'], fixed_R=match['R'],
+                weighted_R=weighted(members, 'R')))
+    return rows
+
+
 def verify(raw, checks, layers, end):
     assert len(raw)==180 and len(checks)==18 and len(layers)==216 and len(end)==2
     assert {e['seed'] for e in end} == {0, 1}
@@ -222,6 +243,7 @@ def main():
     raw, checks, layers, end = [read(here/f'{name}.csv') for name in ('CLIENTS','CHECK','LAYERS','END')]
     verify(raw, checks, layers, end)
     primary, sensitivity = screen(raw, 1), screen(raw, 10)
+    save(here/'WORST.csv', weakest(raw, 1)+weakest(raw, 10))
     for name, a, b in zip(('BY_POINT','PAIRS','CHANGES','SCREEN'), primary, sensitivity):
         save(here/f'{name}.csv', a+b)
     for r in primary[-1]:
