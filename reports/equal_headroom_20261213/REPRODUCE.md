@@ -7,7 +7,10 @@
 ```sh
 python3 -B summarize.py
 python3 -B figure.py
+python3 -B archive.py
 ```
+
+[ARCHIVE_READOUTS.csv](ARCHIVE_READOUTS.csv) 是单独的回顾性数据。archive.py 默认读取这张表，核对首次阶段、分母及上轮公开的 seed 0 计数，与原等谱主读出按同一种子和阶段汇总。需要从原始训练记录导出时，令环境变量 EXTRACT=1，提供 PATH2、PATH3、PATH4 后运行此脚本，把标准输出写入该表。输入仅为存档的 metrics.json，统计原始 all-seen 混淆矩阵的对角线与样本数，未触发新的模型计算。
 
 [PER_STAGE.csv](PER_STAGE.csv) 的每行是一个轨迹、阶段和统计来源的组合。hits 表示在所有已见类中分类正确的张数。old 和 new 按真实类别分组，within 另将候选限制到对应组。gain 和 loss 分别计同一批样本中，原读出错而干预后对、原读出对而干预后错的张数。只公开总数。T1 没有旧类，直接继承共同起点。
 
