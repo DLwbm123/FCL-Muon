@@ -1,0 +1,33 @@
+min_val,gate,metric,control,requirement,up,down,mean,passed
+1,A,local R advantage,fedavg,4/6,6,0,2.8474014742540628,1
+1,A,local R advantage,fedavg,positive,6,0,2.8474014742540628,1
+1,B,simultaneous wins,fedavg+shuffled,4/6,5,0,0.8333333333333334,1
+1,B,val_gain,fedavg,positive,6,0,0.3389166006547822,1
+1,B,R,fedavg,positive,5,1,0.04519253517226259,1
+1,B,val_gain,shuffled,positive,6,0,0.8202227811856924,1
+1,B,R,shuffled,positive,6,0,0.14798313984719194,1
+1,C,min_R,fedavg,4/6,6,0,0.09694479710782566,1
+1,C,min_R,fedavg,nonnegative,6,0,0.09694479710782566,1
+1,C,q_R,fedavg,nonnegative,6,0,0.17058528591809954,1
+1,C,min_R,mean,4/6,3,3,-0.022703018814216252,0
+1,C,min_R,mean,nonnegative,3,3,-0.022703018814216252,0
+1,C,q_R,mean,nonnegative,4,2,0.036855941380305346,1
+1,D,R,regression,nonnegative,0,6,-0.47395658821399134,0
+1,D,min_R,regression,nonnegative,1,5,-0.09387375783333862,0
+1,D,hits_pct,regression,nonnegative,0,6,-0.52738430006751,0
+10,A,local R advantage,fedavg,4/6,6,0,2.867451274259047,1
+10,A,local R advantage,fedavg,positive,6,0,2.867451274259047,1
+10,B,simultaneous wins,fedavg+shuffled,4/6,5,0,0.8333333333333334,1
+10,B,val_gain,fedavg,positive,6,0,0.3392942245085248,1
+10,B,R,fedavg,positive,5,1,0.04495666460680273,1
+10,B,val_gain,shuffled,positive,6,0,0.8246635033213273,1
+10,B,R,shuffled,positive,6,0,0.1486223949855774,1
+10,C,min_R,fedavg,4/6,6,0,0.10538246518717376,1
+10,C,min_R,fedavg,nonnegative,6,0,0.10538246518717376,1
+10,C,q_R,fedavg,nonnegative,6,0,0.17902295399744764,1
+10,C,min_R,mean,4/6,4,2,0.010774388549647703,1
+10,C,min_R,mean,nonnegative,4,2,0.010774388549647703,1
+10,C,q_R,mean,nonnegative,5,1,0.0703333487441693,1
+10,D,R,regression,nonnegative,0,6,-0.47207549351527617,0
+10,D,min_R,regression,nonnegative,1,5,-0.05354089233421503,0
+10,D,hits_pct,regression,nonnegative,0,6,-0.5314488189072056,0
