@@ -1,0 +1,16 @@
+group,metric,value,comparison,threshold,passed
+replace,main_all_pp,-0.4147545840298932,>=,0.15,0
+replace,positive_seeds,0,>=,2,0
+replace,main_new_pp,1.251411560479852,>,0,1
+replace,main_old_pp,-0.7188558449421123,>=,-0.05,0
+replace,late_old_pp,-1.607286122400481,>=,-0.1,0
+drift_0,late_old_pp,-1.3479720172747562,<=,-0.2,1
+drift_0,late_minus_early_old_pp,-1.0254333118858199,<=,-0.2,1
+drift_0,late_common_keep_pp,-1.1601957615723677,<,0,1
+drift_1,late_old_pp,-1.7227465113614642,<=,-0.2,1
+drift_1,late_minus_early_old_pp,-1.7569475944330435,<=,-0.2,1
+drift_1,late_common_keep_pp,-1.2177825934942774,<,0,1
+drift_2,late_old_pp,-1.7511398385652654,<=,-0.2,1
+drift_2,late_minus_early_old_pp,-2.1311017415233238,<=,-0.2,1
+drift_2,late_common_keep_pp,-1.3567639241804699,<,0,1
+drift,eligible_seeds,3,>=,2,1
