@@ -1,0 +1,15 @@
+target,signal,total,outcome_ties,correct,forecast_ties,wrong,starts,average
+q_gain,predicted,90,0,85,0,5,6,0.9444444444444444
+q_gain,q_hits,90,0,73,6,11,6,0.8444444444444444
+v_gain,predicted,90,0,82,0,8,6,0.9111111111111111
+v_gain,q_gain,90,0,79,0,11,6,0.8777777777777778
+v_gain,q_hits,90,0,67,6,17,6,0.7777777777777778
+v_hits,predicted,90,17,39,0,34,6,0.5301689051689051
+v_hits,q_gain,90,17,40,0,33,6,0.5383597883597884
+v_hits,q_hits,90,17,43,6,24,6,0.626017501017501
+v_internal,predicted,90,18,51,0,21,6,0.7189754689754689
+v_internal,q_gain,90,18,50,0,22,6,0.6991943241943241
+v_internal,q_hits,90,18,45,4,23,6,0.6512145262145262
+v_competition,predicted,90,14,32,0,44,6,0.4226745476745477
+v_competition,q_gain,90,14,32,0,44,6,0.42393717393717395
+v_competition,q_hits,90,14,35,6,35,6,0.5101218226218226
