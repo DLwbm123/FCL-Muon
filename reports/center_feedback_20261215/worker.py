@@ -62,10 +62,11 @@ def probe(p,t,older,means,sample,query):
     q=[(x.double(),y) for x,y in query]
     gs,vs,ids,meta=centers.gradients(q,mu,w)
     pull,trans=centers.pullbacks(gs,vs,a,size)
+    compact=centers.compact_error(sample,means.double(),nested_basis()[:,:64],weights,vs,pull['H'])
     fd=centers.derivative_check(a,q,mu,w,gs,pull['H'],ids)
     meta.update(p_n=sum(size),band='equal' if np.isinf(band) else band,ess=eff,
                 map_row_error=rowsum,translation_error=trans,difference_error=fd,
-                current_error=current,classes=len(mu))
+                current_error=current,compact_error=compact,classes=len(mu))
     return a,mu,gs,pull,meta
 
 

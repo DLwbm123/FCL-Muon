@@ -53,7 +53,8 @@ def summarize(src=BASE,out=BASE,partial=False):
         check,=block('check')
         assert int(check['test_loaded'])==int(check['train_steps'])==0
         for key,limit in [('map_row_error',1.e-8),('translation_error',1.e-7),('difference_error',1.e-5),
-                          ('current_error',1.e-6),('zero_error',1.e-5),('pool_error',1.e-4),('ref_error',1.e-7)]:
+                          ('current_error',1.e-6),('compact_error',1.e-7),('zero_error',1.e-5),
+                          ('pool_error',1.e-4),('ref_error',1.e-7)]:
             assert float(check[key])<limit
         g={r['arm']:r for r in block('geometry')}
         b={r['arm']:r for r in block('bounds')}

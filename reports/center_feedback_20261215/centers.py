@@ -25,6 +25,31 @@ def response(x, labels, old, basis, weights):
     return a,err
 
 
+def compact_error(sample, old, basis, weights, vs, actual):
+    """Verify the additive 20+1+64 row representation against the explicit adjoint."""
+    cut=len(old)
+    n=sum(w.sum() for w in weights)
+    local=[z.double()@basis for z,_ in sample]
+    avg=sum(w@h for w,h in zip(weights,local,strict=True))/n
+    gram=sum((h-avg).T@(w[:,None]*(h-avg)) for w,h in zip(weights,local,strict=True))
+    reg=.1*gram.trace()/(64*n)+1.e-6
+    cov=gram+n*reg*torch.eye(64,dtype=gram.dtype)
+    old_rows=old@basis-avg
+    packets=[torch.cat((v[cut:],v[:cut].sum(0,keepdim=True),old_rows.T@v[:cut])) for v in vs]
+    pooled=sum(packets)
+    assert pooled.shape==(85,768)
+    counts=sum(torch.bincount(y-cut,minlength=20) for _,y in sample)
+    current=pooled[:20]/counts[:,None]
+    intercept=pooled[20]/n
+    coeff=torch.linalg.solve(cov,pooled[21:])
+    result=[current[y-cut]+w[:,None]*(intercept+(h-avg)@coeff)
+            for (_,y),w,h in zip(sample,weights,local,strict=True)]
+    goal=torch.cat(actual)
+    error=float((torch.cat(result)-goal).norm()/goal.norm())
+    assert error<1.e-7
+    return error
+
+
 def closest(z,y,mu,w):
     """Closest signed non-true-class bisector. The metric w is held fixed here."""
     h=mu@w
