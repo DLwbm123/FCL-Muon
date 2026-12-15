@@ -1,0 +1,7 @@
+test,value,threshold,passed
+evaluable,25,=27,0
+D_percent,50.3305406804,>=65,0
+D_minus_best_T,-3.7024014582,>=5,0
+late_D_minus_max_H_G,6.1920851511,>0,1
+seeds_D_above_H_G,1,>=2,0
+directed_neighbor_coverage_percent,3.3970276008,>=25,0
