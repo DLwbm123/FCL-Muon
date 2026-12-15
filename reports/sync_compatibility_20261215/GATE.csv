@@ -1,0 +1,4 @@
+check,metric,value,limit,favorable_seeds,passed
+readout_interaction,H_pp,0.38554555283865,0.3790624529163959,3,1
+client_transfer,p_equal_minus_adamw,0.010854486761634108,0,0,0
+client_transfer,q_equal_minus_adamw,-0.0001524823169396423,0,0,0
