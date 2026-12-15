@@ -7,6 +7,7 @@ import numpy as np
 BASE=Path(__file__).resolve().parent
 sys.path.insert(0,str(BASE.parent/'shared_update_20261215'))
 from report import rho,read,write,SIZES,HEADS
+sys.path.pop(0)
 
 NAMES=('bounds','geometry','pred','dual','lock','clients','flow','check','layers','end')
 ARMS=('start','F','J','D','B','R','U','M','S','N','I','L')
