@@ -6,6 +6,7 @@ import numpy as np
 BASE=Path(__file__).resolve().parent
 sys.path.insert(0,str(BASE.parent/'bounded_update_20261215'))
 from tables import NAMES,HEADS,read,write,rho,load,SIZES
+sys.path.pop(0)
 
 ARMS=('start','F','D','C','P','T','R','M','S','N','I','L','Fs','Ds','Dh')
 SHAPE=('C','P','T','R','M','S','N','I','L')
