@@ -1,0 +1,4 @@
+phase,seed,qkv_max_abs,history_rel,center_max_abs,scatter_rel,train_loaded,test_loaded
+1,0,0.0,0.0,0.0,0.0,91625,0
+1,1,0.0,0.0,0.0,0.0,91656,0
+1,2,0.0,0.0,0.0,0.0,91686,0

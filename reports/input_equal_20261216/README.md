@@ -17,12 +17,14 @@
 
 ~~~sh
 python3 -B summarize.py
+python3 -B diagnose.py
 python3 -B figure.py
 ~~~
 
 - [CHECKS.csv](CHECKS.csv) 和 [RESTORE.csv](RESTORE.csv) 检查完整历史回放与每期 RRS 基。[SHADOW_CLIENT.csv](SHADOW_CLIENT.csv) 为逐客户端、逐候选的统计。[SHADOW_BLOCK.csv](SHADOW_BLOCK.csv) 将同一层同一投影在十个客户端的量求和。两张表均来自同一批 E 的提议，不能当作独立重复。
 - [SHADOW_STAGE.csv](SHADOW_STAGE.csv) 和 [SHADOW_SUMMARY.csv](SHADOW_SUMMARY.csv) 由上述表复算。fit_loss 与 val_loss 取实际 FP32 增量相对于未等谱 AdamW 提议的响应误差平方和，分别在支持矩和独立留出矩下计算。val_proposal_energy 为相同提议在留出矩下的响应能量。reduction_pct 为相对降幅，正数更好。val_total_reduction_pct 为先跨端点求和后的降幅，判定使用九点等权的 val_reduction_pct。
 - nonzero 与 full_rank 为原提议的非零和满秩块步数。满秩以外的块保留原步，product_fallback 只计满秩后乘积未过检查的块。max_gram_defect 取实际写回增量的列 Gram 除以其平均特征值，再与单位阵之差取 Frobenius 范数并除以 √32，仅统计原满秩块。angle_deg 为相同提议下相对普通等谱的实际权重更新夹角，对非零块平均。
+- [LAYERS.csv](LAYERS.csv) 为事后逐层描述。对同一组层先在九点上累计误差，recovered_share_pct 为该组 E 与 W 的误差差值占全模型差值的百分比。各行含多种分组，不能跨重叠分组相加。这一分解不参与预设判据。
 - [GATE.csv](GATE.csv) 记录实际评估的门槛。所有配对以同种子、同起点为单位，图次只能用于解释变化大小。三个种子共享图像，不能把跨种子累加当作独立样本数。
 
 ## 哪个量可能改变
