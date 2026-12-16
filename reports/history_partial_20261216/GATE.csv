@@ -1,0 +1,2 @@
+val_min,val_net,val_seeds,uniform,random,old_floor,old_within_floor,all_seen_floor,decision
+0,1,0,0,0,1,1,1,STOP

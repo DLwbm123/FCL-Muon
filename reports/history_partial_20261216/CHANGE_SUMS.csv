@@ -1,0 +1,5 @@
+reference,val_hits,val_within,val_stolen,val_cross,old_hits,old_within,old_stolen,old_cross,new_hits,new_within,new_stolen,new_cross,val_client_wins,val_client_ties,val_client_losses,val_equal_client_delta
+E,1,2,1,1,-2,-1,1,2,5,-2,-7,-6,3,55,2,-0.002006846885632655
+U,-5,-2,3,3,-2,-4,-2,-1,-11,-4,7,9,2,51,7,-0.2515187478792755
+X,1,1,0,2,-3,-6,-3,-3,0,-1,-1,0,3,55,2,-0.0790286737955312
+D,-5,-3,2,6,-9,-14,-5,-1,-12,-8,4,9,4,48,8,-0.21799699107566042
