@@ -1,0 +1,7 @@
+seed,arm,source,stages,cells,terminal_abs,peak_allocated_mib,train_loaded,test_loaded
+0,adamw,cache,10,18,,387.5,0,0
+0,equal,factors,10,18,0.0,501.2,153951,33213
+1,adamw,cache,10,18,,387.5,0,0
+1,equal,factors,10,18,0.0,501.2,153951,33213
+2,adamw,factors,10,18,0.0,501.2,153951,33213
+2,equal,factors,10,18,0.0,501.2,153951,33213
