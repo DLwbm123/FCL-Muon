@@ -1,0 +1,4 @@
+seed,qkv_max_abs,history_rel,center_max_abs,scatter_rel,train_loaded,test_loaded
+0,0.0,0.0,0.0,0.0,260879,61665
+1,0.0,0.0,0.0,0.0,261025,61665
+2,0.0,0.0,0.0,0.0,261216,61665

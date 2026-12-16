@@ -43,7 +43,7 @@ for ax,(field,title) in zip(axs,panels):
         ax.hlines(y,min(seed),max(seed),color='#b1c3ce',lw=1.3)
         ax.scatter(seed,[y]*3,marker='o',s=29,fc='#93aaba',ec='white',lw=.5,zorder=3)
         ax.scatter(avg,y,marker='D',s=70,fc=color,ec='white',lw=.7,zorder=4)
-        ax.annotate(f'{avg:+.3f}' if abs(avg)>=.0005 else '0.000',(avg,y),
+        ax.annotate(f'{avg:+.3f}' if abs(avg)>=.0005 else f'{avg:+.4f}',(avg,y),
                     xytext=(0,10),textcoords='offset points',ha='center',fontsize=10,
                     color=color,weight='bold' if m=='J' else 'normal')
     ax.margins(x=.19)

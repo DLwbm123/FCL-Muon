@@ -1,13 +1,14 @@
 # 共享子空间与本端等谱更新的联合检验
 
-[预先登记的七组对照](PROTOCOL_ZH.md) · [客户端筛查](../input_equal_20261216/RESULTS_ZH.md) · [原同步方法](../sync_compatibility_20261215/METHOD_ZH.md)
+[实际结果](RESULTS_ZH.md) · [预先登记的七组对照](PROTOCOL_ZH.md) · [客户端筛查](../input_equal_20261216/RESULTS_ZH.md) · [原同步方法](../sync_compatibility_20261215/METHOD_ZH.md)
 
 ## 复算
 
-在本目录运行以下命令。第一项只需要 Python 3.10 以上标准库，第二项依赖 NumPy、Matplotlib。最后一项仅用 NumPy 和合成矩阵核对两个目标的梯度、约束、退化谱和零提议，不需要模型或 GPU。
+在本目录运行以下命令。前两项只需要 Python 3.10 以上标准库，第三项依赖 NumPy、Matplotlib。最后一项仅用 NumPy 和合成矩阵核对两个目标的梯度、约束、退化谱和零提议，不需要模型或 GPU。
 
 ~~~sh
 python3 -B summarize.py
+python3 -B profile_layers.py
 python3 -B figure.py
 python3 -B validate.py
 ~~~
@@ -20,6 +21,7 @@ python3 -B validate.py
 |[CLIENTS.csv](CLIENTS.csv) · [CHANGES.csv](CHANGES.csv)|按匿名端拆解的留出新类计数，以及新增五臂相对 W 的逐样本得失汇总。within 表示组内命中，stolen 表示组内正确后输给另一组，cross 表示所有跨组误判|
 |[MEANS.csv](MEANS.csv) · [PAIRS.csv](PAIRS.csv) · [SUMMARY.csv](SUMMARY.csv)|准确率百分数、按起点配对、按种子和跨种子等权平均。JW 表示 J 减 W，interaction 为 (J−R)−(W−E)。pp 为百分点，net 为净图次|
 |[CERT.csv](CERT.csv) · [BASIS.csv](BASIS.csv)|每层的两种求解与同空间对照，及其逐起点汇总。client_drop、pooled_drop 是各自目标相对原基的减少量，正值有利。两种目标都忽略与基无关的加性常数，不能将值解释为损失百分比|
+|[PROFILE.csv](PROFILE.csv)|事后求解器诊断。J_wins 表示在分端目标上 J 严格优于 K 的次数，near_history 指实际历史迹与上界相差不超过万分之一的层次，capped 指 16 步预算全部用完。不进入门槛|
 |[TRAINING.csv](TRAINING.csv)|每个新增臂的支持数、访问数、优化步数和实际权重步长之和。round_max_norm_error 为全轮最大绝对范数误差，D 不做等谱化。round_rank_warning 为 R 的秩缺口总和或 J/K/G 的截断、回退块数。两个轮级字段在各端重复呈现，不可再次相加|
 |[CHECKS.csv](CHECKS.csv) · [RESTORE.csv](RESTORE.csv) · [GATE.csv](GATE.csv)|原存档终点回放、每阶段基核对，以及完整轨迹的放行条件|
 
