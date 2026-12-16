@@ -75,6 +75,9 @@ def run(seed,phase):
         return
     log('loading',phase,seed,guard())
     p,state,mu = load(seed)
+    if phase==2:
+        from assess import enable_lossless_cache
+        enable_lossless_cache(p)
     bases = []
     for t in range(2,11):
         start = time.monotonic()
