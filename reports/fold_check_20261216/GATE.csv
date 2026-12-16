@@ -1,0 +1,8 @@
+test,ref,value,sign,threshold,passed,main
+either_A_B_minus_A,A,0.836298907954517,>=,0.5,1,1
+positive_stages,rank1,9,>=,5,1,1
+aia,B,-0.2282595998268988,>=,0.3,0,1
+old,B,-0.2641885462743119,>=,-0.1,0,1
+new,B,-0.3061336240064918,>=,-0.1,0,1
+owner_vs_shuffle,F3,-0.044664899037343275,>,0.0,0,0
+cross_term,H,-0.08012095811540121,>,0.0,0,0
