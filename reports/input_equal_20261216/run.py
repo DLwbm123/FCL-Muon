@@ -1,7 +1,6 @@
 """Stage one measures all candidate steps. Stage two requires a complete passed gate."""
 import copy
 import gc
-import json
 import os
 import time
 
@@ -88,8 +87,6 @@ def run(seed,phase):
         reset(seed,t)
         p.initialize_task()
         path = factor(seed,t)
-        receipt = json.loads(path.with_name(f'stage{t:02}.json').read_text())
-        assert receipt['seed']==seed and receipt['task']==t and 'equal' in receipt
         payload = torch.load(path,map_location='cpu',weights_only=True)
         assert payload['task']==t and len(payload['layers'])==12
         ref = check_ref(p,payload)
@@ -119,6 +116,10 @@ if __name__=='__main__':
     assert phase==1 or gate()
     log('phase',phase,'tall SVD comparison',numerical_check())
     for seed in SEEDS:
+        # The paired replication (seed 2) uses stage/basis/arm, earlier
+        # receipts use task and a nested equal record. Validate both layouts.
+        key = ('ir','rrs',seed,'equal')
+        worker.check_source(key,worker.selected(key))
         run(seed,phase)
         gc.collect()
         torch.cuda.empty_cache()
