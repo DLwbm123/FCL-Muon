@@ -1,6 +1,6 @@
 # 原 RRS 上的输入加权等谱
 
-[预先登记的假设和门槛](PROTOCOL_ZH.md) · [原同步方法](../sync_compatibility_20261215/METHOD_ZH.md)
+[实验结果](RESULTS_ZH.md) · [预先登记的假设和门槛](PROTOCOL_ZH.md) · [原同步方法](../sync_compatibility_20261215/METHOD_ZH.md)
 
 每个任务起点均来自原等谱存档。第一关沿真实原等谱轨迹观察四个写入方向，只有通过才在第二关执行其余三条独立的首轮轨迹。代码沿用[原单轮恢复流程](../one_round_20261213/run.py)、[等谱实现](../adamw_equal_spectrum_20261207/run.py)与[统计迁移](../sync_compatibility_20261215/worker.py)。不会将任何新分支的结果带到下一期。
 
@@ -25,6 +25,7 @@ python3 -B figure.py
 - [SHADOW_STAGE.csv](SHADOW_STAGE.csv) 和 [SHADOW_SUMMARY.csv](SHADOW_SUMMARY.csv) 由上述表复算。fit_loss 与 val_loss 取实际 FP32 增量相对于未等谱 AdamW 提议的响应误差平方和，分别在支持矩和独立留出矩下计算。val_proposal_energy 为相同提议在留出矩下的响应能量。reduction_pct 为相对降幅，正数更好。val_total_reduction_pct 为先跨端点求和后的降幅，判定使用九点等权的 val_reduction_pct。
 - nonzero 与 full_rank 为原提议的非零和满秩块步数。满秩以外的块保留原步，product_fallback 只计满秩后乘积未过检查的块。max_gram_defect 取实际写回增量的列 Gram 除以其平均特征值，再与单位阵之差取 Frobenius 范数并除以 √32，仅统计原满秩块。angle_deg 为相同提议下相对普通等谱的实际权重更新夹角，对非零块平均。
 - [LAYERS.csv](LAYERS.csv) 为事后逐层描述。对同一组层先在九点上累计误差，recovered_share_pct 为该组 E 与 W 的误差差值占全模型差值的百分比。各行含多种分组，不能跨重叠分组相加。这一分解不参与预设判据。
+- [PER_STAGE.csv](PER_STAGE.csv) 给出第二关每个独立起点的支持数、聚合变化和留出、官方新旧类计数。within 为组内命中，stolen 为组内正确后被另一组抢走，cross 为所有跨组误判，won 与 lost 为相对 E 的逐图正负变化。[CLIENTS.csv](CLIENTS.csv) 是相同留出计数的分端版。[PAIRS.csv](PAIRS.csv) 按起点配对，[SUMMARY.csv](SUMMARY.csv) 在起点间等权。
 - [GATE.csv](GATE.csv) 记录实际评估的门槛。所有配对以同种子、同起点为单位，图次只能用于解释变化大小。三个种子共享图像，不能把跨种子累加当作独立样本数。
 
 ## 哪个量可能改变

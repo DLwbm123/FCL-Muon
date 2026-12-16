@@ -1,2 +1,2 @@
-shadow_pass,shadow_owner_beats_controls
-1,1
+shadow_pass,shadow_owner_beats_controls,v_gain_pass,old_safety_pass,v_owner_pass,advance_server
+1,1,1,1,1,1
