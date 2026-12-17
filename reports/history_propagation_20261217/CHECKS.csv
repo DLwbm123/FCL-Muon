@@ -1,0 +1,17 @@
+condition,basis,seed,arm,source,stages,readouts,matched,terminal_abs,train_loaded,test_loaded,peak_allocated_mib
+default,rrs,0,adamw,cache,10,30,20,,0,0,387.5
+default,rrs,1,adamw,cache,10,30,20,,0,0,387.5
+default,rrs,0,equal,factors,10,30,30,0.0,153951,33213,501.2
+default,rrs,1,equal,factors,10,30,30,0.0,153951,33213,501.2
+default,rrs,2,adamw,factors,10,30,30,0.0,153951,33213,501.2
+default,rrs,2,equal,factors,10,30,30,0.0,153951,33213,501.2
+alpha,rrs,2,adamw,factors,10,30,10,0.0,153951,33213,501.2
+alpha,rrs,2,equal,factors,10,30,30,0.0,153951,33213,501.2
+partial,rrs,2,adamw,factors,10,30,10,0.0,127584,33213,501.2
+partial,rrs,2,equal,factors,10,30,30,0.0,127584,33213,501.2
+default,pca,0,adamw,factors,10,30,20,0.0,153951,33213,501.2
+default,pca,0,equal,factors,10,30,20,0.0,153951,33213,501.2
+default,pca,1,adamw,factors,10,30,20,0.0,153951,33213,501.2
+default,pca,1,equal,factors,10,30,20,0.0,153951,33213,501.2
+default,pca,2,adamw,factors,10,30,20,0.0,153951,33213,501.2
+default,pca,2,equal,factors,10,30,20,0.0,153951,33213,501.2
