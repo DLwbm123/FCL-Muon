@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="826" viewBox="0 0 1320 826" role="img">
+<title>ImageNet-R T2. Query and value spectrum donors for old-center error and new-class discrimination.</title>
+<desc>Two receiver directions are averaged within each of three seeds. The lower table gives marginal effects and interaction.</desc>
+<rect x="0" y="0" width="1320" height="826" fill="#f3f6f7" rx="0"/>
+<text x="42" y="41" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#08675f">IMAGENET-R    /    T2     +     3  SEEDS     +     2  RECEIVER DIRECTIONS</text>
+<text x="42" y="87" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#122c3d">Q and V spectrum effects on center error and new-class learning</text>
+<text x="42" y="121" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#465e70">A = AdamW spectrum   ·   E = equalized spectrum   ·   Each block keeps the receiving update’s directions and Frobenius norm.</text>
+<rect x="42" y="148" width="606" height="590" fill="#ffffff" rx="14"/>
+<text x="66" y="186" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#122c3d">Old-center transport error</text>
+<text x="66" y="215" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#465e70">I × 1,000    ·    lower is better</text>
+<text x="260" y="255" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#122c3d">Q from A</text>
+<text x="502" y="255" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#122c3d">Q from E</text>
+<text x="61" y="317" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#122c3d">V from A</text>
+<rect x="142" y="269" width="234" height="85" fill="#f3f6f7" rx="7"/>
+<text x="259" y="308" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">14.955</text>
+<text x="259" y="334" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#465e70">AA reference</text>
+<rect x="384" y="269" width="234" height="85" fill="#e3f5ed" rx="7"/>
+<text x="501" y="308" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">13.454</text>
+<text x="501" y="334" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#08675f">-1.500 vs AA</text>
+<text x="61" y="410" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#122c3d">V from E</text>
+<rect x="142" y="362" width="234" height="85" fill="#e3f5ed" rx="7"/>
+<text x="259" y="401" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">10.787</text>
+<text x="259" y="427" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#08675f">-4.168 vs AA</text>
+<rect x="384" y="362" width="234" height="85" fill="#e3f5ed" rx="7"/>
+<text x="501" y="401" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">9.488</text>
+<text x="501" y="427" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#08675f">-5.467 vs AA</text>
+<text x="65" y="489" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#08675f">Marginal changes from A to E (I × 1,000)</text>
+<rect x="64" y="508" width="562" height="1" fill="#d7e1e6" rx="0"/>
+<text x="67" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#465e70">Seed</text>
+<text x="283" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">Q effect</text>
+<text x="437" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">V effect</text>
+<text x="617" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">Interaction</text>
+<text x="67" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">0</text>
+<text x="283" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-1.232</text>
+<text x="437" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-4.076</text>
+<text x="617" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.166</text>
+<text x="67" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">1</text>
+<text x="283" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-1.224</text>
+<text x="437" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-4.269</text>
+<text x="617" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.211</text>
+<text x="67" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">2</text>
+<text x="283" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-1.743</text>
+<text x="437" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-3.856</text>
+<text x="617" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.227</text>
+<rect x="59" y="659" width="572" height="38" fill="#f3f6f7" rx="5"/>
+<text x="67" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#122c3d">Mean</text>
+<text x="283" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">-1.400</text>
+<text x="437" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">-4.067</text>
+<text x="617" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">+0.201</text>
+<rect x="672" y="148" width="606" height="590" fill="#ffffff" rx="14"/>
+<text x="696" y="186" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#122c3d">Within-new accuracy</text>
+<text x="696" y="215" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#465e70">Percent    ·    higher is better</text>
+<text x="890" y="255" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#122c3d">Q from A</text>
+<text x="1132" y="255" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#122c3d">Q from E</text>
+<text x="691" y="317" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#122c3d">V from A</text>
+<rect x="772" y="269" width="234" height="85" fill="#f3f6f7" rx="7"/>
+<text x="889" y="308" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">89.525</text>
+<text x="889" y="334" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#465e70">AA reference</text>
+<rect x="1014" y="269" width="234" height="85" fill="#f3f6f7" rx="7"/>
+<text x="1131" y="308" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">89.525</text>
+<text x="1131" y="334" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#465e70">Same as AA</text>
+<text x="691" y="410" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#122c3d">V from E</text>
+<rect x="772" y="362" width="234" height="85" fill="#fae9df" rx="7"/>
+<text x="889" y="401" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">88.943</text>
+<text x="889" y="427" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#98411f">-0.582 pp vs AA</text>
+<rect x="1014" y="362" width="234" height="85" fill="#fae9df" rx="7"/>
+<text x="1131" y="401" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#122c3d">88.943</text>
+<text x="1131" y="427" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#98411f">-0.582 pp vs AA</text>
+<text x="695" y="489" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#98411f">Marginal changes from A to E (pp)</text>
+<rect x="694" y="508" width="562" height="1" fill="#d7e1e6" rx="0"/>
+<text x="697" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#465e70">Seed</text>
+<text x="913" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">Q effect</text>
+<text x="1067" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">V effect</text>
+<text x="1247" y="535" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#465e70">Interaction</text>
+<text x="697" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">0</text>
+<text x="913" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.035</text>
+<text x="1067" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-1.082</text>
+<text x="1247" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-0.070</text>
+<text x="697" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">1</text>
+<text x="913" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">0.000</text>
+<text x="1067" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.070</text>
+<text x="1247" y="609" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-0.140</text>
+<text x="697" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#122c3d">2</text>
+<text x="913" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-0.035</text>
+<text x="1067" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">-0.733</text>
+<text x="1247" y="647" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#122c3d">+0.209</text>
+<rect x="689" y="659" width="572" height="38" fill="#f3f6f7" rx="5"/>
+<text x="697" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#122c3d">Mean</text>
+<text x="913" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">0.000</text>
+<text x="1067" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">-0.582</text>
+<text x="1247" y="685" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#122c3d">0.000</text>
+<text x="42" y="777" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#122c3d">Green = favorable vs AA. Orange = unfavorable vs AA. Q and V effects add to the EE − AA contrast.</text>
+<text x="42" y="804" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#465e70">Interaction is the signed difference of conditional effects. The preregistered test uses the mean absolute interaction.</text>
+</svg>
