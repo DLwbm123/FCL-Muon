@@ -17,7 +17,7 @@ def source(seed,arm,t):
 
 def load(seed,arm,t):
     d=torch.load(source(seed,arm,t),map_location='cpu',weights_only=True)
-    assert d['task']==t and set(d['layers'])==set(range(12))
+    assert d['task']==t and len(d['layers'])==12 and set(map(int,d['layers']))==set(range(12))
     return d
 
 
