@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 894" width="1152" height="894">
+<title>ImageNet-R · fixed coordinates against original transport over time</title>
+<rect width="100%" height="100%" fill="#fafafa"/>
+<g font-family="system-ui, sans-serif" fill="#162e43">
+<text x="28" y="41" font-size="24" font-weight="650" text-anchor="start" fill="#162e43">ImageNet-R    /    Fixed coordinates vs. original transport</text>
+<text x="28" y="70" font-size="15" font-weight="400" text-anchor="start" fill="#162e43">3 paired seeds     ·     Positive values favor fixed coordinates     ·     Shaded region covers T5–T10</text>
+<line x1="30" y1="100" x2="62" y2="100" stroke="#17698b" stroke-width="4"/>
+<text x="74" y="106" font-size="16" font-weight="600" text-anchor="start" fill="#17698b">PCA + AdamW</text>
+<line x1="290" y1="100" x2="322" y2="100" stroke="#b24b29" stroke-width="4"/>
+<text x="334" y="106" font-size="16" font-weight="600" text-anchor="start" fill="#b24b29">RRS + equal spectrum</text>
+<text x="32" y="156" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">Center MSE reduction (%)</text>
+<rect x="227.5" y="176" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="85" y1="324.0" x2="541.0" y2="324.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="328.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-38</text>
+<line x1="85" y1="250.0" x2="541.0" y2="250.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="76" y="254.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="85" y1="176.0" x2="541.0" y2="176.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="180.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">38</text>
+<text x="85.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="142.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="199.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="256.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="313.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="370.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="427.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="484.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="541.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="85.00,235.59 142.00,243.20 199.00,252.06 256.00,270.08 313.00,284.85 370.00,292.31 427.00,305.01 484.00,318.66 541.00,322.80" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="85.0" cy="235.59016333847563" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, +7.3996</title></circle>
+<circle cx="142.0" cy="243.2028430763994" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, +3.4904</title></circle>
+<circle cx="199.0" cy="252.06148427459308" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, -1.0586</title></circle>
+<circle cx="256.0" cy="270.08415600082253" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, -10.3135</title></circle>
+<circle cx="313.0" cy="284.8492820706134" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, -17.8956</title></circle>
+<circle cx="370.0" cy="292.30586980281663" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, -21.7246</title></circle>
+<circle cx="427.0" cy="305.01423190482546" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, -28.2506</title></circle>
+<circle cx="484.0" cy="318.6613196342713" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, -35.2585</title></circle>
+<circle cx="541.0" cy="322.7963785496786" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, -37.3819</title></circle>
+<polyline points="85.00,237.54 142.00,249.99 199.00,253.98 256.00,265.23 313.00,270.04 370.00,277.11 427.00,281.40 484.00,285.81 541.00,285.46" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="85.0" cy="237.53940446657063" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +6.3987</title></circle>
+<circle cx="142.0" cy="249.98956108051112" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +0.0054</title></circle>
+<circle cx="199.0" cy="253.98164606038733" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, -2.0446</title></circle>
+<circle cx="256.0" cy="265.23450624479017" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, -7.8231</title></circle>
+<circle cx="313.0" cy="270.0358026871226" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, -10.2887</title></circle>
+<circle cx="370.0" cy="277.10792624362114" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, -13.9203</title></circle>
+<circle cx="427.0" cy="281.3992789456336" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, -16.1240</title></circle>
+<circle cx="484.0" cy="285.8109384828898" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, -18.3894</title></circle>
+<circle cx="541.0" cy="285.46201243669395" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, -18.2102</title></circle>
+<text x="598" y="156" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">Scatter error reduction (%)</text>
+<rect x="793.5" y="176" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="651" y1="324.0" x2="1107.0" y2="324.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="328.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-5.9</text>
+<line x1="651" y1="250.0" x2="1107.0" y2="250.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="642" y="254.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="651" y1="176.0" x2="1107.0" y2="176.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="180.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">5.9</text>
+<text x="651.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="708.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="765.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="822.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="879.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="936.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="993.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="1050.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="1107.0" y="347" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="651.00,231.53 708.00,208.43 765.00,184.94 822.00,191.40 879.00,176.69 936.00,195.87 993.00,219.35 1050.00,250.23 1107.00,259.90" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="651.0" cy="231.52603382261643" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, +1.4729</title></circle>
+<circle cx="708.0" cy="208.43495598919037" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, +3.3140</title></circle>
+<circle cx="765.0" cy="184.94030301088412" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, +5.1872</title></circle>
+<circle cx="822.0" cy="191.40462183484803" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, +4.6718</title></circle>
+<circle cx="879.0" cy="176.6868119713017" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, +5.8452</title></circle>
+<circle cx="936.0" cy="195.86882912131182" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, +4.3159</title></circle>
+<circle cx="993.0" cy="219.34551372678953" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, +2.4441</title></circle>
+<circle cx="1050.0" cy="250.23158399714367" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, -0.0185</title></circle>
+<circle cx="1107.0" cy="259.8974442146774" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, -0.7891</title></circle>
+<polyline points="651.00,232.60 708.00,231.26 765.00,237.68 822.00,240.99 879.00,231.92 936.00,236.17 993.00,234.51 1050.00,245.80 1107.00,232.60" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="651.0" cy="232.60310882400728" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +1.3870</title></circle>
+<circle cx="708.0" cy="231.2572119147606" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +1.4944</title></circle>
+<circle cx="765.0" cy="237.6842167512283" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, +0.9819</title></circle>
+<circle cx="822.0" cy="240.9861566745364" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, +0.7187</title></circle>
+<circle cx="879.0" cy="231.92412704420713" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, +1.4412</title></circle>
+<circle cx="936.0" cy="236.17143200509486" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, +1.1025</title></circle>
+<circle cx="993.0" cy="234.50800455679527" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, +1.2352</title></circle>
+<circle cx="1050.0" cy="245.79692151682286" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, +0.3351</title></circle>
+<circle cx="1107.0" cy="232.59893693812646" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, +1.3874</title></circle>
+<text x="32" y="394" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">Old-class accuracy change (pp)</text>
+<rect x="227.5" y="414" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="85" y1="562.0" x2="541.0" y2="562.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="566.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-0.79</text>
+<line x1="85" y1="488.0" x2="541.0" y2="488.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="76" y="492.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="85" y1="414.0" x2="541.0" y2="414.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="418.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0.79</text>
+<text x="85.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="142.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="199.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="256.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="313.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="370.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="427.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="484.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="541.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="85.00,516.75 142.00,502.88 199.00,534.53 256.00,545.50 313.00,561.10 370.00,552.13 427.00,476.40 484.00,480.42 541.00,431.53" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="85.0" cy="516.7510393112192" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, -0.3069</title></circle>
+<circle cx="142.0" cy="502.88020430118286" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, -0.1589</title></circle>
+<circle cx="199.0" cy="534.5252745410345" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, -0.4967</title></circle>
+<circle cx="256.0" cy="545.4974747730668" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, -0.6138</title></circle>
+<circle cx="313.0" cy="561.1021454302362" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, -0.7804</title></circle>
+<circle cx="370.0" cy="552.1296188125566" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, -0.6846</title></circle>
+<circle cx="427.0" cy="476.3980943085993" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, +0.1239</title></circle>
+<circle cx="484.0" cy="480.41838234917424" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, +0.0809</title></circle>
+<circle cx="541.0" cy="431.52752994757896" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, +0.6029</title></circle>
+<polyline points="85.00,476.50 142.00,485.52 199.00,477.66 256.00,493.00 313.00,504.02 370.00,497.99 427.00,503.23 484.00,484.21 541.00,507.20" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="85.0" cy="476.4995842755131" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +0.1228</title></circle>
+<circle cx="142.0" cy="485.5199659498035" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +0.0265</title></circle>
+<circle cx="199.0" cy="477.66105010199175" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, +0.1104</title></circle>
+<circle cx="256.0" cy="492.9997804150495" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, -0.0534</title></circle>
+<circle cx="313.0" cy="504.02238803950456" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, -0.1710</title></circle>
+<circle cx="370.0" cy="497.99422630845083" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, -0.1067</title></circle>
+<circle cx="427.0" cy="503.2275012199649" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, -0.1626</title></circle>
+<circle cx="484.0" cy="484.2091911745878" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, +0.0405</title></circle>
+<circle cx="541.0" cy="507.2006398178233" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, -0.2050</title></circle>
+<text x="598" y="394" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">New-class accuracy change (pp)</text>
+<rect x="793.5" y="414" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="651" y1="562.0" x2="1107.0" y2="562.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="566.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-1.5</text>
+<line x1="651" y1="488.0" x2="1107.0" y2="488.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="642" y="492.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="651" y1="414.0" x2="1107.0" y2="414.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="418.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">1.5</text>
+<text x="651.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="708.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="765.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="822.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="879.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="936.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="993.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="1050.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="1107.0" y="585" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="651.00,478.81 708.00,476.11 765.00,454.44 822.00,472.09 879.00,467.15 936.00,437.81 993.00,459.56 1050.00,431.97 1107.00,418.17" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="651.0" cy="478.81315952824383" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, +0.1862</title></circle>
+<circle cx="708.0" cy="476.1052843078156" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, +0.2411</title></circle>
+<circle cx="765.0" cy="454.43990929705205" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, +0.6803</title></circle>
+<circle cx="822.0" cy="472.0860215053761" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, +0.3226</title></circle>
+<circle cx="879.0" cy="467.15125902447625" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, +0.4226</title></circle>
+<circle cx="936.0" cy="437.8104927189311" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, +1.0174</title></circle>
+<circle cx="993.0" cy="459.5583508036338" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, +0.5765</title></circle>
+<circle cx="1050.0" cy="431.9712284686726" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, +1.1357</title></circle>
+<circle cx="1107.0" cy="418.1722104269883" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, +1.4154</title></circle>
+<polyline points="651.00,485.70 708.00,482.05 765.00,488.00 822.00,464.13 879.00,482.79 936.00,455.52 993.00,475.07 1050.00,468.39 1107.00,474.03" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="651.0" cy="485.7032898820615" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +0.0466</title></circle>
+<circle cx="708.0" cy="482.0526421539078" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +0.1206</title></circle>
+<circle cx="765.0" cy="488.0" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, +0.0000</title></circle>
+<circle cx="822.0" cy="464.1290322580645" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, +0.4839</title></circle>
+<circle cx="879.0" cy="482.7878147561194" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, +0.1057</title></circle>
+<circle cx="936.0" cy="455.5244364651909" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, +0.6583</title></circle>
+<circle cx="993.0" cy="475.0719776380148" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, +0.2621</title></circle>
+<circle cx="1050.0" cy="468.3899299640358" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, +0.3975</title></circle>
+<circle cx="1107.0" cy="474.0344420853978" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, +0.2831</title></circle>
+<text x="32" y="632" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">All-seen accuracy change (pp)</text>
+<rect x="227.5" y="652" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="85" y1="800.0" x2="541.0" y2="800.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="804.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-0.67</text>
+<line x1="85" y1="726.0" x2="541.0" y2="726.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="76" y="730.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="85" y1="652.0" x2="541.0" y2="652.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="76" y="656.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0.67</text>
+<text x="85.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="142.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="199.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="256.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="313.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="370.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="427.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="484.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="541.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="85.00,728.92 142.00,730.06 199.00,745.16 256.00,773.23 313.00,789.83 370.00,777.30 427.00,705.89 484.00,704.69 541.00,652.37" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="85.0" cy="728.9242192532183" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, -0.0265</title></circle>
+<circle cx="142.0" cy="730.06356737285" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, -0.0368</title></circle>
+<circle cx="199.0" cy="745.1596062919987" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, -0.1735</title></circle>
+<circle cx="256.0" cy="773.230173698538" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, -0.4276</title></circle>
+<circle cx="313.0" cy="789.831283698871" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, -0.5779</title></circle>
+<circle cx="370.0" cy="777.2994710608589" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, -0.4645</title></circle>
+<circle cx="427.0" cy="705.886081530832" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, +0.1821</title></circle>
+<circle cx="484.0" cy="704.6921784638032" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, +0.1929</title></circle>
+<circle cx="541.0" cy="652.3681592039811" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, +0.6667</title></circle>
+<polyline points="85.00,717.23 142.00,719.90 199.00,717.16 256.00,720.10 313.00,739.75 370.00,726.85 427.00,737.92 484.00,717.34 541.00,744.41" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="85.0" cy="717.2273422403466" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +0.0794</title></circle>
+<circle cx="142.0" cy="719.9046489407265" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +0.0552</title></circle>
+<circle cx="199.0" cy="717.157104788308" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, +0.0801</title></circle>
+<circle cx="256.0" cy="720.0962282876833" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, +0.0535</title></circle>
+<circle cx="313.0" cy="739.7482764889867" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, -0.1245</title></circle>
+<circle cx="370.0" cy="726.8549911843473" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, -0.0077</title></circle>
+<circle cx="427.0" cy="737.91935909284" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, -0.1079</title></circle>
+<circle cx="484.0" cy="717.34369750092" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, +0.0784</title></circle>
+<circle cx="541.0" cy="744.4079601990055" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, -0.1667</title></circle>
+<text x="598" y="632" font-size="17" font-weight="600" text-anchor="start" fill="#162e43">Within-new accuracy change (pp)</text>
+<rect x="793.5" y="652" width="313.5" height="148" fill="#e8eff3"/>
+<line x1="651" y1="800.0" x2="1107.0" y2="800.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="804.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">-0.53</text>
+<line x1="651" y1="726.0" x2="1107.0" y2="726.0" stroke="#91a2b3" stroke-width="1"/>
+<text x="642" y="730.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0</text>
+<line x1="651" y1="652.0" x2="1107.0" y2="652.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="642" y="656.0" font-size="13" font-weight="400" text-anchor="end" fill="#162e43">0.53</text>
+<text x="651.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T2</text>
+<text x="708.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T3</text>
+<text x="765.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T4</text>
+<text x="822.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T5</text>
+<text x="879.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T6</text>
+<text x="936.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T7</text>
+<text x="993.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T8</text>
+<text x="1050.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T9</text>
+<text x="1107.0" y="823" font-size="13" font-weight="400" text-anchor="middle" fill="#162e43">T10</text>
+<polyline points="651.00,713.00 708.00,683.92 765.00,712.43 822.00,695.97 879.00,652.24 936.00,659.15 993.00,726.00 1050.00,710.14 1107.00,686.47" fill="none" stroke="#17698b" stroke-width="2.8"/>
+<circle cx="651.0" cy="712.9997540494006" r="3.9" fill="#17698b"><title>PCA + AdamW, T2, +0.0931</title></circle>
+<circle cx="708.0" cy="683.9196378814241" r="3.9" fill="#17698b"><title>PCA + AdamW, T3, +0.3014</title></circle>
+<circle cx="765.0" cy="712.4312301740108" r="3.9" fill="#17698b"><title>PCA + AdamW, T4, +0.0972</title></circle>
+<circle cx="822.0" cy="695.9736254818417" r="3.9" fill="#17698b"><title>PCA + AdamW, T5, +0.2151</title></circle>
+<circle cx="879.0" cy="652.2426616431934" r="3.9" fill="#17698b"><title>PCA + AdamW, T6, +0.5283</title></circle>
+<circle cx="936.0" cy="659.1549292593975" r="3.9" fill="#17698b"><title>PCA + AdamW, T7, +0.4788</title></circle>
+<circle cx="993.0" cy="726.0" r="3.9" fill="#17698b"><title>PCA + AdamW, T8, +0.0000</title></circle>
+<circle cx="1050.0" cy="710.1428005100017" r="3.9" fill="#17698b"><title>PCA + AdamW, T9, +0.1136</title></circle>
+<circle cx="1107.0" cy="686.4748360907485" r="3.9" fill="#17698b"><title>PCA + AdamW, T10, +0.2831</title></circle>
+<polyline points="651.00,726.00 708.00,717.58 765.00,705.65 822.00,726.00 879.00,748.13 936.00,692.58 993.00,711.36 1050.00,710.14 1107.00,656.83" fill="none" stroke="#b24b29" stroke-width="2.8"/>
+<circle cx="651.0" cy="726.0" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T2, +0.0000</title></circle>
+<circle cx="708.0" cy="717.5839275762856" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T3, +0.0603</title></circle>
+<circle cx="765.0" cy="705.6468452610153" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T4, +0.1458</title></circle>
+<circle cx="822.0" cy="726.0" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T5, +0.0000</title></circle>
+<circle cx="879.0" cy="748.1272015070432" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T6, -0.1585</title></circle>
+<circle cx="936.0" cy="692.5774646296998" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T7, +0.2394</title></circle>
+<circle cx="993.0" cy="711.364502986431" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T8, +0.1048</title></circle>
+<circle cx="1050.0" cy="710.1428005100017" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T9, +0.1136</title></circle>
+<circle cx="1107.0" cy="656.8309631588073" r="3.9" fill="#b24b29"><title>RRS + equal spectrum, T10, +0.4954</title></circle>
+<text x="29" y="866" font-size="14" font-weight="400" text-anchor="start" fill="#162e43">The two error panels use dense historical training statistics as the reference. No historical samples inform the readout.</text>
+</g></svg>
