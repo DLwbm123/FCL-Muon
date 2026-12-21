@@ -158,7 +158,7 @@ def report(rows,scores,groups,solves):
     lines=[
         '# 双预算谱聚合在 ImageNet-R 上的连续训练',
         '',
-        f"**最弱端目标减样本加权目标的 T2–T10 AIA 为 {main['aia_2_10']:+.3f} pp，旧类 {main['old']:+.3f} pp，新类 {main['new']:+.3f} pp。** {msg}。配对到相同客户端更新时，在 D 与 M 两条轨迹上，D 比 M 分别多保留 {paired[0]:+d}、{paired[1]:+d} 图次，负数代表更少。",
+        f"**最弱端目标减样本加权目标的 T2–T10 AIA 为 {main['aia_2_10']:+.3f} pp，旧类 {main['old']:+.3f} pp，新类 {main['new']:+.3f} pp。** {msg}。配对到相同客户端更新时，在 D 与 M 两条轨迹上，D−M 的保留数差依次为 {paired[0]:+d}、{paired[1]:+d} 图次。",
         '',
         'D 优化各端相对本轮 FedAvg 的最小归一化间隔增益，M 按训练图数量加权。F 是原 RRS + 等谱 FedAvg 存档。seed 0，两条新轨迹共用已合并 T1，均从 T2 连续训练至 T10，未重训 F，未依据测试成绩挑选阶段。仅有一个种子，差值用于机制分析。',
         '',
@@ -195,7 +195,7 @@ def report(rows,scores,groups,solves):
     for a in TRACKS:
         z=groups[a,0,a]
         lines.append(f"- {a} 轨迹本地净增 {z['local_net']:+d} 图次，实际聚合后净增 {z['post_net']:+d} 图次。聚合后丢失的 {z['lost']} 个本地新增命中中，有 {z['lost_old']} 个被判成旧类。相对 Fr 救回 {z['rescued']} 个，额外丢失 {z['extra_lost']} 个。")
-    lines+=['','同一图像可跨轮重复，计数不代表独立图像。阶段末仍对是各轮本地新增命中在实际阶段末编码器和重建统计头下的命中数，包含后续更新和读出变化，不能归给单独一轮。所有测试诊断均在两条训练完成后只读重放。','',
+    lines+=['','同一图像可跨轮重复，计数不代表独立图像。阶段末仍对是各轮本地新增命中在实际阶段末编码器和重建统计头下的命中数，包含后续更新和读出变化，不能归给单独一轮。同轮本地收益诊断均在两条训练完成后只读重放。','',
         '## 最弱端目标是否改变实际间隔','',
         '下表为同轮 D 减 M，单位为正确新类相对最强旧类的分数差。先在每端计算平均间隔相对轮起点的变化，再计算各候选的最小值。固定端按训练侧 Fr 预测收益比例最低预选，不使用测试排名。敏感性列在每轮仅保留至少 10 张测试图的端。','',
         '| 轨迹 | 最小值差 | 固定端差 | 至少 10 张时最小值差 |',
@@ -232,4 +232,3 @@ if __name__=='__main__':
     target=Path(sys.argv[1]) if len(sys.argv)>1 else HERE
     target.mkdir(parents=True,exist_ok=True)
     generate(HERE,target)
-
