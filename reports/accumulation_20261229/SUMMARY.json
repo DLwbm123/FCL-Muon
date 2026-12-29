@@ -1,0 +1,67 @@
+{
+  "direct_pp": {
+    "effect_pp": 0.9310293357413393,
+    "positive": 8,
+    "seed_means": [
+      0.9521566601585746,
+      0.30047748899068955,
+      1.5404538580747535
+    ],
+    "stable": true
+  },
+  "total_pp": {
+    "effect_pp": 1.0901889998958134,
+    "positive": 8,
+    "seed_means": [
+      1.152742641677619,
+      0.4432323376278911,
+      1.67459202038193
+    ],
+    "stable": true
+  },
+  "FW_minus_X_pp": {
+    "effect_pp": 0.6902619508428623,
+    "positive": 8,
+    "seed_means": [
+      0.6413003016006867,
+      0.15729182299353675,
+      1.2721937279343636
+    ],
+    "stable": true
+  },
+  "FW_minus_Norm_pp": {
+    "effect_pp": -4.042669055825618,
+    "positive": 0,
+    "seed_means": [
+      -3.7656782976654437,
+      -3.9302089672631593,
+      -4.432119902548251
+    ],
+    "stable": false
+  },
+  "FW_minus_Cal_pp": {
+    "effect_pp": 0.13078088525639278,
+    "positive": 5,
+    "seed_means": [
+      0.27827791325751533,
+      -0.09548820109264759,
+      0.20955294360431062
+    ],
+    "stable": true
+  },
+  "passes_primary": true,
+  "passes_pairing": true,
+  "beats_both_scale_controls": false,
+  "Q_nonempty": 8,
+  "rho_mean": 2.6109616056653313,
+  "early_energy_mean_pct": 81.00507715885423,
+  "retention_V": {
+    "first_JH": 7,
+    "first_HJ": 4,
+    "FF_H": 5,
+    "FF_J": 2,
+    "FF_I": 0,
+    "FW_recovered": 2,
+    "JH": 2
+  }
+}
