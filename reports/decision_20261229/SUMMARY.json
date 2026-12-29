@@ -1,0 +1,68 @@
+{
+  "signal": {
+    "mean_pp": 0.022537750732476897,
+    "positive": 1,
+    "seed_means": [
+      0.0676132521974307,
+      0.0,
+      0.0
+    ],
+    "stable": false
+  },
+  "geometry": {
+    "nQ": 4377,
+    "U": 0,
+    "cap": 0,
+    "yes": 0,
+    "maybe": 0,
+    "no": 0,
+    "shared_fixed_cap": 0,
+    "empty_U": 9,
+    "zero_upper": 9,
+    "discard": true
+  },
+  "pairing": {
+    "mean_pp": 0.022537750732476897,
+    "positive": 1,
+    "seed_means": [
+      0.0676132521974307,
+      0.0,
+      0.0
+    ],
+    "stable": false
+  },
+  "mechanism": {
+    "mean_reduction": 0.2888531980785993,
+    "mean_norm_ratio": 5.150382846916672,
+    "mean_history_ratio": 2.312935199163254,
+    "max_residual": 1.6657720265401598e-14
+  },
+  "Q": {
+    "images": 4377,
+    "J": 400,
+    "net_pp": 0.0,
+    "HH": 3567,
+    "HJ": 0,
+    "HI": 0,
+    "JH": 0,
+    "JJ": 400,
+    "JI": 0,
+    "IH": 0,
+    "IJ": 0,
+    "II": 410
+  },
+  "V": {
+    "images": 4345,
+    "J": 391,
+    "net_pp": 0.04441001669923106,
+    "HH": 3546,
+    "HJ": 0,
+    "HI": 0,
+    "JH": 1,
+    "JJ": 390,
+    "JI": 0,
+    "IH": 1,
+    "IJ": 1,
+    "II": 406
+  }
+}
