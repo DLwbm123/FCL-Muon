@@ -1,0 +1,771 @@
+{
+ "seed": 2,
+ "from_task": 3,
+ "task": 4,
+ "lock": {
+  "chosen": "G125",
+  "beta": 1.25,
+  "scales": {
+   "Zero": 0.0,
+   "Half": 0.5,
+   "FF": 1.0,
+   "G125": 1.25,
+   "G150": 1.5,
+   "G200": 2.0,
+   "Norm": 5.916445335836979
+  },
+  "hits": {
+   "Zero": 440,
+   "Half": 436,
+   "FF": 442,
+   "G125": 443,
+   "G150": 441,
+   "G200": 443,
+   "Norm": 476,
+   "FW": 443
+  },
+  "n": 548
+ },
+ "eval": {
+  "new_dev": {
+   "Zero": {
+    "n": 544,
+    "hits": 433,
+    "within": 471,
+    "cross": 89,
+    "stolen": 38
+   },
+   "Half": {
+    "n": 544,
+    "hits": 438,
+    "within": 473,
+    "cross": 84,
+    "stolen": 35
+   },
+   "FF": {
+    "n": 544,
+    "hits": 443,
+    "within": 476,
+    "cross": 82,
+    "stolen": 33
+   },
+   "G125": {
+    "n": 544,
+    "hits": 442,
+    "within": 475,
+    "cross": 81,
+    "stolen": 33
+   },
+   "G150": {
+    "n": 544,
+    "hits": 446,
+    "within": 474,
+    "cross": 77,
+    "stolen": 28
+   },
+   "G200": {
+    "n": 544,
+    "hits": 450,
+    "within": 474,
+    "cross": 71,
+    "stolen": 24
+   },
+   "Norm": {
+    "n": 544,
+    "hits": 463,
+    "within": 465,
+    "cross": 10,
+    "stolen": 2
+   },
+   "FW": {
+    "n": 544,
+    "hits": 444,
+    "within": 474,
+    "cross": 79,
+    "stolen": 30
+   }
+  },
+  "recent_dev": {
+   "Zero": {
+    "n": 442,
+    "hits": 378,
+    "within": 383,
+    "cross": 18,
+    "stolen": 5,
+    "start": 384,
+    "kept": 377,
+    "lost": 7,
+    "recovered": 1,
+    "lost_cross": 6,
+    "lost_internal": 2
+   },
+   "Half": {
+    "n": 442,
+    "hits": 379,
+    "within": 383,
+    "cross": 13,
+    "stolen": 4,
+    "start": 384,
+    "kept": 378,
+    "lost": 6,
+    "recovered": 1,
+    "lost_cross": 4,
+    "lost_internal": 2
+   },
+   "FF": {
+    "n": 442,
+    "hits": 374,
+    "within": 377,
+    "cross": 12,
+    "stolen": 3,
+    "start": 384,
+    "kept": 373,
+    "lost": 11,
+    "recovered": 1,
+    "lost_cross": 3,
+    "lost_internal": 8
+   },
+   "G125": {
+    "n": 442,
+    "hits": 376,
+    "within": 379,
+    "cross": 13,
+    "stolen": 3,
+    "start": 384,
+    "kept": 373,
+    "lost": 11,
+    "recovered": 3,
+    "lost_cross": 3,
+    "lost_internal": 8
+   },
+   "G150": {
+    "n": 442,
+    "hits": 376,
+    "within": 379,
+    "cross": 13,
+    "stolen": 3,
+    "start": 384,
+    "kept": 373,
+    "lost": 11,
+    "recovered": 3,
+    "lost_cross": 3,
+    "lost_internal": 8
+   },
+   "G200": {
+    "n": 442,
+    "hits": 373,
+    "within": 377,
+    "cross": 14,
+    "stolen": 4,
+    "start": 384,
+    "kept": 370,
+    "lost": 14,
+    "recovered": 3,
+    "lost_cross": 5,
+    "lost_internal": 10
+   },
+   "Norm": {
+    "n": 442,
+    "hits": 252,
+    "within": 290,
+    "cross": 158,
+    "stolen": 38,
+    "start": 384,
+    "kept": 251,
+    "lost": 133,
+    "recovered": 1,
+    "lost_cross": 111,
+    "lost_internal": 95
+   },
+   "FW": {
+    "n": 442,
+    "hits": 373,
+    "within": 377,
+    "cross": 12,
+    "stolen": 4,
+    "start": 384,
+    "kept": 371,
+    "lost": 13,
+    "recovered": 2,
+    "lost_cross": 4,
+    "lost_internal": 9
+   }
+  },
+  "old_test": {
+   "Zero": {
+    "n": 1812,
+    "hits": 1543,
+    "within": 1570,
+    "cross": 71,
+    "stolen": 27,
+    "start": 1572,
+    "kept": 1534,
+    "lost": 38,
+    "recovered": 9,
+    "lost_cross": 27,
+    "lost_internal": 13
+   },
+   "Half": {
+    "n": 1812,
+    "hits": 1551,
+    "within": 1572,
+    "cross": 66,
+    "stolen": 21,
+    "start": 1572,
+    "kept": 1538,
+    "lost": 34,
+    "recovered": 13,
+    "lost_cross": 23,
+    "lost_internal": 13
+   },
+   "FF": {
+    "n": 1812,
+    "hits": 1552,
+    "within": 1574,
+    "cross": 64,
+    "stolen": 22,
+    "start": 1572,
+    "kept": 1535,
+    "lost": 37,
+    "recovered": 17,
+    "lost_cross": 24,
+    "lost_internal": 16
+   },
+   "G125": {
+    "n": 1812,
+    "hits": 1553,
+    "within": 1574,
+    "cross": 62,
+    "stolen": 21,
+    "start": 1572,
+    "kept": 1531,
+    "lost": 41,
+    "recovered": 22,
+    "lost_cross": 23,
+    "lost_internal": 21
+   },
+   "G150": {
+    "n": 1812,
+    "hits": 1548,
+    "within": 1572,
+    "cross": 64,
+    "stolen": 24,
+    "start": 1572,
+    "kept": 1525,
+    "lost": 47,
+    "recovered": 23,
+    "lost_cross": 24,
+    "lost_internal": 26
+   },
+   "G200": {
+    "n": 1812,
+    "hits": 1545,
+    "within": 1572,
+    "cross": 69,
+    "stolen": 27,
+    "start": 1572,
+    "kept": 1518,
+    "lost": 54,
+    "recovered": 27,
+    "lost_cross": 27,
+    "lost_internal": 33
+   },
+   "Norm": {
+    "n": 1812,
+    "hits": 1008,
+    "within": 1174,
+    "cross": 665,
+    "stolen": 166,
+    "start": 1572,
+    "kept": 998,
+    "lost": 574,
+    "recovered": 10,
+    "lost_cross": 486,
+    "lost_internal": 420
+   },
+   "FW": {
+    "n": 1812,
+    "hits": 1547,
+    "within": 1573,
+    "cross": 67,
+    "stolen": 26,
+    "start": 1572,
+    "kept": 1529,
+    "lost": 43,
+    "recovered": 18,
+    "lost_cross": 27,
+    "lost_internal": 19
+   }
+  },
+  "earlier_test": {
+   "Zero": {
+    "n": 1259,
+    "hits": 1075,
+    "within": 1095,
+    "cross": 45,
+    "stolen": 20,
+    "start": 1097,
+    "kept": 1068,
+    "lost": 29,
+    "recovered": 7,
+    "lost_cross": 21,
+    "lost_internal": 10
+   },
+   "Half": {
+    "n": 1259,
+    "hits": 1078,
+    "within": 1095,
+    "cross": 42,
+    "stolen": 17,
+    "start": 1097,
+    "kept": 1071,
+    "lost": 26,
+    "recovered": 7,
+    "lost_cross": 18,
+    "lost_internal": 9
+   },
+   "FF": {
+    "n": 1259,
+    "hits": 1080,
+    "within": 1098,
+    "cross": 42,
+    "stolen": 18,
+    "start": 1097,
+    "kept": 1069,
+    "lost": 28,
+    "recovered": 11,
+    "lost_cross": 19,
+    "lost_internal": 11
+   },
+   "G125": {
+    "n": 1259,
+    "hits": 1080,
+    "within": 1098,
+    "cross": 42,
+    "stolen": 18,
+    "start": 1097,
+    "kept": 1066,
+    "lost": 31,
+    "recovered": 14,
+    "lost_cross": 19,
+    "lost_internal": 14
+   },
+   "G150": {
+    "n": 1259,
+    "hits": 1079,
+    "within": 1099,
+    "cross": 43,
+    "stolen": 20,
+    "start": 1097,
+    "kept": 1063,
+    "lost": 34,
+    "recovered": 16,
+    "lost_cross": 20,
+    "lost_internal": 16
+   },
+   "G200": {
+    "n": 1259,
+    "hits": 1075,
+    "within": 1097,
+    "cross": 48,
+    "stolen": 22,
+    "start": 1097,
+    "kept": 1056,
+    "lost": 41,
+    "recovered": 19,
+    "lost_cross": 23,
+    "lost_internal": 23
+   },
+   "Norm": {
+    "n": 1259,
+    "hits": 733,
+    "within": 846,
+    "cross": 427,
+    "stolen": 113,
+    "start": 1097,
+    "kept": 724,
+    "lost": 373,
+    "recovered": 9,
+    "lost_cross": 312,
+    "lost_internal": 270
+   },
+   "FW": {
+    "n": 1259,
+    "hits": 1078,
+    "within": 1098,
+    "cross": 43,
+    "stolen": 20,
+    "start": 1097,
+    "kept": 1065,
+    "lost": 32,
+    "recovered": 13,
+    "lost_cross": 21,
+    "lost_internal": 13
+   }
+  },
+  "recent_test": {
+   "Zero": {
+    "n": 553,
+    "hits": 468,
+    "within": 475,
+    "cross": 26,
+    "stolen": 7,
+    "start": 475,
+    "kept": 466,
+    "lost": 9,
+    "recovered": 2,
+    "lost_cross": 6,
+    "lost_internal": 3
+   },
+   "Half": {
+    "n": 553,
+    "hits": 473,
+    "within": 477,
+    "cross": 24,
+    "stolen": 4,
+    "start": 475,
+    "kept": 467,
+    "lost": 8,
+    "recovered": 6,
+    "lost_cross": 5,
+    "lost_internal": 4
+   },
+   "FF": {
+    "n": 553,
+    "hits": 472,
+    "within": 476,
+    "cross": 22,
+    "stolen": 4,
+    "start": 475,
+    "kept": 466,
+    "lost": 9,
+    "recovered": 6,
+    "lost_cross": 5,
+    "lost_internal": 5
+   },
+   "G125": {
+    "n": 553,
+    "hits": 473,
+    "within": 476,
+    "cross": 20,
+    "stolen": 3,
+    "start": 475,
+    "kept": 465,
+    "lost": 10,
+    "recovered": 8,
+    "lost_cross": 4,
+    "lost_internal": 7
+   },
+   "G150": {
+    "n": 553,
+    "hits": 469,
+    "within": 473,
+    "cross": 21,
+    "stolen": 4,
+    "start": 475,
+    "kept": 462,
+    "lost": 13,
+    "recovered": 7,
+    "lost_cross": 4,
+    "lost_internal": 10
+   },
+   "G200": {
+    "n": 553,
+    "hits": 470,
+    "within": 475,
+    "cross": 21,
+    "stolen": 5,
+    "start": 475,
+    "kept": 462,
+    "lost": 13,
+    "recovered": 8,
+    "lost_cross": 4,
+    "lost_internal": 10
+   },
+   "Norm": {
+    "n": 553,
+    "hits": 275,
+    "within": 328,
+    "cross": 238,
+    "stolen": 53,
+    "start": 475,
+    "kept": 274,
+    "lost": 201,
+    "recovered": 1,
+    "lost_cross": 174,
+    "lost_internal": 150
+   },
+   "FW": {
+    "n": 553,
+    "hits": 469,
+    "within": 475,
+    "cross": 24,
+    "stolen": 6,
+    "start": 475,
+    "kept": 464,
+    "lost": 11,
+    "recovered": 5,
+    "lost_cross": 6,
+    "lost_internal": 6
+   }
+  },
+  "new_test": {
+   "Zero": {
+    "n": 686,
+    "hits": 550,
+    "within": 603,
+    "cross": 115,
+    "stolen": 53
+   },
+   "Half": {
+    "n": 686,
+    "hits": 551,
+    "within": 605,
+    "cross": 115,
+    "stolen": 54
+   },
+   "FF": {
+    "n": 686,
+    "hits": 547,
+    "within": 603,
+    "cross": 119,
+    "stolen": 56
+   },
+   "G125": {
+    "n": 686,
+    "hits": 548,
+    "within": 602,
+    "cross": 117,
+    "stolen": 54
+   },
+   "G150": {
+    "n": 686,
+    "hits": 550,
+    "within": 601,
+    "cross": 114,
+    "stolen": 51
+   },
+   "G200": {
+    "n": 686,
+    "hits": 551,
+    "within": 597,
+    "cross": 111,
+    "stolen": 46
+   },
+   "Norm": {
+    "n": 686,
+    "hits": 575,
+    "within": 578,
+    "cross": 19,
+    "stolen": 3
+   },
+   "FW": {
+    "n": 686,
+    "hits": 548,
+    "within": 603,
+    "cross": 119,
+    "stolen": 55
+   }
+  }
+ },
+ "pairs": {
+  "new_dev": {
+   "FF": {
+    "won": 3,
+    "lost": 2
+   },
+   "G125": {
+    "won": 4,
+    "lost": 2
+   },
+   "Norm": {
+    "won": 22,
+    "lost": 41
+   }
+  },
+  "recent_dev": {
+   "FF": {
+    "won": 1,
+    "lost": 2,
+    "kept_won": 0,
+    "kept_lost": 2
+   },
+   "G125": {
+    "won": 0,
+    "lost": 3,
+    "kept_won": 0,
+    "kept_lost": 2
+   },
+   "Norm": {
+    "won": 122,
+    "lost": 1,
+    "kept_won": 120,
+    "kept_lost": 0
+   }
+  },
+  "old_test": {
+   "FF": {
+    "won": 4,
+    "lost": 9,
+    "kept_won": 2,
+    "kept_lost": 8
+   },
+   "G125": {
+    "won": 5,
+    "lost": 11,
+    "kept_won": 4,
+    "kept_lost": 6
+   },
+   "Norm": {
+    "won": 551,
+    "lost": 12,
+    "kept_won": 536,
+    "kept_lost": 5
+   }
+  },
+  "earlier_test": {
+   "FF": {
+    "won": 3,
+    "lost": 5,
+    "kept_won": 1,
+    "kept_lost": 5
+   },
+   "G125": {
+    "won": 4,
+    "lost": 6,
+    "kept_won": 3,
+    "kept_lost": 4
+   },
+   "Norm": {
+    "won": 355,
+    "lost": 10,
+    "kept_won": 345,
+    "kept_lost": 4
+   }
+  },
+  "recent_test": {
+   "FF": {
+    "won": 1,
+    "lost": 4,
+    "kept_won": 1,
+    "kept_lost": 3
+   },
+   "G125": {
+    "won": 1,
+    "lost": 5,
+    "kept_won": 1,
+    "kept_lost": 2
+   },
+   "Norm": {
+    "won": 196,
+    "lost": 2,
+    "kept_won": 191,
+    "kept_lost": 1
+   }
+  },
+  "new_test": {
+   "FF": {
+    "won": 8,
+    "lost": 7
+   },
+   "G125": {
+    "won": 7,
+    "lost": 7
+   },
+   "Norm": {
+    "won": 30,
+    "lost": 57
+   }
+  }
+ },
+ "all_seen": {
+  "Zero": {
+   "n": 2498,
+   "hits": 2093
+  },
+  "Half": {
+   "n": 2498,
+   "hits": 2102
+  },
+  "FF": {
+   "n": 2498,
+   "hits": 2099
+  },
+  "G125": {
+   "n": 2498,
+   "hits": 2101
+  },
+  "G150": {
+   "n": 2498,
+   "hits": 2098
+  },
+  "G200": {
+   "n": 2498,
+   "hits": 2096
+  },
+  "Norm": {
+   "n": 2498,
+   "hits": 1583
+  },
+  "FW": {
+   "n": 2498,
+   "hits": 2095
+  }
+ },
+ "sizes": {
+  "P": [
+   166,
+   181,
+   135,
+   154,
+   212,
+   277,
+   149,
+   30,
+   241,
+   162
+  ],
+  "Q": [
+   51,
+   58,
+   44,
+   49,
+   68,
+   91,
+   47,
+   9,
+   78,
+   53
+  ],
+  "V": [
+   51,
+   58,
+   44,
+   50,
+   68,
+   90,
+   46,
+   8,
+   78,
+   51
+  ]
+ },
+ "follow": {
+  "n": 3,
+  "Zero": 1,
+  "Half": 1,
+  "FF": 1,
+  "G125": 1,
+  "G150": 1,
+  "G200": 1,
+  "Norm": 0,
+  "FW": 1
+ },
+ "visits": 42675,
+ "cumulative_error": 1.0467736637475434e-07,
+ "geometry_error": 1.2392772363867266e-09,
+ "verified": true,
+ "test_loaded": 21796,
+ "seconds": 954.97,
+ "peak": 2628271616
+}
