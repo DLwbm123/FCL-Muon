@@ -1,0 +1,56 @@
+{
+ "bases": [
+  {
+   "stage": 2,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 3,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 4,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 5,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 6,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 7,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 8,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 9,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  },
+  {
+   "stage": 10,
+   "max_abs_reference": 0.0,
+   "max_projector": 0.0
+  }
+ ],
+ "seed": 1,
+ "qkv_max_abs": 0.0,
+ "history_rel": 0.0,
+ "center_max_abs": 0.0,
+ "scatter_rel": 0.0,
+ "train_loaded": 132934,
+ "test_loaded": 0
+}
