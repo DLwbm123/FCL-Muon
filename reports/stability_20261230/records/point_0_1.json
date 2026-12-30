@@ -1,0 +1,222 @@
+{
+ "seed": 0,
+ "task": 1,
+ "train_sizes": [
+  382,
+  50,
+  181,
+  71,
+  234,
+  113,
+  240,
+  40,
+  128,
+  309
+ ],
+ "dev_sizes": [
+  93,
+  11,
+  44,
+  17,
+  56,
+  27,
+  57,
+  9,
+  30,
+  74
+ ],
+ "dev_total": 418,
+ "train_total": 1748,
+ "training": null,
+ "test_loaded": 0,
+ "rrs_bytes": 23966880,
+ "rows": {
+  "FF": {
+   "n": 418,
+   "hits": 378,
+   "centered": 378,
+   "new_n": 418,
+   "new_hits": 378,
+   "old_n": 0,
+   "old_hits": 0,
+   "old_within": 0,
+   "new_within": 378,
+   "cross_old": 0,
+   "cross_new": 0,
+   "start": 0,
+   "kept": 0,
+   "lost": 0,
+   "fixed": 0,
+   "common": 0,
+   "common_kept": 0,
+   "by_stage": [
+    [
+     418,
+     378
+    ]
+   ],
+   "reference_kept": 0,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 0,
+   "shared_lost_cross": 0,
+   "shared_lost_rank": 0,
+   "shared_recovered": 0,
+   "share_kd": 0,
+   "shared_kd_kept": 0,
+   "kd_kept": 0
+  },
+  "FF_cell": {
+   "n": 418,
+   "hits": 378,
+   "centered": 378,
+   "new_n": 418,
+   "new_hits": 378,
+   "old_n": 0,
+   "old_hits": 0,
+   "old_within": 0,
+   "new_within": 378,
+   "cross_old": 0,
+   "cross_new": 0,
+   "start": 0,
+   "kept": 0,
+   "lost": 0,
+   "fixed": 0,
+   "common": 0,
+   "common_kept": 0,
+   "by_stage": [
+    [
+     418,
+     378
+    ]
+   ],
+   "reference_kept": 0,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 0,
+   "shared_lost_cross": 0,
+   "shared_lost_rank": 0,
+   "shared_recovered": 0,
+   "share_kd": 0,
+   "shared_kd_kept": 0,
+   "kd_kept": 0
+  },
+  "KD": {
+   "n": 418,
+   "hits": 378,
+   "centered": 378,
+   "new_n": 418,
+   "new_hits": 378,
+   "old_n": 0,
+   "old_hits": 0,
+   "old_within": 0,
+   "new_within": 378,
+   "cross_old": 0,
+   "cross_new": 0,
+   "start": 0,
+   "kept": 0,
+   "lost": 0,
+   "fixed": 0,
+   "common": 0,
+   "common_kept": 0,
+   "by_stage": [
+    [
+     418,
+     378
+    ]
+   ],
+   "reference_kept": 0,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 0,
+   "shared_lost_cross": 0,
+   "shared_lost_rank": 0,
+   "shared_recovered": 0,
+   "share_kd": 0,
+   "shared_kd_kept": 0,
+   "kd_kept": 0
+  },
+  "KD_cell": {
+   "n": 418,
+   "hits": 378,
+   "centered": 378,
+   "new_n": 418,
+   "new_hits": 378,
+   "old_n": 0,
+   "old_hits": 0,
+   "old_within": 0,
+   "new_within": 378,
+   "cross_old": 0,
+   "cross_new": 0,
+   "start": 0,
+   "kept": 0,
+   "lost": 0,
+   "fixed": 0,
+   "common": 0,
+   "common_kept": 0,
+   "by_stage": [
+    [
+     418,
+     378
+    ]
+   ],
+   "reference_kept": 0,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 0,
+   "shared_lost_cross": 0,
+   "shared_lost_rank": 0,
+   "shared_recovered": 0,
+   "share_kd": 0,
+   "shared_kd_kept": 0,
+   "kd_kept": 0
+  },
+  "Freeze": {
+   "n": 418,
+   "hits": 378,
+   "centered": 378,
+   "new_n": 418,
+   "new_hits": 378,
+   "old_n": 0,
+   "old_hits": 0,
+   "old_within": 0,
+   "new_within": 378,
+   "cross_old": 0,
+   "cross_new": 0,
+   "start": 0,
+   "kept": 0,
+   "lost": 0,
+   "fixed": 0,
+   "common": 0,
+   "common_kept": 0,
+   "by_stage": [
+    [
+     418,
+     378
+    ]
+   ],
+   "reference_kept": 0,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 0,
+   "shared_lost_cross": 0,
+   "shared_lost_rank": 0,
+   "shared_recovered": 0,
+   "share_kd": 0,
+   "shared_kd_kept": 0,
+   "kd_kept": 0
+  }
+ },
+ "diagnostics": {
+  "FF": {
+   "train_feature": 0.853374238269437,
+   "evaluation": null
+  },
+  "KD": {
+   "train_feature": 0.853374238269437,
+   "evaluation": null
+  }
+ },
+ "verified": true,
+ "matched": true
+}

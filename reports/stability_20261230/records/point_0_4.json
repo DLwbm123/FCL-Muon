@@ -1,0 +1,393 @@
+{
+ "seed": 0,
+ "task": 4,
+ "train_sizes": [
+  39,
+  365,
+  122,
+  203,
+  371,
+  127,
+  494,
+  253,
+  31,
+  244
+ ],
+ "dev_sizes": [
+  9,
+  88,
+  31,
+  49,
+  93,
+  32,
+  121,
+  63,
+  7,
+  57
+ ],
+ "dev_total": 1930,
+ "train_total": 7982,
+ "training": {
+  "rounds": [
+   {
+    "round": 1,
+    "seen": 11245,
+    "steps": 720,
+    "cross_entropy": 0.509369631804834,
+    "squared_distance": 0.015135482409382495
+   },
+   {
+    "round": 2,
+    "seen": 11245,
+    "steps": 720,
+    "cross_entropy": 0.3278869966929758,
+    "squared_distance": 0.017684297415661004
+   },
+   {
+    "round": 3,
+    "seen": 11245,
+    "steps": 720,
+    "cross_entropy": 0.3052419484200817,
+    "squared_distance": 0.016638489270093322
+   },
+   {
+    "round": 4,
+    "seen": 11245,
+    "steps": 720,
+    "cross_entropy": 0.31176115386553477,
+    "squared_distance": 0.014035389418003558
+   },
+   {
+    "round": 5,
+    "seen": 11245,
+    "steps": 720,
+    "cross_entropy": 0.32063162251226124,
+    "squared_distance": 0.011240004560723403
+   }
+  ],
+  "teacher_visits": 56225,
+  "optimizer_steps": 3600,
+  "first": 0.0,
+  "coefficient": 1.0,
+  "frozen": true,
+  "tag": "cache_0_4",
+  "round_error": 1.0423945128254872e-07
+ },
+ "test_loaded": 0,
+ "rrs_bytes": 23966880,
+ "rows": {
+  "FF": {
+   "n": 1930,
+   "hits": 1606,
+   "centered": 1565,
+   "new_n": 550,
+   "new_hits": 461,
+   "old_n": 1380,
+   "old_hits": 1145,
+   "old_within": 1162,
+   "new_within": 494,
+   "cross_old": 45,
+   "cross_new": 66,
+   "start": 1163,
+   "kept": 1132,
+   "lost": 31,
+   "fixed": 13,
+   "common": 1163,
+   "common_kept": 1132,
+   "by_stage": [
+    [
+     418,
+     350
+    ],
+    [
+     517,
+     424
+    ],
+    [
+     445,
+     371
+    ],
+    [
+     550,
+     461
+    ]
+   ],
+   "reference_kept": 1132,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 1132,
+   "shared_lost_cross": 20,
+   "shared_lost_rank": 11,
+   "shared_recovered": 13,
+   "share_kd": 1131,
+   "shared_kd_kept": 1105,
+   "kd_kept": 1113
+  },
+  "FF_cell": {
+   "n": 1930,
+   "hits": 1613,
+   "centered": 1561,
+   "new_n": 550,
+   "new_hits": 461,
+   "old_n": 1380,
+   "old_hits": 1152,
+   "old_within": 1172,
+   "new_within": 494,
+   "cross_old": 45,
+   "cross_new": 66,
+   "start": 1166,
+   "kept": 1136,
+   "lost": 30,
+   "fixed": 16,
+   "common": 1157,
+   "common_kept": 1134,
+   "by_stage": [
+    [
+     418,
+     352
+    ],
+    [
+     517,
+     427
+    ],
+    [
+     445,
+     373
+    ],
+    [
+     550,
+     461
+    ]
+   ],
+   "reference_kept": 1127,
+   "won": 12,
+   "ceded": 5,
+   "shared_kept": 1138,
+   "shared_lost_cross": 20,
+   "shared_lost_rank": 5,
+   "shared_recovered": 14,
+   "share_kd": 1130,
+   "shared_kd_kept": 1106,
+   "kd_kept": 1112
+  },
+  "KD": {
+   "n": 1930,
+   "hits": 1582,
+   "centered": 1479,
+   "new_n": 550,
+   "new_hits": 453,
+   "old_n": 1380,
+   "old_hits": 1129,
+   "old_within": 1146,
+   "new_within": 489,
+   "cross_old": 48,
+   "cross_new": 73,
+   "start": 1150,
+   "kept": 1126,
+   "lost": 24,
+   "fixed": 3,
+   "common": 1131,
+   "common_kept": 1113,
+   "by_stage": [
+    [
+     418,
+     344
+    ],
+    [
+     517,
+     425
+    ],
+    [
+     445,
+     360
+    ],
+    [
+     550,
+     453
+    ]
+   ],
+   "reference_kept": 1105,
+   "won": 34,
+   "ceded": 58,
+   "shared_kept": 1116,
+   "shared_lost_cross": 23,
+   "shared_lost_rank": 24,
+   "shared_recovered": 13,
+   "share_kd": 1150,
+   "shared_kd_kept": 1126,
+   "kd_kept": 1126
+  },
+  "KD_cell": {
+   "n": 1930,
+   "hits": 1589,
+   "centered": 1461,
+   "new_n": 550,
+   "new_hits": 453,
+   "old_n": 1380,
+   "old_hits": 1136,
+   "old_within": 1157,
+   "new_within": 489,
+   "cross_old": 48,
+   "cross_new": 73,
+   "start": 1152,
+   "kept": 1128,
+   "lost": 24,
+   "fixed": 8,
+   "common": 1130,
+   "common_kept": 1111,
+   "by_stage": [
+    [
+     418,
+     349
+    ],
+    [
+     517,
+     427
+    ],
+    [
+     445,
+     360
+    ],
+    [
+     550,
+     453
+    ]
+   ],
+   "reference_kept": 1102,
+   "won": 39,
+   "ceded": 56,
+   "shared_kept": 1118,
+   "shared_lost_cross": 23,
+   "shared_lost_rank": 22,
+   "shared_recovered": 18,
+   "share_kd": 1145,
+   "shared_kd_kept": 1126,
+   "kd_kept": 1121
+  },
+  "Freeze": {
+   "n": 1930,
+   "hits": 1565,
+   "centered": 1415,
+   "new_n": 550,
+   "new_hits": 445,
+   "old_n": 1380,
+   "old_hits": 1120,
+   "old_within": 1138,
+   "new_within": 483,
+   "cross_old": 61,
+   "cross_new": 79,
+   "start": 1142,
+   "kept": 1117,
+   "lost": 25,
+   "fixed": 3,
+   "common": 1118,
+   "common_kept": 1098,
+   "by_stage": [
+    [
+     418,
+     344
+    ],
+    [
+     517,
+     422
+    ],
+    [
+     445,
+     354
+    ],
+    [
+     550,
+     445
+    ]
+   ],
+   "reference_kept": 1092,
+   "won": 48,
+   "ceded": 89,
+   "shared_kept": 1101,
+   "shared_lost_cross": 26,
+   "shared_lost_rank": 36,
+   "shared_recovered": 19,
+   "share_kd": 1136,
+   "shared_kd_kept": 1114,
+   "kd_kept": 1115
+  }
+ },
+ "diagnostics": {
+  "FF": {
+   "train_feature": 0.0749883707359637,
+   "evaluation": {
+    "old_feature": 0.026370151365388794,
+    "old_full_residual": 0.02714220754151071,
+    "old_center": 0.01003170174529274,
+    "old_step": 0.007629100864270518,
+    "old_static": 0.027186439976504235,
+    "old_carry": 0.01978286004899904,
+    "by_age": [
+     {
+      "cohort": 1,
+      "age": 3,
+      "static": 0.050424827193018884,
+      "carry": 0.035201828108846436,
+      "step": 0.008055630901207431,
+      "last": 0.009448204940128945
+     },
+     {
+      "cohort": 2,
+      "age": 2,
+      "static": 0.020686732966219406,
+      "carry": 0.016005924621400734,
+      "step": 0.006690844274854167,
+      "last": 0.010199140525474862
+     },
+     {
+      "cohort": 3,
+      "age": 1,
+      "static": 0.010447759770274415,
+      "carry": 0.008140827416749957,
+      "step": 0.008140827416749957,
+      "last": 0.010447759770274415
+     }
+    ]
+   }
+  },
+  "KD": {
+   "train_feature": 0.01091493734392079,
+   "evaluation": {
+    "old_feature": 0.004178982308894888,
+    "old_full_residual": 0.0041903124280913105,
+    "old_center": 0.00133970239312019,
+    "old_step": 0.0008936738129020329,
+    "old_static": 0.0035642911518258334,
+    "old_carry": 0.002227429504216362,
+    "by_age": [
+     {
+      "cohort": 1,
+      "age": 3,
+      "static": 0.0065454080858384596,
+      "carry": 0.0039054038695941567,
+      "step": 0.0009474716933833956,
+      "last": 0.0013154911970342748
+     },
+     {
+      "cohort": 2,
+      "age": 2,
+      "static": 0.002738511808966227,
+      "carry": 0.0018320666778341584,
+      "step": 0.0007887317801019324,
+      "last": 0.0012946624216534836
+     },
+     {
+      "cohort": 3,
+      "age": 1,
+      "static": 0.0014089535606728125,
+      "carry": 0.0009448179652207709,
+      "step": 0.0009448179652207709,
+      "last": 0.0014089535606728125
+     }
+    ]
+   }
+  }
+ },
+ "verified": true,
+ "matched": true
+}
