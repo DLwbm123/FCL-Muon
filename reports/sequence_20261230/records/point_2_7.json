@@ -1,0 +1,1103 @@
+{
+ "seed": 2,
+ "task": 7,
+ "train_sizes": [
+  204,
+  168,
+  244,
+  131,
+  125,
+  169,
+  20,
+  73,
+  287,
+  358
+ ],
+ "dev_sizes": [
+  49,
+  41,
+  58,
+  32,
+  31,
+  41,
+  4,
+  17,
+  69,
+  88
+ ],
+ "train_total": 13859,
+ "dev_total": 3349,
+ "visits": 44475,
+ "test_loaded": 0,
+ "rrs_bytes": 23966880,
+ "normal_error": 9.166219232236998e-08,
+ "geometry_error": 8.356101366402413e-10,
+ "fit": {
+  "FF": {
+   "presamples": 1779,
+   "residual_df": 1730,
+   "clients": 10,
+   "width": 120,
+   "formal_bytes": 866400,
+   "anchor_error": 2.3480260935571096e-07,
+   "normal_error": 2.7966804455203373e-08,
+   "delta_norm": 0.8808006146883186,
+   "anchor_shift": 10.008803098313575,
+   "current_bias": 3.3492126618346085
+  },
+  "FW": {
+   "presamples": 1779,
+   "residual_df": 1730,
+   "clients": 10,
+   "width": 120,
+   "formal_bytes": 866400,
+   "anchor_error": 4.6365771311229764e-07,
+   "normal_error": 4.377849148331151e-08,
+   "delta_norm": 1.5638490222943324,
+   "anchor_shift": 13.675122492236033,
+   "current_bias": 5.589808687754524
+  },
+  "G150": {
+   "presamples": 1779,
+   "residual_df": 1730,
+   "clients": 10,
+   "width": 120,
+   "formal_bytes": 866400,
+   "anchor_error": 4.6754026783446534e-07,
+   "normal_error": 2.8841234484911908e-08,
+   "delta_norm": 1.3332389006366863,
+   "anchor_shift": 15.11427595231708,
+   "current_bias": 4.940386494570358
+  },
+  "G200": {
+   "presamples": 1779,
+   "residual_df": 1730,
+   "clients": 10,
+   "width": 120,
+   "formal_bytes": 866400,
+   "anchor_error": 9.14001827556632e-07,
+   "normal_error": 2.86397044023263e-08,
+   "delta_norm": 1.789058790842572,
+   "anchor_shift": 20.258586724689064,
+   "current_bias": 6.46230819597483
+  },
+  "X1": {
+   "presamples": 1779,
+   "residual_df": 1730,
+   "clients": 10,
+   "width": 120,
+   "formal_bytes": 866400,
+   "anchor_error": 4.156806099331334e-07,
+   "normal_error": 2.660998113353205e-08,
+   "delta_norm": 1.1614519235532452,
+   "anchor_shift": 12.31953302573819,
+   "current_bias": 4.8992861940539845
+  }
+ },
+ "rows": {
+  "FF": {
+   "n": 3349,
+   "hits": 2669,
+   "centered": 2413,
+   "new_n": 430,
+   "new_hits": 363,
+   "old_n": 2919,
+   "old_hits": 2306,
+   "old_within": 2361,
+   "new_within": 390,
+   "cross_old": 180,
+   "cross_new": 48,
+   "start": 2359,
+   "kept": 2292,
+   "lost": 67,
+   "fixed": 14,
+   "common": 2359,
+   "common_kept": 2292,
+   "by_stage": [
+    [
+     424,
+     341
+    ],
+    [
+     518,
+     395
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     417
+    ],
+    [
+     478,
+     390
+    ],
+    [
+     513,
+     406
+    ],
+    [
+     430,
+     363
+    ]
+   ],
+   "reference_kept": 2292,
+   "won": 0,
+   "ceded": 0,
+   "shared_kept": 2292,
+   "shared_lost_cross": 56,
+   "shared_lost_rank": 11,
+   "shared_recovered": 14,
+   "common_w": 2351,
+   "both_kept": 2285,
+   "peer_kept": 2277
+  },
+  "FF_cell": {
+   "n": 3349,
+   "hits": 2670,
+   "centered": 2430,
+   "new_n": 430,
+   "new_hits": 363,
+   "old_n": 2919,
+   "old_hits": 2307,
+   "old_within": 2363,
+   "new_within": 390,
+   "cross_old": 180,
+   "cross_new": 48,
+   "start": 2361,
+   "kept": 2293,
+   "lost": 68,
+   "fixed": 14,
+   "common": 2351,
+   "common_kept": 2290,
+   "by_stage": [
+    [
+     424,
+     338
+    ],
+    [
+     518,
+     392
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     421
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     410
+    ],
+    [
+     430,
+     363
+    ]
+   ],
+   "reference_kept": 2288,
+   "won": 12,
+   "ceded": 11,
+   "shared_kept": 2292,
+   "shared_lost_cross": 56,
+   "shared_lost_rank": 11,
+   "shared_recovered": 15,
+   "common_w": 2347,
+   "both_kept": 2286,
+   "peer_kept": 2275
+  },
+  "FW": {
+   "n": 3349,
+   "hits": 2662,
+   "centered": 2411,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2298,
+   "old_within": 2360,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2368,
+   "kept": 2282,
+   "lost": 86,
+   "fixed": 16,
+   "common": 2351,
+   "common_kept": 2277,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     388
+    ],
+    [
+     442,
+     356
+    ],
+    [
+     544,
+     418
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     408
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2285,
+   "won": 11,
+   "ceded": 18,
+   "shared_kept": 2282,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 16,
+   "shared_recovered": 16,
+   "common_w": 2368,
+   "both_kept": 2282,
+   "peer_kept": 2282
+  },
+  "FW_cell": {
+   "n": 3349,
+   "hits": 2664,
+   "centered": 2433,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2300,
+   "old_within": 2363,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2372,
+   "kept": 2282,
+   "lost": 90,
+   "fixed": 18,
+   "common": 2344,
+   "common_kept": 2274,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     387
+    ],
+    [
+     442,
+     356
+    ],
+    [
+     544,
+     419
+    ],
+    [
+     478,
+     391
+    ],
+    [
+     513,
+     408
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2281,
+   "won": 19,
+   "ceded": 24,
+   "shared_kept": 2281,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 17,
+   "shared_recovered": 19,
+   "common_w": 2359,
+   "both_kept": 2277,
+   "peer_kept": 2277
+  },
+  "FW_identity": {
+   "n": 3349,
+   "hits": 2667,
+   "centered": 2404,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2303,
+   "old_within": 2367,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2373,
+   "kept": 2277,
+   "lost": 96,
+   "fixed": 26,
+   "common": 2347,
+   "common_kept": 2270,
+   "by_stage": [
+    [
+     424,
+     341
+    ],
+    [
+     518,
+     388
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     388
+    ],
+    [
+     513,
+     409
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2282,
+   "won": 22,
+   "ceded": 24,
+   "shared_kept": 2278,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 20,
+   "shared_recovered": 25,
+   "common_w": 2360,
+   "both_kept": 2272,
+   "peer_kept": 2277
+  },
+  "FW_shift": {
+   "n": 3349,
+   "hits": 2667,
+   "centered": 2412,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2303,
+   "old_within": 2366,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2371,
+   "kept": 2277,
+   "lost": 94,
+   "fixed": 26,
+   "common": 2347,
+   "common_kept": 2270,
+   "by_stage": [
+    [
+     424,
+     338
+    ],
+    [
+     518,
+     388
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     411
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2282,
+   "won": 21,
+   "ceded": 23,
+   "shared_kept": 2279,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 19,
+   "shared_recovered": 24,
+   "common_w": 2361,
+   "both_kept": 2273,
+   "peer_kept": 2277
+  },
+  "FW_raw": {
+   "n": 3349,
+   "hits": 2665,
+   "centered": 2408,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2301,
+   "old_within": 2362,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2372,
+   "kept": 2283,
+   "lost": 89,
+   "fixed": 18,
+   "common": 2348,
+   "common_kept": 2277,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     386
+    ],
+    [
+     442,
+     356
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     390
+    ],
+    [
+     513,
+     410
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2285,
+   "won": 19,
+   "ceded": 23,
+   "shared_kept": 2282,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 16,
+   "shared_recovered": 19,
+   "common_w": 2362,
+   "both_kept": 2279,
+   "peer_kept": 2280
+  },
+  "FW_client": {
+   "n": 3349,
+   "hits": 2665,
+   "centered": 2414,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2301,
+   "old_within": 2363,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2372,
+   "kept": 2282,
+   "lost": 90,
+   "fixed": 19,
+   "common": 2346,
+   "common_kept": 2275,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     387
+    ],
+    [
+     442,
+     355
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     390
+    ],
+    [
+     513,
+     410
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2283,
+   "won": 19,
+   "ceded": 23,
+   "shared_kept": 2282,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 16,
+   "shared_recovered": 19,
+   "common_w": 2361,
+   "both_kept": 2278,
+   "peer_kept": 2279
+  },
+  "FW_shuffled": {
+   "n": 3349,
+   "hits": 2666,
+   "centered": 2408,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2302,
+   "old_within": 2365,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2372,
+   "kept": 2276,
+   "lost": 96,
+   "fixed": 26,
+   "common": 2348,
+   "common_kept": 2271,
+   "by_stage": [
+    [
+     424,
+     340
+    ],
+    [
+     518,
+     387
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     409
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2284,
+   "won": 21,
+   "ceded": 24,
+   "shared_kept": 2278,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 20,
+   "shared_recovered": 24,
+   "common_w": 2361,
+   "both_kept": 2273,
+   "peer_kept": 2279
+  },
+  "FW_newmean": {
+   "n": 3349,
+   "hits": 2662,
+   "centered": 2437,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2298,
+   "old_within": 2361,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2373,
+   "kept": 2281,
+   "lost": 92,
+   "fixed": 17,
+   "common": 2344,
+   "common_kept": 2272,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     386
+    ],
+    [
+     442,
+     355
+    ],
+    [
+     544,
+     419
+    ],
+    [
+     478,
+     391
+    ],
+    [
+     513,
+     408
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2281,
+   "won": 20,
+   "ceded": 27,
+   "shared_kept": 2279,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 19,
+   "shared_recovered": 19,
+   "common_w": 2359,
+   "both_kept": 2275,
+   "peer_kept": 2277
+  },
+  "FW_parallel": {
+   "n": 3349,
+   "hits": 2663,
+   "centered": 2408,
+   "new_n": 430,
+   "new_hits": 364,
+   "old_n": 2919,
+   "old_hits": 2299,
+   "old_within": 2361,
+   "new_within": 388,
+   "cross_old": 192,
+   "cross_new": 46,
+   "start": 2368,
+   "kept": 2287,
+   "lost": 81,
+   "fixed": 12,
+   "common": 2356,
+   "common_kept": 2284,
+   "by_stage": [
+    [
+     424,
+     341
+    ],
+    [
+     518,
+     393
+    ],
+    [
+     442,
+     355
+    ],
+    [
+     544,
+     416
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     405
+    ],
+    [
+     430,
+     364
+    ]
+   ],
+   "reference_kept": 2290,
+   "won": 4,
+   "ceded": 10,
+   "shared_kept": 2286,
+   "shared_lost_cross": 61,
+   "shared_lost_rank": 12,
+   "shared_recovered": 13,
+   "common_w": 2363,
+   "both_kept": 2282,
+   "peer_kept": 2281
+  },
+  "G150": {
+   "n": 3349,
+   "hits": 2666,
+   "centered": 2411,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2305,
+   "old_within": 2360,
+   "new_within": 389,
+   "cross_old": 178,
+   "cross_new": 50,
+   "start": 2354,
+   "kept": 2278,
+   "lost": 76,
+   "fixed": 27,
+   "common": 2343,
+   "common_kept": 2272,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     392
+    ],
+    [
+     442,
+     358
+    ],
+    [
+     544,
+     418
+    ],
+    [
+     478,
+     390
+    ],
+    [
+     513,
+     408
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2281,
+   "won": 11,
+   "ceded": 14,
+   "shared_kept": 2283,
+   "shared_lost_cross": 56,
+   "shared_lost_rank": 20,
+   "shared_recovered": 22,
+   "common_w": 2346,
+   "both_kept": 2272,
+   "peer_kept": 2272
+  },
+  "G150_cell": {
+   "n": 3349,
+   "hits": 2670,
+   "centered": 2418,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2309,
+   "old_within": 2365,
+   "new_within": 389,
+   "cross_old": 178,
+   "cross_new": 50,
+   "start": 2358,
+   "kept": 2283,
+   "lost": 75,
+   "fixed": 26,
+   "common": 2340,
+   "common_kept": 2276,
+   "by_stage": [
+    [
+     424,
+     337
+    ],
+    [
+     518,
+     391
+    ],
+    [
+     442,
+     358
+    ],
+    [
+     544,
+     422
+    ],
+    [
+     478,
+     390
+    ],
+    [
+     513,
+     411
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2279,
+   "won": 19,
+   "ceded": 18,
+   "shared_kept": 2286,
+   "shared_lost_cross": 56,
+   "shared_lost_rank": 17,
+   "shared_recovered": 23,
+   "common_w": 2344,
+   "both_kept": 2277,
+   "peer_kept": 2271
+  },
+  "G200": {
+   "n": 3349,
+   "hits": 2663,
+   "centered": 2405,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2302,
+   "old_within": 2361,
+   "new_within": 389,
+   "cross_old": 181,
+   "cross_new": 51,
+   "start": 2346,
+   "kept": 2259,
+   "lost": 87,
+   "fixed": 43,
+   "common": 2327,
+   "common_kept": 2251,
+   "by_stage": [
+    [
+     424,
+     339
+    ],
+    [
+     518,
+     390
+    ],
+    [
+     442,
+     358
+    ],
+    [
+     544,
+     418
+    ],
+    [
+     478,
+     392
+    ],
+    [
+     513,
+     405
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2267,
+   "won": 21,
+   "ceded": 27,
+   "shared_kept": 2273,
+   "shared_lost_cross": 60,
+   "shared_lost_rank": 26,
+   "shared_recovered": 29,
+   "common_w": 2334,
+   "both_kept": 2253,
+   "peer_kept": 2262
+  },
+  "G200_cell": {
+   "n": 3349,
+   "hits": 2662,
+   "centered": 2412,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2301,
+   "old_within": 2359,
+   "new_within": 389,
+   "cross_old": 181,
+   "cross_new": 51,
+   "start": 2352,
+   "kept": 2263,
+   "lost": 89,
+   "fixed": 38,
+   "common": 2324,
+   "common_kept": 2254,
+   "by_stage": [
+    [
+     424,
+     338
+    ],
+    [
+     518,
+     387
+    ],
+    [
+     442,
+     358
+    ],
+    [
+     544,
+     419
+    ],
+    [
+     478,
+     391
+    ],
+    [
+     513,
+     408
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2268,
+   "won": 26,
+   "ceded": 33,
+   "shared_kept": 2273,
+   "shared_lost_cross": 60,
+   "shared_lost_rank": 26,
+   "shared_recovered": 28,
+   "common_w": 2331,
+   "both_kept": 2257,
+   "peer_kept": 2263
+  },
+  "X1": {
+   "n": 3349,
+   "hits": 2669,
+   "centered": 2413,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2308,
+   "old_within": 2363,
+   "new_within": 386,
+   "cross_old": 177,
+   "cross_new": 49,
+   "start": 2354,
+   "kept": 2286,
+   "lost": 68,
+   "fixed": 22,
+   "common": 2348,
+   "common_kept": 2284,
+   "by_stage": [
+    [
+     424,
+     341
+    ],
+    [
+     518,
+     396
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     416
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     409
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2286,
+   "won": 9,
+   "ceded": 9,
+   "shared_kept": 2291,
+   "shared_lost_cross": 55,
+   "shared_lost_rank": 13,
+   "shared_recovered": 17,
+   "common_w": 2345,
+   "both_kept": 2280,
+   "peer_kept": 2274
+  },
+  "X1_cell": {
+   "n": 3349,
+   "hits": 2668,
+   "centered": 2425,
+   "new_n": 430,
+   "new_hits": 361,
+   "old_n": 2919,
+   "old_hits": 2307,
+   "old_within": 2361,
+   "new_within": 386,
+   "cross_old": 177,
+   "cross_new": 49,
+   "start": 2360,
+   "kept": 2287,
+   "lost": 73,
+   "fixed": 20,
+   "common": 2345,
+   "common_kept": 2282,
+   "by_stage": [
+    [
+     424,
+     338
+    ],
+    [
+     518,
+     394
+    ],
+    [
+     442,
+     357
+    ],
+    [
+     544,
+     420
+    ],
+    [
+     478,
+     389
+    ],
+    [
+     513,
+     409
+    ],
+    [
+     430,
+     361
+    ]
+   ],
+   "reference_kept": 2284,
+   "won": 15,
+   "ceded": 16,
+   "shared_kept": 2288,
+   "shared_lost_cross": 55,
+   "shared_lost_rank": 16,
+   "shared_recovered": 19,
+   "common_w": 2345,
+   "both_kept": 2282,
+   "peer_kept": 2275
+  }
+ },
+ "verified": true
+}
